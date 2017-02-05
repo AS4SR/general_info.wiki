@@ -24,7 +24,7 @@ Note that we use the **BSD 3-clause** license here. **This should not be changed
 
 For UC work, use the BSD 3-clause license that github.com supplies. For AS4SR projects, use `University of Cincinnati` as the copyright holder, and put your name in the `AUTHORS` and/or `CONTRIBUTORS` file.
 
-As an example, the abbreviated one we use for all new, original work for this particular repository (AS4SR/general_info) is:
+As an example, the abbreviated one we use for all new, original work for this particular repository (`AS4SR/general_info`) is:
 
     # Copyright 2017 University of Cincinnati
     # All rights reserved. See LICENSE file at:
