@@ -1,0 +1,71 @@
+[[TOC]]
+
+Master list provided at ROS wiki site: <http://wiki.ros.org/Robots>
+
+# Used in current projects:
+
+## Rover systems
+
+### Turtlebot:
+* ?
+
+## Manipulator systems
+
+### WidowX arm:
+* ?
+
+### Inmoov dual-manipulator system:
+* [MatthewVerbryke/inmoov_ros](https://github.com/MatthewVerbryke/inmoov_ros) -- amalgam of two other Inmoov repositories, being written to include a working Inmoov model in gazebo7 + ROS kinetic with the 'correct' hands
+
+## Combined systems:
+
+### Turtlebot + WidowX arm
+* [CRUMBproject/ROS](https://github.com/CRUMBproject/ROS) -- see also the University of Málaga's [project website](http://babel.isa.uma.es/crumb/index.php/category/work/ros-simulator/) for the combined system
+
+### UAV + small balsa-wood manipulator arm: 
+* ((in-progress))
+
+# For reference:
+
+## Rover systems
+
+### Pioneer 3-DX:
+* [cmcghan/PioneerModel](https://github.com/cmcghan/PioneerModel) -- updated for {ROS indigo + gazebo 2, ROS jade + gazebo 5}, uses the ROSARIA interface
+* [original model](https://github.com/MobileRobots/amr-ros-config) from Adept MobileRobots and the [ROS website](http://wiki.ros.org/Robots/AMR_Pioneer_Compatible) discussing the different available controllers/interfaces
+
+## Manipulator systems
+
+### Robonaut2:
+* [ROS wiki page](http://wiki.ros.org/Robots/Robonaut2) and [installation+runtime instructions](https://gitlab.com/nasa-jsc-robotics/robonaut2/wikis/R2%20Gazebo%20Simulation) for ROS indigo + gazebo5
+
+### DRC (DARPA Grand Robotics Challenge) setup:
+* [Bitbucket landing page](https://bitbucket.org/osrf/drcsim) and [wiki page](https://bitbucket.org/osrf/drcsim/wiki/Home)
+ * [Gazebo-DRCSim tutorial listing](http://gazebosim.org/tutorials?cat=drcsim) and [installation page](http://gazebosim.org/tutorials?tut=drcsim_install&cat=drcsim)
+
+Robots related to the DRC (random-ish listing):
+* Walk-Man paper, with links to gitlab repositories: [link](http://journal.frontiersin.org/article/10.3389/frobt.2016.00025/full)
+* Team ViGIR github repositories, including FlexBE behavior engine: [link](https://github.com/team-vigir)
+
+## Underwater vehicles
+
+### UWSim + freefloating_gazebo(_demo):
+* UWSim:
+ * [ROS wiki page](http://wiki.ros.org/uwsim) and [installation instructions](http://www.irs.uji.es/uwsim/wiki/index.php?title=Installing_UWSim) for the UWSim package
+ * <http://www.irs.uji.es/uwsim/> -- main website for the project
+* free_floating_gazebo:
+ * [freefloating-gazebo/freefloating_gazebo](https://github.com/freefloating-gazebo/freefloating_gazebo) -- base packages for gazebo plugins for UWSim
+ * [freefloating-gazebo/freefloating_gazebo_demo](https://github.com/freefloating-gazebo/freefloating_gazebo_demo) -- demo package that includes example AUV glider model with manipulator arm + controller interface
+
+## Unmanned Air Vehicles (UAVs)
+
+### Parrot Drones:
+* [ROS wiki page (ardrone_autonomy)](http://wiki.ros.org/ardrone_autonomy) for Parrot AR-Drone 1.0 and 2.0
+    * [ROS wiki page for tum_simulator](http://wiki.ros.org/tum_simulator) -- gives gazebo functionality, based on the work done by [these folks](http://wiki.ros.org/tu-darmstadt-ros-pkg/
+        * original [tum-vision](https://github.com/tum-vision/tum_simulator) for ROS hydro
+        * newer [dougvk](https://github.com/dougvk/tum_simulator) for ROS indigo
+        * ...but note that each is old, has been forked and modded since -- see: [tum-vision graph](https://github.com/tum-vision/tum_simulator/network) and [dougvk graph](https://github.com/dougvk/tum_simulator/network))
+            * [thinclab/thinc_simulator](https://github.com/thinclab/thinc_simulator) -- tum-vision fork for multiple drones
+            * [hoangtungdinh](https://github.com/hoangtungdinh/tum_simulator) or [pandora-auth-ros-pkg](https://github.com/pandora-auth-ros-pkg/tum_simulator) -- dougvk forks that claim to have more realistic dynamics
+* [ROS wiki page (bebop_autonomy)](http://wiki.ros.org/bebop_autonomy) for Parrot Bebop drone
+    * [ayushgaud/rotors_simulator](https://github.com/ayushgaud/rotors_simulator) -- gazebo model for the Parrot Bebop drone (that uses the ETH RotorS package)
+        * found through a [short](http://answers.ros.org/question/238596/is-there-a-ros-simulation-for-parrot-bebop-drone-2-using-bebop_autonomy/) but [circuitous](https://github.com/AutonomyLab/bebop_autonomy/issues/60) [route](http://stackoverflow.com/questions/41326090/how-to-fly-a-parrot-bebop-drone-in-tum-simulator/41365756#41365756)
