@@ -1,5 +1,3 @@
-[[TOC]]
-
 Master list provided at ROS wiki site: <http://wiki.ros.org/Robots>
 
 # Used in current projects:
@@ -7,12 +5,16 @@ Master list provided at ROS wiki site: <http://wiki.ros.org/Robots>
 ## Rover systems
 
 ### Turtlebot:
-* ?
+* [Landing page](http://learn.turtlebot.com/) for turtlebot tutorials and [package installation instructions](http://wiki.ros.org/turtlebot/Tutorials/indigo/Turtlebot%20Installation) for ROS indigo + gazebo (e.g., [turtlebot_simulator](http://wiki.ros.org/turtlebot_simulator))
+    * [gazebo + rviz tutorial](http://learn.turtlebot.com/2015/02/03/3/>) for ROS indigo
+        * for Kinect driver installation on Turtlebot netbook, see also: [link](http://learn.turtlebot.com/2015/02/01/5/)
+* [ROS wiki page](http://wiki.ros.org/Robots/TurtleBot) with more straightforward turtlebot tutorials
 
 ## Manipulator systems
 
 ### WidowX arm:
-* ?
+* [RobotnikAutomation/widowx_arm](https://github.com/RobotnikAutomation/widowx_arm) -- official ROS packages
+    * for an example of gazebo integration, see the ["CRUMBproject/ROS"](https://github.com/CRUMBproject/ROS) page on the combined turtlebot+WidowX system, as-given below
 
 ### Inmoov dual-manipulator system:
 * [MatthewVerbryke/inmoov_ros](https://github.com/MatthewVerbryke/inmoov_ros) -- amalgam of two other Inmoov repositories, being written to include a working Inmoov model in gazebo7 + ROS kinetic with the 'correct' hands
