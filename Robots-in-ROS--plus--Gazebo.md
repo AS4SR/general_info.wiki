@@ -2,7 +2,7 @@ Master list provided at ROS wiki site: <http://wiki.ros.org/Robots>
 
 # Used in current projects:
 
-## Rover systems
+## -- Rover systems --
 
 ### Turtlebot:
 * [Landing page](http://learn.turtlebot.com/) for turtlebot tutorials and [package installation instructions](http://wiki.ros.org/turtlebot/Tutorials/indigo/Turtlebot%20Installation) for ROS indigo + gazebo (e.g., [turtlebot_simulator](http://wiki.ros.org/turtlebot_simulator))
@@ -10,7 +10,7 @@ Master list provided at ROS wiki site: <http://wiki.ros.org/Robots>
         * for Kinect driver installation on Turtlebot netbook, see also: [link](http://learn.turtlebot.com/2015/02/01/5/)
 * [ROS wiki page](http://wiki.ros.org/Robots/TurtleBot) with more straightforward turtlebot tutorials
 
-## Manipulator systems
+## -- Manipulator systems --
 
 ### WidowX arm:
 * [RobotnikAutomation/widowx_arm](https://github.com/RobotnikAutomation/widowx_arm) -- official ROS packages
@@ -19,7 +19,7 @@ Master list provided at ROS wiki site: <http://wiki.ros.org/Robots>
 ### Inmoov dual-manipulator system:
 * [MatthewVerbryke/inmoov_ros](https://github.com/MatthewVerbryke/inmoov_ros) -- amalgam of two other Inmoov repositories, being written to include a working Inmoov model in gazebo7 + ROS kinetic with the 'correct' hands
 
-## Combined systems:
+## -- Combined systems --
 
 ### Turtlebot + WidowX arm
 * [CRUMBproject/ROS](https://github.com/CRUMBproject/ROS) -- see also the University of Málaga's [project website](http://babel.isa.uma.es/crumb/index.php/category/work/ros-simulator/) for the combined system
@@ -29,13 +29,13 @@ Master list provided at ROS wiki site: <http://wiki.ros.org/Robots>
 
 # For reference:
 
-## Rover systems
+## -- Rover systems --
 
 ### Pioneer 3-DX:
 * [cmcghan/PioneerModel](https://github.com/cmcghan/PioneerModel) -- updated for {ROS indigo + gazebo 2, ROS jade + gazebo 5}, uses the ROSARIA interface
 * [original model](https://github.com/MobileRobots/amr-ros-config) from Adept MobileRobots and the [ROS website](http://wiki.ros.org/Robots/AMR_Pioneer_Compatible) discussing the different available controllers/interfaces
 
-## Manipulator systems
+## -- Manipulator systems --
 
 ### Robonaut2:
 * [ROS wiki page](http://wiki.ros.org/Robots/Robonaut2) and [installation+runtime instructions](https://gitlab.com/nasa-jsc-robotics/robonaut2/wikis/R2%20Gazebo%20Simulation) for ROS indigo + gazebo5
@@ -44,11 +44,11 @@ Master list provided at ROS wiki site: <http://wiki.ros.org/Robots>
 * [Bitbucket landing page](https://bitbucket.org/osrf/drcsim) and [wiki page](https://bitbucket.org/osrf/drcsim/wiki/Home)
  * [Gazebo-DRCSim tutorial listing](http://gazebosim.org/tutorials?cat=drcsim) and [installation page](http://gazebosim.org/tutorials?tut=drcsim_install&cat=drcsim)
 
-Robots related to the DRC (random-ish listing):
+#### Robots related to the DRC (random-ish listing):
 * Walk-Man paper, with links to gitlab repositories: [link](http://journal.frontiersin.org/article/10.3389/frobt.2016.00025/full)
 * Team ViGIR github repositories, including FlexBE behavior engine: [link](https://github.com/team-vigir)
 
-## Underwater vehicles
+## -- Underwater vehicles --
 
 ### UWSim + freefloating_gazebo(_demo):
 * UWSim:
@@ -58,7 +58,7 @@ Robots related to the DRC (random-ish listing):
  * [freefloating-gazebo/freefloating_gazebo](https://github.com/freefloating-gazebo/freefloating_gazebo) -- base packages for gazebo plugins for UWSim
  * [freefloating-gazebo/freefloating_gazebo_demo](https://github.com/freefloating-gazebo/freefloating_gazebo_demo) -- demo package that includes example AUV glider model with manipulator arm + controller interface
 
-## Unmanned Air Vehicles (UAVs)
+## -- Unmanned Air Vehicles (UAVs) --
 
 ### Parrot Drones:
 * [ROS wiki page (ardrone_autonomy)](http://wiki.ros.org/ardrone_autonomy) for Parrot AR-Drone 1.0 and 2.0
