@@ -1,10 +1,10 @@
 # Welcome to the general_info wiki!
 
-This is a wiki for the **Autonomous Systems for S.P.A.C.E. R.O.B.O.T.I.C.S.** Laboratory!
+This is a wiki for the **Autonomous Systems for S.P.A.C.E. R.O.B.O.T.I.C.S. Lab**!  
 (a.k.a., Prof. Catharine ("Cat") McGhan's research lab @UC.)
 
 ...Why yes, that _is_ a super-long acronym up there. The full lab name is:
-**Autonomous** **Systems** for **S**afe, **P**rovably **A**ccurate, **C**ross-disciplinary **E**ngineering **R**esearch **O**n **BO**unded, **T**rustworthy **I**ntelligence, and **C**onditions for **S**tability... **Laboratory**.
+**Autonomous** **Systems** for **S**afe, **P**rovably **A**ccurate, **C**ross-disciplinary **E**ngineering **R**esearch **O**n **BO**unded, **T**rustworthy **I**ntelligence, and **C**onditions for **S**tability... **Lab**.
 
 (You know you're in trouble when your acronym needs an acronym, no? ;)
 
