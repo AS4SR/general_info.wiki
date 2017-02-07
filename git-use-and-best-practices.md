@@ -37,3 +37,8 @@
     $ touch .keep
 
 in the folder(s) you wish to be uploaded to github, then do a `git add` to those directories(/the `keep` files within each of those subfolders).
+
+## Additional references
+
+### For markdown text (for your README.md files):
+* Nesting codeblocks within a list: [link](http://meta.stackexchange.com/questions/3792/how-to-nest-code-within-a-list-using-markdown)
