@@ -1,3 +1,5 @@
+## git procedures / use:
+
 ### General `git` procedure is as follows:
 * initialize or fork the repository you want to make or change through the github.com interface
 * log into your Ubuntu machine and open a Terminal window (Ctrl-Alt-T) to edit the files:
