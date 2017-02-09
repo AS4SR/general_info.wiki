@@ -20,6 +20,7 @@
             $ cd ~/github_pulls/vagrant-rss
 
     * add your changes to your local git repository copy ('stage' your changes); interactive changes are recommended, try:
+
             $ git add -i
 
     * once you've added everything, use `git commit -m "your message here"` to add messages, e.g.
