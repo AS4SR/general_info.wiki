@@ -26,6 +26,9 @@ Master list provided at ROS wiki site: <http://wiki.ros.org/Robots>
 
 ### UAV + small balsa-wood manipulator arm: 
 * ((in-progress))
+* UAV = DJI Flame Wheel (suggested by Brian)
+    * available at UAV Masters Lab
+    * <https://www.dji.com/flame-wheel-arf> -- gazebo model for UAV
 
 # For reference:
 
