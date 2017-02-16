@@ -33,6 +33,9 @@ Master list provided at ROS wiki site: <http://wiki.ros.org/Robots>
 * UAV = DJI Flame Wheel (suggested by Brian)
     * available at UAV Masters Lab
     * <https://www.dji.com/flame-wheel-arf> -- gazebo model for UAV
+* tutorials on creating gazebo(/sdf) files for a combined system
+    * create a simple gripper: [link](http://gazebosim.org/tutorials/?tut=simple_gripper)
+    * combine the two separate robotic systems: [link](http://gazebosim.org/tutorials?tut=attach_gripper)
 
 ---
 ---
