@@ -1,59 +1,67 @@
 Master list provided at ROS wiki site: <http://wiki.ros.org/Robots>
 
-# Used in current projects:
+---
+---
+## Used in current projects:
 
-## -- Rover systems --
+### -- Rover systems --
 
-### Turtlebot:
+#### Turtlebot:
 * [Landing page](http://learn.turtlebot.com/) for turtlebot tutorials and [package installation instructions](http://wiki.ros.org/turtlebot/Tutorials/indigo/Turtlebot%20Installation) for ROS indigo + gazebo (e.g., [turtlebot_simulator](http://wiki.ros.org/turtlebot_simulator))
     * [gazebo + rviz tutorial](http://learn.turtlebot.com/2015/02/03/3/>) for ROS indigo
         * for Kinect driver installation on Turtlebot netbook, see also: [link](http://learn.turtlebot.com/2015/02/01/5/)
 * [ROS wiki page](http://wiki.ros.org/Robots/TurtleBot) with more straightforward turtlebot tutorials
 
-## -- Manipulator systems --
+---
+### -- Manipulator systems --
 
-### WidowX arm:
+#### WidowX arm:
 * [RobotnikAutomation/widowx_arm](https://github.com/RobotnikAutomation/widowx_arm) -- official ROS packages
     * for an example of gazebo integration, see the ["CRUMBproject/ROS"](https://github.com/CRUMBproject/ROS) page on the combined turtlebot+WidowX system, as-given below
 
-### Inmoov dual-manipulator system:
+#### Inmoov dual-manipulator system:
 * [MatthewVerbryke/inmoov_ros](https://github.com/MatthewVerbryke/inmoov_ros) -- amalgam of two other Inmoov repositories, being written to include a working Inmoov model in gazebo7 + ROS kinetic with the 'correct' hands
 
-## -- Combined systems --
+---
+### -- Combined systems --
 
-### Turtlebot + WidowX arm
+#### Turtlebot + WidowX arm
 * [CRUMBproject/ROS](https://github.com/CRUMBproject/ROS) -- see also the University of Málaga's [project website](http://babel.isa.uma.es/crumb/index.php/category/work/ros-simulator/) for the combined system
 
-### UAV + small balsa-wood manipulator arm: 
+#### UAV + small balsa-wood manipulator arm: 
 * ((in-progress))
 * UAV = DJI Flame Wheel (suggested by Brian)
     * available at UAV Masters Lab
     * <https://www.dji.com/flame-wheel-arf> -- gazebo model for UAV
 
-# For reference:
+---
+---
+## For reference:
 
-## -- Rover systems --
+### -- Rover systems --
 
-### Pioneer 3-DX:
+#### Pioneer 3-DX:
 * [cmcghan/PioneerModel](https://github.com/cmcghan/PioneerModel) -- updated for {ROS indigo + gazebo 2, ROS jade + gazebo 5}, uses the ROSARIA interface
 * [original model](https://github.com/MobileRobots/amr-ros-config) from Adept MobileRobots and the [ROS website](http://wiki.ros.org/Robots/AMR_Pioneer_Compatible) discussing the different available controllers/interfaces
 
-## -- Manipulator systems --
+---
+### -- Manipulator systems --
 
-### Robonaut2:
+#### Robonaut2:
 * [ROS wiki page](http://wiki.ros.org/Robots/Robonaut2) and [installation+runtime instructions](https://gitlab.com/nasa-jsc-robotics/robonaut2/wikis/R2%20Gazebo%20Simulation) for ROS indigo + gazebo5
 
-### DRC (DARPA Grand Robotics Challenge) setup:
+#### DRC (DARPA Grand Robotics Challenge) setup:
 * [Bitbucket landing page](https://bitbucket.org/osrf/drcsim) and [wiki page](https://bitbucket.org/osrf/drcsim/wiki/Home)
  * [Gazebo-DRCSim tutorial listing](http://gazebosim.org/tutorials?cat=drcsim) and [installation page](http://gazebosim.org/tutorials?tut=drcsim_install&cat=drcsim)
 
-#### Robots related to the DRC (random-ish listing):
+##### Robots related to the DRC (random-ish listing):
 * Walk-Man paper, with links to gitlab repositories: [link](http://journal.frontiersin.org/article/10.3389/frobt.2016.00025/full)
 * Team ViGIR github repositories, including FlexBE behavior engine: [link](https://github.com/team-vigir)
 
-## -- Underwater vehicles --
+---
+### -- Underwater vehicles --
 
-### UWSim + freefloating_gazebo(_demo):
+#### UWSim + freefloating_gazebo(_demo):
 * UWSim:
  * [ROS wiki page](http://wiki.ros.org/uwsim) and [installation instructions](http://www.irs.uji.es/uwsim/wiki/index.php?title=Installing_UWSim) for the UWSim package
  * <http://www.irs.uji.es/uwsim/> -- main website for the project
@@ -61,9 +69,10 @@ Master list provided at ROS wiki site: <http://wiki.ros.org/Robots>
  * [freefloating-gazebo/freefloating_gazebo](https://github.com/freefloating-gazebo/freefloating_gazebo) -- base packages for gazebo plugins for UWSim
  * [freefloating-gazebo/freefloating_gazebo_demo](https://github.com/freefloating-gazebo/freefloating_gazebo_demo) -- demo package that includes example AUV glider model with manipulator arm + controller interface
 
-## -- Unmanned Air Vehicles (UAVs) --
+---
+### -- Unmanned Air Vehicles (UAVs) --
 
-### Parrot Drones:
+#### Parrot Drones:
 * [ROS wiki page (ardrone_autonomy)](http://wiki.ros.org/ardrone_autonomy) for Parrot AR-Drone 1.0 and 2.0
     * [ROS wiki page for tum_simulator](http://wiki.ros.org/tum_simulator) -- gives gazebo functionality, based on the work done by [these folks](http://wiki.ros.org/tu-darmstadt-ros-pkg/
         * original [tum-vision](https://github.com/tum-vision/tum_simulator) for ROS hydro
@@ -74,3 +83,27 @@ Master list provided at ROS wiki site: <http://wiki.ros.org/Robots>
 * [ROS wiki page (bebop_autonomy)](http://wiki.ros.org/bebop_autonomy) for Parrot Bebop drone
     * [ayushgaud/rotors_simulator](https://github.com/ayushgaud/rotors_simulator) -- gazebo model for the Parrot Bebop drone (that uses the ETH RotorS package)
         * found through a [short](http://answers.ros.org/question/238596/is-there-a-ros-simulation-for-parrot-bebop-drone-2-using-bebop_autonomy/) but [circuitous](https://github.com/AutonomyLab/bebop_autonomy/issues/60) [route](http://stackoverflow.com/questions/41326090/how-to-fly-a-parrot-bebop-drone-in-tum-simulator/41365756#41365756)
+
+---
+---
+
+## ROS+gazebo model, normal issues:
+
+### Issues with "exploding robots":
+
+These are usually/generally caused by one or more of the following:
+* a too-large JointVelocityController derivative gain in the PID controller (fix by making it smaller)
+* PID values in general are too big (fix by making them smaller)
+* inertia values of the robot too small (fix by making them bigger)
+
+It could also be problems with the setup of the \<collision\> tag (overlaps in collision objects between two or more joints, etc.).
+
+If fixing the above doesn't solve the issue...
+* it may be "typical numerical instability of the current constraint solver. The redundant contacts of the cylinder/box with the ground has made the system stiff enough that your solution gitters/fails to converge."
+* recommended solutions are:
+    * "switch to single contact (e.g. use spheres, trimeshes, etc) or shorten the moment arm between the two contacts on the same cylinder with the ground, [e.g.]... shorten your cylinder so the length is say 0.05m instead of 0.145m, your simulation will be stable"
+    * "reduce mass ratio between the base and the wheels...  heavy objects sitting on top of light objects produces an ill conditioned system for ode formulation"
+    * "increase the wheel inertia"
+    * "lower <stepTime>, increase <quickStepIters> or decrease <quickStepW> ... [for a stable but] slower simulation"
+
+References: [link](http://answers.gazebosim.org/question/4102/my-robot-blows-up-when-i-launch-the-controllers-update-2/), [link](http://ros-users.122217.n3.nabble.com/gazebo-robot-model-dances-td1601337.html)
