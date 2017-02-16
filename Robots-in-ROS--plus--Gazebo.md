@@ -96,7 +96,7 @@ These are usually/generally caused by one or more of the following:
 * PID values in general are too big (fix by making them smaller)
 * inertia values of the robot too small (fix by making them bigger)
 
-It could also be problems with the setup of the \<collision\> tag (overlaps in collision objects between two or more joints, etc.).
+It could also be problems with the setup of the \<collision\> tag (overlaps in collision objects between two or more joints, etc.), or the joint limits (e.g., you start a joint at a default joint angle that's outside the limits).
 
 If fixing the above doesn't solve the issue...
 * it may be "typical numerical instability of the current constraint solver. The redundant contacts of the cylinder/box with the ground has made the system stiff enough that your solution gitters/fails to converge."
@@ -104,6 +104,6 @@ If fixing the above doesn't solve the issue...
     * "switch to single contact (e.g. use spheres, trimeshes, etc) or shorten the moment arm between the two contacts on the same cylinder with the ground, [e.g.]... shorten your cylinder so the length is say 0.05m instead of 0.145m, your simulation will be stable"
     * "reduce mass ratio between the base and the wheels...  heavy objects sitting on top of light objects produces an ill conditioned system for ode formulation"
     * "increase the wheel inertia"
-    * "lower <stepTime>, increase <quickStepIters> or decrease <quickStepW> ... [for a stable but] slower simulation"
+    * "lower `<stepTime>`, increase `<quickStepIters>` or decrease `<quickStepW>` ... [for a stable but] slower simulation" (see: [link](http://gazebosim.org/tutorials?tut=modifying_world), [link](http://gazebosim.org/tutorials?tut=preset_manager&cat=physics), and [link](http://sdformat.org/spec?elem=physics))
 
 References: [link](http://answers.gazebosim.org/question/4102/my-robot-blows-up-when-i-launch-the-controllers-update-2/), [link](http://ros-users.122217.n3.nabble.com/gazebo-robot-model-dances-td1601337.html)
