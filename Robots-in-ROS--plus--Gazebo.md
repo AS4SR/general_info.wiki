@@ -110,9 +110,9 @@ If fixing the above doesn't solve the issue...
     * "increase the [object's] inertia"
         * "A[n] inertia matrix [with] diagonal terms that [are] lower than mass / 1000.0 makes the item unstable (w/ ground at least). Using standard inertia matrix for cubes, cylinders or spheres works good enough." (see: [link](https://github.com/awesomebytes/gazebo_tests))
         * Steps to fix:
-            * Change any diagonal inertia values (ixx iyy izz) that are <0.001 to 0.001 (or higher)
-            * Back-calculate from the new inertia matrix what the mass should be
-            * Update the mass (but keep the center of mass the same)
+            * If there are any diagonal inertia values (ixx iyy izz) in the object that are less than 0.001, change them to 0.001 (or higher)
+            * Back-calculate from the new/revised inertia matrix what the mass should be for the object
+            * Update the mass for the object (but keep the center of mass the same)
         * See also: [explanation of inertia matrix](http://answers.gazebosim.org/question/4372/the-inertia-matrix-explained/), and [tutorial for computing the mass, center of mass, and inertia matrix for a part from mesh files](http://gazebosim.org/tutorials?tut=inertia&cat=build_robot)
 
 References: [link](http://answers.gazebosim.org/question/4102/my-robot-blows-up-when-i-launch-the-controllers-update-2/), [link](http://ros-users.122217.n3.nabble.com/gazebo-robot-model-dances-td1601337.html)
