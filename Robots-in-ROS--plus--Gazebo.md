@@ -102,11 +102,17 @@ These are usually/generally caused by one or more of the following:
 It could also be problems with the setup of the \<collision\> tag (overlaps in collision objects between two or more joints, etc.), or the joint limits (e.g., you start a joint at a default joint angle that's outside the limits).
 
 If fixing the above doesn't solve the issue...
-* it may be "typical numerical instability of the current constraint solver. The redundant contacts of the cylinder/box with the ground has made the system stiff enough that your solution gitters/fails to converge."
+* it may be "typical numerical instability of the current constraint solver. The redundant contacts of the cylinder/box with the ground has made the system stiff enough that your solution [j]itters/fails to converge."
 * recommended solutions are:
-    * "switch to single contact (e.g. use spheres, trimeshes, etc) or shorten the moment arm between the two contacts on the same cylinder with the ground, [e.g.]... shorten your cylinder so the length is say 0.05m instead of 0.145m, your simulation will be stable"
-    * "reduce mass ratio between the base and the wheels...  heavy objects sitting on top of light objects produces an ill conditioned system for ode formulation"
-    * "increase the wheel inertia"
+    * "switch to single contact (e.g. use spheres, trimeshes, etc) or shorten the moment arm between the two contacts on the same [geometric object] with the ground, [e.g.]... shorten your [geometric object] so the length is say 0.05m instead of 0.145m, your simulation will be stable"
+    * "reduce mass ratio between the base and the [e.g.] wheels...  heavy objects sitting on top of light objects produces an ill conditioned system for ode formulation"
+    * "increase the [object's] inertia"
+        * "A[n] inertia matrix [with] diagonal terms that [are] lower than mass / 1000.0 makes the item unstable (w/ ground at least). Using standard inertia matrix for cubes, cylinders or spheres works good enough." (see: [link](https://github.com/awesomebytes/gazebo_tests))
+        * Steps to fix:
+            * Change any diagonal inertia values (ixx iyy izz) that are <0.001 to 0.001 (or higher)
+            * Back-calculate from the new inertia matrix what the mass should be
+            * Update the mass (but keep the center of mass the same)
+        * See also: [explanation of inertia matrix](http://answers.gazebosim.org/question/4372/the-inertia-matrix-explained/), and [tutorial for computing the mass, center of mass, and inertia matrix for a part from mesh files](http://gazebosim.org/tutorials?tut=inertia&cat=build_robot)
     * "lower `<stepTime>`, increase `<quickStepIters>` or decrease `<quickStepW>` ... [for a stable but] slower simulation" (see: [link](http://gazebosim.org/tutorials?tut=modifying_world), [link](http://gazebosim.org/tutorials?tut=preset_manager&cat=physics), and [link](http://sdformat.org/spec?elem=physics))
 
 References: [link](http://answers.gazebosim.org/question/4102/my-robot-blows-up-when-i-launch-the-controllers-update-2/), [link](http://ros-users.122217.n3.nabble.com/gazebo-robot-model-dances-td1601337.html)
