@@ -37,6 +37,10 @@ Master list provided at ROS wiki site: <http://wiki.ros.org/Robots>
     * create a simple gripper: [link](http://gazebosim.org/tutorials/?tut=simple_gripper)
     * combine the two separate robotic systems: [link](http://gazebosim.org/tutorials?tut=attach_gripper)
 
+#### Gazebo model files for Aerial Manipulator (Work still in progress):
+* [medhijk/Aerial-Manipulator](https://github.com/medhijk/Aerial-Manipulator) -- integration of simple gripper arm with hector quadrotor on gazebo 7, sdf and config files
+
+
 ---
 ---
 ## For reference:
