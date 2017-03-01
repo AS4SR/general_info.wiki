@@ -120,3 +120,17 @@ If fixing the above doesn't solve the issue...
         * See also: [explanation of inertia matrix](http://answers.gazebosim.org/question/4372/the-inertia-matrix-explained/), and [tutorial for computing the mass, center of mass, and inertia matrix for a part from mesh files](http://gazebosim.org/tutorials?tut=inertia&cat=build_robot)
 
 References: [link](http://answers.gazebosim.org/question/4102/my-robot-blows-up-when-i-launch-the-controllers-update-2/), [link](http://ros-users.122217.n3.nabble.com/gazebo-robot-model-dances-td1601337.html)
+
+---
+---
+
+## Other useful resources:
+
+### Used by Prof. Kelly Cohen's students in the UAV MASTER Lab:
+
+* mavros: [ROS Wiki page](http://wiki.ros.org/mavros)
+* hector_quadrotor: [ROS Wiki page](http://wiki.ros.org/hector_quadrotor) and [github page](https://github.com/tu-darmstadt-ros-pkg/hector_quadrotor/tree/kinetic-devel)
+    * keyboard control: [example](http://answers.ros.org/question/217686/controlling-hector-quadrotor-with-keyboard/)
+    * remember to enable the motors first before you start trying to send `geometry_msgs/Twist` commands to `/cmd_vel` via:
+
+        `$ cd catkin_ws && catkin_make && source devel/setup.bash && rosservice call /enable_motors true`
