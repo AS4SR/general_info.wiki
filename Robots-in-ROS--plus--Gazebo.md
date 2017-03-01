@@ -31,13 +31,13 @@ Master list provided at ROS wiki site: <http://wiki.ros.org/Robots>
 #### UAV + small balsa-wood manipulator arm: 
 * ((in-progress))
 * UAV = DJI Flame Wheel (suggested by Brian)
-    * available at UAV Masters Lab
-    * <https://www.dji.com/flame-wheel-arf> -- gazebo model for UAV
+    * available at UAV Master Lab
+    * <https://www.dji.com/flame-wheel-arf> -- no known gazebo model for UAV
 * tutorials on creating gazebo(/sdf) files for a combined system
     * create a simple gripper: [link](http://gazebosim.org/tutorials/?tut=simple_gripper)
     * combine the two separate robotic systems: [link](http://gazebosim.org/tutorials?tut=attach_gripper)
 
-#### Gazebo model files for Aerial Manipulator (Work still in progress):
+#### Gazebo model files for Aerial Manipulator (work still in-progress):
 * [medhijk/Aerial-Manipulator](https://github.com/medhijk/Aerial-Manipulator) -- integration of simple gripper arm with hector quadrotor on gazebo 7, sdf and config files
 
 
@@ -138,7 +138,7 @@ References: [link](http://answers.gazebosim.org/question/4102/my-robot-blows-up-
 * Exploration problem (information theory): [Wikipedia page](https://en.wikipedia.org/wiki/Exploration_problem)
 * Decision theory (CS/AI-related): [Wikipedia page](https://en.wikipedia.org/wiki/Decision_theory)
 
-### Used by Prof. Kelly Cohen's students in the UAV MASTER Lab:
+### Used by Prof. Kelly Cohen's students in the UAV M.A.S.T.E.R. Lab:
 
 * mavros: [ROS Wiki page](http://wiki.ros.org/mavros)
 * hector_quadrotor: [ROS Wiki page](http://wiki.ros.org/hector_quadrotor) and [github page](https://github.com/tu-darmstadt-ros-pkg/hector_quadrotor/tree/kinetic-devel)
@@ -163,6 +163,7 @@ $ rosservice call /enable_motors true
 
 ### Other random interesting-looking stuff from elsewhere that may or may not be useful to look into...:
 
+* Dronecode/sitl_gazebo flight simulator: [github page](https://github.com/Dronecode/sitl_gazebo)
 * Johns Hopkins University ASCO Lab: [robots](https://asco.lcsr.jhu.edu/robots/)
 * jack-ui: [github page](https://github.com/sonyccd/jack-ui)
 * The Construct Sim: [webpage](http://sw.theconstructsim.com/login/?next=/)
