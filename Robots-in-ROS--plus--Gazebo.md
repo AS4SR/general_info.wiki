@@ -126,6 +126,18 @@ References: [link](http://answers.gazebosim.org/question/4102/my-robot-blows-up-
 
 ## Other useful resources:
 
+### Tutorials:
+
+* URDF model tutorial for Gazebo: [link](http://gazebosim.org/tutorials/?tut=ros_urdf)
+* Contact sensor tutorial for Gazebo: [link](http://gazebosim.org/tutorials?tut=contact_sensor)
+* Adding Physical and Collision Properties to a URDF Model tutorial: [link](http://wiki.ros.org/urdf/Tutorials/Adding%20Physical%20and%20Collision%20Properties%20to%20a%20URDF%20Model)
+* Friction tutorial for Gazebo: [link](http://gazebosim.org/tutorials?tut=friction)
+
+### Definitions of interesting problems:
+
+* Exploration problem (information theory): [Wikipedia page](https://en.wikipedia.org/wiki/Exploration_problem)
+* Decision theory (CS/AI-related): [Wikipedia page](https://en.wikipedia.org/wiki/Decision_theory)
+
 ### Used by Prof. Kelly Cohen's students in the UAV MASTER Lab:
 
 * mavros: [ROS Wiki page](http://wiki.ros.org/mavros)
@@ -137,3 +149,20 @@ $ cd ~/catkin_ws
 $ source devel/setup.bash
 $ rosservice call /enable_motors true
 ```
+
+### Used by Robotics Team @UC:
+
+* move_base: [ROS Wiki page](http://wiki.ros.org/move_base)
+* ...
+
+### Dual-arm manipulation info:
+
+* Dual-arm manipulation - a survey: [paper link](http://www.sciencedirect.com/science/article/pii/S092188901200108X)
+* Theory and Implementation of Dual-Arm Manipulation Planning: [paper link, direct to pdf](http://people.csail.mit.edu/jingjin/ICRA15/A-10.pdf)
+* Google search, `dual arm manipulation`: [link](https://www.google.com/search?q=dual+arm+manipulation&oq=dual+arm+manipulation&aqs=chrome..69i57.2754j0j7&sourceid=chrome&ie=UTF-8)
+
+### Other random interesting-looking stuff from elsewhere that may or may not be useful to look into...:
+
+* Johns Hopkins University ASCO Lab: [robots](https://asco.lcsr.jhu.edu/robots/)
+* jack-ui: [github page](https://github.com/sonyccd/jack-ui)
+* The Construct Sim: [webpage](http://sw.theconstructsim.com/login/?next=/)
