@@ -132,5 +132,8 @@ References: [link](http://answers.gazebosim.org/question/4102/my-robot-blows-up-
 * hector_quadrotor: [ROS Wiki page](http://wiki.ros.org/hector_quadrotor) and [github page](https://github.com/tu-darmstadt-ros-pkg/hector_quadrotor/tree/kinetic-devel)
     * keyboard control: [example](http://answers.ros.org/question/217686/controlling-hector-quadrotor-with-keyboard/)
     * remember to enable the motors first before you start trying to send `geometry_msgs/Twist` commands to `/cmd_vel` via:
-
-        `$ cd catkin_ws && catkin_make && source devel/setup.bash && rosservice call /enable_motors true`
+```
+$ cd ~/catkin_ws
+$ source devel/setup.bash
+$ rosservice call /enable_motors true
+```
