@@ -167,3 +167,10 @@ $ rosservice call /enable_motors true
 * Johns Hopkins University ASCO Lab: [robots](https://asco.lcsr.jhu.edu/robots/)
 * jack-ui: [github page](https://github.com/sonyccd/jack-ui)
 * The Construct Sim: [webpage](http://sw.theconstructsim.com/login/?next=/)
+
+### VR-related:
+
+* MohitShridhar/oculus_gazebo_navigator: [github page](https://github.com/MohitShridhar/oculus_gazebo_navigator) and [Installation and Setup](https://github.com/MohitShridhar/oculus_gazebo_navigator/wiki/1.-Installation-&-Setup)
+* indoor localization using HTC Vive: [news article](http://www.ros.org/news/2016/08/03mm-indoor-localization-with-ros-and-htc-vive.html) and [github page](https://github.com/robosavvy/vive_ros)
+* short discussion on current VR devices supported by ROS/Gazebo: [link](https://www.quora.com/What-is-the-latest-VR-device-which-supports-ROS)
+* oculus_rviz_plugins: [github network diagram](https://github.com/OSUrobotics/oculus_rviz_plugins/network) and [OSUrobotics github repo](https://github.com/OSUrobotics/oculus_rviz_plugins), FAQ says support is for Oculus DK2 ([link](https://github.com/OSUrobotics/oculus_rviz_plugins/wiki/FAQ))
