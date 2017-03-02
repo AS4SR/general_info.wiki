@@ -12,7 +12,7 @@ This is a wiki for the **Autonomous Systems for S.P.A.C.E. R.O.B.O.T.I.C.S. Lab*
 
 If you want to do robotics work, it's recommended that you (1) get yourself a copy of Ubuntu ([14.04](http://releases.ubuntu.com/14.04/ubuntu-14.04.5-desktop-amd64.iso) or [16.04](http://releases.ubuntu.com/16.04/ubuntu-16.04.1-desktop-amd64.iso)) and install ROS ([indigo](http://wiki.ros.org/indigo/Installation/Ubuntu) for Ubuntu 14.04, [kinetic](http://wiki.ros.org/kinetic/Installation/Ubuntu) for Ubuntu 16.04).
 
-Note that the [cmcghan/vagrant-rss](https://github.com/cmcghan/vagrant-rss/tree/ubuntu-16.04-xenial) repo has some files that will perform an auto-install of some dependencies for some of the projects, but beware -- the repo is continually a work-in-progress. Use branch `ubuntu-16.04-xenial` for the newest code (14.04 is supported also, see the [README.md](https://github.com/cmcghan/vagrant-rss/blob/ubuntu-16.04-xenial/README.md) file).
+Note that the [cmcghan/vagrant-rss](https://github.com/cmcghan/vagrant-rss/tree/ubuntu-16.04-xenial) repo has some files that will perform an auto-install of some dependencies for some of the projects, but beware -- the repo is continually a work-in-progress. Use branch `ubuntu-16.04-xenial` for the newest code (14.04 is supported by the `xenial` branch also, but deprecated somewhat, see the [README.md](https://github.com/cmcghan/vagrant-rss/blob/ubuntu-16.04-xenial/README.md) file).
 
 ### Development tools in Ubuntu:
 
