@@ -38,7 +38,7 @@ Master list provided at ROS wiki site: <http://wiki.ros.org/Robots>
     * combine the two separate robotic systems: [link](http://gazebosim.org/tutorials?tut=attach_gripper)
 
 #### Gazebo model files for Aerial Manipulator (work still in-progress):
-* [medhijk/Aerial-Manipulator](https://github.com/medhijk/Aerial-Manipulator) -- integration of simple gripper arm with hector quadrotor on gazebo 7, sdf and config files
+* [medhijk/Aerial-Manipulator](https://github.com/medhijk/Aerial-Manipulator) -- integration of simple gripper arm with [hector_quadrotor](https://github.com/tu-darmstadt-ros-pkg/hector_quadrotor/tree/kinetic-devel) on gazebo 7, sdf and config files
 
 
 ---
