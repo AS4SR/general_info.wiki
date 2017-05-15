@@ -44,6 +44,15 @@ Further stuff:
 Robot packages:
 ---------------
 For quadcopters, the ROS package [hector_quadrotor](https://github.com/tu-darmstadt-ros-pkg/hector_quadrotor/tree/kinetic-devel) has a `kinetic-devel` branch that you can 'git clone' to your catkin workspace (`~/catkin_ws`).
+```
+cd ~/catkin_ws/src
+git clone -b kinetic-devel https://github.com/tu-darmstadt-ros-pkg/hector_quadrotor.git
+```
+Or you can get the latest stable package release for kinetic instead:
+```
+sudo apt update
+sudo apt install hector_quadrotor
+```
 
 ROS Tutorials and Gazebo Tutorials:
 -----------------------------------
