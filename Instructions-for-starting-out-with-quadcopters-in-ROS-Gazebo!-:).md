@@ -59,12 +59,26 @@ sudo apt install ros-kinetic-rqt-controller-interface
 sudo apt install ros-kinetic-joystick-drivers # joy(?)
 sudo apt install ros-kinetic-teleop-twist-keyboard # for non-joystick / keyboard-teleop instead
 
+sudo apt install ros-kinetic-effort-controllers ros-kinetic-joint-state-controller ros-kinetic-joint-trajectory-controller # grabbing more default controllers...
+
+# trying to get pr2_teleop installed, in case that helps with some dependencies...
+#git clone https://github.com/pr2/pr2_apps.git
+#git clone https://github.com/pr2/app_manager.git
+#git clone https://github.com/pr2/pr2_mechanism.git
+#git clone https://github.com/pr2/pr2_mechanism_msgs.git
+#git clone https://github.com/pr2/pr2_common_actions.git
+#git clone https://github.com/pr2/pr2_controllers.git
+#git clone https://github.com/pr2/willow_maps.git
+sudo apt install ros-kinetic-pr2-common
+sudo apt install ros-kinetic-moveit-msgs
+
+
 cd ~/catkin_ws
 catkin_make
 source devel/setup.bash
 ```
 
-To run: (currently not working yet!!)
+To run: (currently not working yet!!) (controller_manager seems to 'warn' that it isn't able to load the controllers...)
 ```
 roslaunch hector_quadrotor 
 rosrun teleop_twist_keyboard teleop_twist_keyboard.py # see: http://answers.ros.org/question/217686/controlling-hector-quadrotor-with-keyboard/
@@ -78,7 +92,7 @@ rosinstall ~/catkin_ws/src /opt/ros/kinetic https://raw.githubusercontent.com/tu
 
 Note that there is currently no [latest stable package release](http://wiki.ros.org/hector_quadrotor) under kinetic (just the `kinetic-devel` branch).
 
-Last working version (on Jishu's machine):
+Last working version (on Jishu's machine) (...missing steps though? issues with controller_manager???):
 ```
 sudo apt install python-wstool
 mkdir ~/hector_quadrotor_tutorial
