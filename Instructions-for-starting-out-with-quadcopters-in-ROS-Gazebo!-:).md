@@ -47,8 +47,25 @@ For quadcopters, the ROS package [hector_quadrotor](https://github.com/tu-darmst
 ```
 cd ~/catkin_ws/src
 git clone -b kinetic-devel https://github.com/tu-darmstadt-ros-pkg/hector_quadrotor.git
+sudo apt install ros-kinetic-hector-localization # message_to_tf
+git clone -b kinetic-devel https://github.com/tu-darmstadt-ros-pkg/hector_gazebo.git
+git clone -b kinetic-devel https://github.com/tu-darmstadt-ros-pkg/hector_models.git
+# probably needed as well:
+sudo apt install ros-kinetic-hector-pose-estimation ros-kinetic-hector-gazebo-plugins ros-kinetic-hector-gazebo-worlds ros-kinetic-hector-sensors-description
+sudo apt install ros-kinetic-hector-gazebo ros-kinetic-hector-slam ros-kinetic-hector-slam ros-kinetic-hector-models # just in case...
+sudo apt install ros-kinetic-gazebo-ros-control # controller_manager , also installs ros-kinetic-ros-control
+sudo apt install ros-kinetic-joystick-drivers # joy(?)
+
+cd ~/catkin_ws
+catkin_make
+source devel/setup.bash
 ```
+
+
+
 Note that there is currently no [latest stable package release](http://wiki.ros.org/hector_quadrotor) under kinetic (just the `kinetic-devel` branch).
+
+Also note that you need to send an "enable motors" command (rosservice call /enablemotors true) to the simulated motors in order for the quadrotor to respond to commands to `/command/twist`.
 
 ROS Tutorials and Gazebo Tutorials:
 -----------------------------------
