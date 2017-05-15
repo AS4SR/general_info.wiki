@@ -53,7 +53,7 @@ git clone -b kinetic-devel https://github.com/tu-darmstadt-ros-pkg/hector_models
 # probably needed as well:
 sudo apt install ros-kinetic-hector-pose-estimation ros-kinetic-hector-gazebo-plugins ros-kinetic-hector-gazebo-worlds ros-kinetic-hector-sensors-description
 sudo apt install ros-kinetic-hector-gazebo ros-kinetic-hector-slam ros-kinetic-hector-slam ros-kinetic-hector-models # just in case...
-sudo apt install ros-kinetic-gazebo-ros-control # also installs ros-kinetic-ros-control, for controller_manager
+sudo apt install ros-kinetic-gazebo-ros-control # also installs ros-kinetic-ros-control, for controller_manager and controller_interface
 sudo apt install ros-kinetic-rqt-controller-interface
 
 sudo apt install ros-kinetic-joystick-drivers # joy(?)
