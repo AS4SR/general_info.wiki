@@ -78,7 +78,7 @@ rosinstall ~/catkin_ws/src /opt/ros/kinetic https://raw.githubusercontent.com/tu
 
 Note that there is currently no [latest stable package release](http://wiki.ros.org/hector_quadrotor) under kinetic (just the `kinetic-devel` branch).
 
-Also note that you need to send an "enable motors" command (`rosservice call /enablemotors true`) to the simulated motors in order for the quadrotor to respond to commands to `/command/twist`.
+Also note that you need to send an "enable motors" command (`rosservice call /enablemotors true`) to the simulated motors in order for the quadrotor to respond to commands to `/cmd_vel` as a `geometry_msgs/Twist`.
 
 ROS Tutorials and Gazebo Tutorials:
 -----------------------------------
