@@ -48,7 +48,7 @@ For quadcopters, the ROS package [hector_quadrotor](https://github.com/tu-darmst
 cd ~/catkin_ws/src
 git clone -b kinetic-devel https://github.com/tu-darmstadt-ros-pkg/hector_quadrotor.git
 ```
-Or you can get the latest stable package release for kinetic instead:
+Or you can get the [latest stable package release](http://wiki.ros.org/hector_quadrotor) for kinetic instead:
 ```
 sudo apt update
 sudo apt install ros-kinetic-hector-quadrotor
