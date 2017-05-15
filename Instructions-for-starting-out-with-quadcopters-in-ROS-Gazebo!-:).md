@@ -53,19 +53,32 @@ git clone -b kinetic-devel https://github.com/tu-darmstadt-ros-pkg/hector_models
 # probably needed as well:
 sudo apt install ros-kinetic-hector-pose-estimation ros-kinetic-hector-gazebo-plugins ros-kinetic-hector-gazebo-worlds ros-kinetic-hector-sensors-description
 sudo apt install ros-kinetic-hector-gazebo ros-kinetic-hector-slam ros-kinetic-hector-slam ros-kinetic-hector-models # just in case...
-sudo apt install ros-kinetic-gazebo-ros-control # controller_manager , also installs ros-kinetic-ros-control
+sudo apt install ros-kinetic-gazebo-ros-control # also installs ros-kinetic-ros-control, for controller_manager
+sudo apt install ros-kinetic-rqt-controller-interface
+
 sudo apt install ros-kinetic-joystick-drivers # joy(?)
+sudo apt install ros-kinetic-teleop-twist-keyboard # for non-joystick / keyboard-teleop instead
 
 cd ~/catkin_ws
 catkin_make
 source devel/setup.bash
 ```
 
+To run: (currently not working yet!!)
+```
+roslaunch hector_quadrotor 
+rosrun teleop_twist_keyboard teleop_twist_keyboard.py # see: http://answers.ros.org/question/217686/controlling-hector-quadrotor-with-keyboard/
+# alt. is: https://github.com/lharikrishnan1993/hector_keyboard_teleop (noted at: http://wiki.ros.org/hector_quadrotor_teleop )
+```
 
+rosinstall usage...?
+```
+rosinstall ~/catkin_ws/src /opt/ros/kinetic https://raw.githubusercontent.com/tu-darmstadt-ros-pkg/hector_quadrotor/kinetic-devel/hector_quadrotor.rosinstall
+```
 
 Note that there is currently no [latest stable package release](http://wiki.ros.org/hector_quadrotor) under kinetic (just the `kinetic-devel` branch).
 
-Also note that you need to send an "enable motors" command (rosservice call /enablemotors true) to the simulated motors in order for the quadrotor to respond to commands to `/command/twist`.
+Also note that you need to send an "enable motors" command (`rosservice call /enablemotors true`) to the simulated motors in order for the quadrotor to respond to commands to `/command/twist`.
 
 ROS Tutorials and Gazebo Tutorials:
 -----------------------------------
