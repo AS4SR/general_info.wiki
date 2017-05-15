@@ -51,7 +51,7 @@ git clone -b kinetic-devel https://github.com/tu-darmstadt-ros-pkg/hector_quadro
 Or you can get the latest stable package release for kinetic instead:
 ```
 sudo apt update
-sudo apt install hector_quadrotor
+sudo apt install ros-kinetic-hector-quadrotor
 ```
 
 ROS Tutorials and Gazebo Tutorials:
