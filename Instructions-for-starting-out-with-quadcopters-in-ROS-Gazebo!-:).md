@@ -41,6 +41,8 @@ From here, you can start playing with ROS and Gazebo and get different models fl
 Further stuff:
 ==============
 
+*** IN-PROGRESS! INSTRUCTIONS NOT YET VIABLE!! ***
+
 Robot packages:
 ---------------
 For quadcopters, the ROS package [hector_quadrotor](https://github.com/tu-darmstadt-ros-pkg/hector_quadrotor/tree/kinetic-devel) has a `kinetic-devel` branch that you can 'git clone' to your catkin workspace (`~/catkin_ws`).
@@ -60,6 +62,13 @@ sudo apt install ros-kinetic-joystick-drivers # joy(?)
 sudo apt install ros-kinetic-teleop-twist-keyboard # for non-joystick / keyboard-teleop instead
 
 sudo apt install ros-kinetic-effort-controllers ros-kinetic-joint-state-controller ros-kinetic-joint-trajectory-controller # grabbing more default controllers...
+sudo apt install ros-kinetic-ros-control ros-kinetic-ros-controllers
+sudo apt install ros-kinetic-yocs-controllers ros-kinetic-yocs-diff-drive-pose-controller ros-kinetic-yocs-safety-controller
+sudo apt install ros-kinetic-robot-controllers
+sudo apt install ros-kinetic-moveit-ros-control-interface ros-kinetic-moveit-sim-controller ros-kinetic-moveit-fake-controller-manager ros-kinetic-moveit-controller-manager-example
+
+# random hector pkgs
+sudo apt ros-kinetic-hector-components-description ros-kinetic-hector-imu-tools ros-kinetic-hector-object-tracker ros-kinetic-hector-sensors-gazebo ros-kinetic-hector-worldmodel
 
 # trying to get pr2_teleop installed, in case that helps with some dependencies...
 #git clone https://github.com/pr2/pr2_apps.git
