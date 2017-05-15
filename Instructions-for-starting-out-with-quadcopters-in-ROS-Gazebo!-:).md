@@ -78,6 +78,18 @@ rosinstall ~/catkin_ws/src /opt/ros/kinetic https://raw.githubusercontent.com/tu
 
 Note that there is currently no [latest stable package release](http://wiki.ros.org/hector_quadrotor) under kinetic (just the `kinetic-devel` branch).
 
+Last working version (on Jishu's machine):
+```
+sudo apt install python-wstool
+mkdir ~/hector_quadrotor_tutorial
+cd ~/hector_quadrotor_tutorial
+wstool init src https://raw.githubusercontent.com/medhijk/hector_quadrotor/indigo-devel/tutorials.rosinstall
+sudo apt install ros-kinetic-geographic-msgs
+cd ~/hector_quadrotor_tutorial
+catkin_make
+source devel/setup.bash
+```
+
 Also note that you need to send an "enable motors" command (`rosservice call /enablemotors true`) to the simulated motors in order for the quadrotor to respond to commands to `/cmd_vel` as a `geometry_msgs/Twist`.
 
 ROS Tutorials and Gazebo Tutorials:
