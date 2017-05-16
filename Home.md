@@ -26,7 +26,7 @@ See [this other wiki page](https://github.com/cmcghan/vagrant-rss/wiki) for more
 
 ## License modification:
 
-Note that we use the **BSD 3-clause** license here. **This should not be changed**.
+Note that we use the **BSD 3-clause** license here. **This license file should not be changed**.
 
 ### Brief explanation for students:
 
@@ -41,9 +41,13 @@ As an example, the abbreviated one we use for all new, original work for this pa
 
 ### Longer explanation:
 
-If you contribute to projects in this repository group and work at a UC institution, or on a project funded by a UC institution, then you are "covered" already under the copyright heading. It is recommended that, at minimum, you add your name to the `AUTHORS` file listing, in order to receive due credit for your work :)
+If you contribute to projects in this repository group and work at a UC institution, or on a project funded by a UC institution, then you are "covered" already under the copyright heading (and sending us pull requests is explicit and tacit agreement to the CLA). However, it is recommended that, at minimum, you add your name to the `AUTHORS` file listing, in order to receive due credit for your work :)
 
-If you work at another institution or company, or are helping in your own unfunded time off-the-clock, then you should be covered under the `"Additional copyright may be held by others, as reflected in the commit history."` line. Please add your name to the `AUTHORS` file listing. If you become a major contributor, then please do add your institution to the list at the top of the `LICENSE` file!
+If you work at another institution or company, or are helping in your own unfunded time off-the-clock, then you should be covered under the `"Additional copyright may be held by others, as reflected in the commit history."` line.
+* If you are working on your own personal copy, then please add your name to the `AUTHORS` file listing.
+* If you make major changes to the files, or add new files, on the order of being a major contributor, you have two options:
+    * If you wish to become a contributor and push your changes to one of our main repositories, then you will be subject to our CLA (Contributor License Agreement). **The act of submitting to us a pull request is explicit and tacit agreement to our CLA.** (More information will be added shortly, but in plain english: by submitting a pull request, you are declaring that the code and other files you are contributing is yours, you are declaring that you have the right to license what you are contributing, you are agreeing to license your contribution under the license for that project, and you are granting the right to distribute your contribution with the project code.)
+    * If you are keeping your repository separate, then please add an institutional license file of your own (e.g., `LICENSE-2`) to the top-level directory of the repository, with your institution listed in that new license file. You must keep the original `LICENSE` file in your repository, without modification. It is recommended that you also create a `README.md` or `README.txt` file (or modify the pre-existing file) and add an explanation that the original code is Copyright (c) University of Cincinnati, and that your institution retains copyright (via the new license file, or whatever form your copyright interest takes) for the modifications you have made to the original code.
 
 ### Example templates:
 
@@ -72,6 +76,8 @@ or (if the file is wholly your own original work):
 ### References:
 
 As a start, see [this other wiki page](https://github.com/cmcghan/vagrant-rss/wiki) for an explanation of "from-scratch" license modification for a similar open-source project.
+
+(And some references on the CLA stuff, if you're interested in reading up more on it: [link](https://www.quora.com/If-I-make-a-project-with-the-MIT-license-do-contributors-own-the-code-that-they-commit), [link](https://softwareengineering.stackexchange.com/questions/308909/how-to-manage-copyright-notices-from-contributors-to-a-bsd-licensed-project), [link](https://docs.google.com/forms/d/e/1FAIpQLSd7JzGhGR-B9pFrg2byt2tnRjMqJtpnA0Yktl4dwy0-4tGo8g/viewform?formkey=dGUwejFfbDhDYXR4bVFMRG1TUENqLWc6MQ), [link](http://www.openucx.org/wp-content/uploads/2016/01/ucx-individual-contributor-agrement-v1.3.pdf), [link](https://jacobian.org/writing/contributor-license-agreements/), [link](https://softwareengineering.stackexchange.com/questions/185566/does-a-bsd-licensed-project-need-a-signed-statement-from-each-contributor) )
 
 For general license text / the LICENSE copyright-owner(s)-wording, we use these two sources as a guideline:
 * https://github.com/tulip-control/tulip-control/blob/master/LICENSE -- main text of the BSD 3-clause license
