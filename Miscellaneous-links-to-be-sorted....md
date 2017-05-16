@@ -6,5 +6,6 @@ Videos to look into (is there open-source code available?)
 Code to look at (and gank/use?):
 --------------------------------
 * rospy_message_converter: github page ([baalexander](https://github.com/baalexander/rospy_message_converter)) and ROS wiki page ([link](http://wiki.ros.org/rospy_message_converter))
+* Wil Selby ROS Integration ([link](https://www.wilselby.com/research/ros-integration/))
 
 --eof--
