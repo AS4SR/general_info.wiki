@@ -14,7 +14,7 @@
 == Related: ==
 * Dronecode is a project with [https://www.dronecode.org/source_code/ open-source code], encompassing several respositories:
 ** the [https://github.com/Dronecode/ Dronecode] main organization repo
-** [https://github.com/mavlink/qgroundcontrol QGroundControl Ground Control Station
+** [https://github.com/mavlink/qgroundcontrol QGroundControl] Ground Control Station
 ** [https://github.com/PX4 PX4] flight stack
 ** [https://github.com/mavlink MAVLink] comms code
 ** [https://github.com/dronekit DroneKit] and [https://github.com/ros ROS] APIs
