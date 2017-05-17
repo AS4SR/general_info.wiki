@@ -1,5 +1,7 @@
 __TOC__
 
+== Before you start...==
+
 Note that having URDF model files that work in <code>rviz</code> isn't enough to have a controllable model that "just works" in Gazebo -- you need to convert your base URDF files to add inertia, collision, and controllable property elements to the models, as well as gazebo tags; you may also need to create a specific .gazebo file, as well. (Sometimes .xacro files will make life easier.) See the tutorials below.
 
 Most files used in Gazebo are automatically converted from URDF to [http://sdformat.org/spec SDF format]. It's useful to write the files in URDF XML format rather than SDF XML format, though, because with URDF you can use ROS's <code>xacro</code> code macros to automatically stitch files together, add or pass parameters, etc.
@@ -12,6 +14,13 @@ Most files used in Gazebo are automatically converted from URDF to [http://sdfor
 * Friction tutorial for Gazebo: [http://gazebosim.org/tutorials?tut=friction link]
 
 <hr>
+
+== Cool things to know about Gazebo 7 ==
+* As per [http://spectrum.ieee.org/automaton/robotics/robotics-software/latest-version-of-gazebo-simulator this article], Gazebo 7+ has:
+** a graphical model editor that you can take advantage of (tutorial is here: [http://gazebosim.org/tutorials?cat=install&tut=model_editor&ver=7%2B link])
+*** it also has a building editor, see: [http://gazebosim.org/tutorials?tut=building_editor link])
+** simulation environment(s) for FIRST Robotics and Robocup 2016
+** an aerodynamics plugin (for an example with a Cessna C-172 model, see: [http://gazebosim.org/tutorials?tut=aerodynamics&cat=plugins link])
 
 == ROS+gazebo model, normal issues ==
 
