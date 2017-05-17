@@ -50,7 +50,7 @@ For quadcopters, the ROS package [hector_quadrotor](https://github.com/tu-darmst
 
 Note that there is currently no [latest stable package release](http://wiki.ros.org/hector_quadrotor) under kinetic (just the `kinetic-devel` branch). You need to do a "manual" install (rather than `sudo apt install ros-kinetic-hector-quadrotor` or similar -- see below).
 
-***<u>Note that this procedure only works for Ubuntu 16.04 LTS with ROS kinetic.</u> This does <u>not</u> work under "Bash on Ubuntu on Windows" for Windows 10, due to issues with ros_comm! (See [link](https://github.com/Microsoft/BashOnWindows/issues/1391) and [link](http://answers.ros.org/question/238646/installing-ros-on-ubuntu-bash-in-windows-10/) for more information. As of 2017-05-17 and the Windows Creators Update version of the Windows Subsystem for Linux (WSL), you may be able to install and compile under bash on Win10, but if you try running `roslaunch hector_quadrotor_demo indoor_slam_gazebo.launch`, because of the `ros_comm` TCP/IP stack issues, the `controller_manager` will 'warn' that it isn't able to load the controllers, and none of the services necessary to control the UAV (e.g., `/enablemotors`, any of the `/controller_manager/*`) are loaded (see `rosservice list`).)***
+***<u>Note that this procedure only works for Ubuntu 16.04 LTS with ROS kinetic.</u> This does <u>not</u> work under "Bash on Ubuntu on Windows" for Windows 10, due to issues with ros_comm! (See [link](https://github.com/Microsoft/BashOnWindows/issues/1391) and [link](http://answers.ros.org/question/238646/installing-ros-on-ubuntu-bash-in-windows-10/) for more information. As of 2017-05-17 and the Windows Creators Update version of the Windows Subsystem for Linux (WSL), you may be able to install and compile under bash on Win10, but if you try running `roslaunch hector_quadrotor_demo indoor_slam_gazebo.launch`, because of the `ros_comm` TCP/IP stack issues, the `controller_manager` will 'warn' that it isn't able to load the controllers, and none of the services necessary to control the UAV are loaded (e.g., `rosservice list` does now show `/enablemotors` or any of the `/controller_manager/*` services, (an example of what you should see is here: [link](http://answers.ros.org/question/214712/gazebo-controller-spawner-warning/?answer=214731#post-id-214731).)***
 
 Under the assumption that your catkin workspace is `~/catkin_ws`, you have three choices of installation method:
 * Install manually using git:
@@ -108,7 +108,7 @@ To run:
     rosservice call /enablemotors true # so the "motors" will respond to `geometry_msgs/Twist` commands to `/cmd_vel`
     rosrun teleop_twist_keyboard teleop_twist_keyboard.py
     ```
-(An alternative to `teleop_twist_keyboard` is [lharikrishnan1993/hector_keyboard_teleop](https://github.com/lharikrishnan1993/hector_keyboard_teleop), noted at the ROS wiki site: [link](http://wiki.ros.org/hector_quadrotor_teleop).)
+(An alternative to `teleop_twist_keyboard` is [lharikrishnan1993/hector_keyboard_teleop](https://github.com/lharikrishnan1993/hector_keyboard_teleop), noted at the ROS wiki site ([link](http://wiki.ros.org/hector_quadrotor_teleop)).)
 
 ROS Tutorials and Gazebo Tutorials:
 -----------------------------------
