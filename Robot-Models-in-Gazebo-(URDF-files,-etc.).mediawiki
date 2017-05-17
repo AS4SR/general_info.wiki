@@ -1,0 +1,39 @@
+__TOC__
+
+Note that having URDF model files that work in <code>rviz</code> isn't enough to have a controllable model that "jsut works" in Gazebo -- you need to add inertia, collision, and controllable property elements to the models, and create a specific .gazebo file, as well. (Sometimes .xacro files will make life easier.) See the tutorials below.
+
+== Tutorials ==
+
+* URDF model tutorial for Gazebo: [http://gazebosim.org/tutorials/?tut=ros_urdf link]
+* Contact sensor tutorial for Gazebo: [http://gazebosim.org/tutorials?tut=contact_sensor link]
+* Adding Physical and Collision Properties to a URDF Model tutorial: [http://wiki.ros.org/urdf/Tutorials/Adding%20Physical%20and%20Collision%20Properties%20to%20a%20URDF%20Model link]
+* Friction tutorial for Gazebo: [http://gazebosim.org/tutorials?tut=friction link]
+
+<hr>
+
+== ROS+gazebo model, normal issues ==
+
+=== Issues with "exploding robots": ===
+
+These are usually/generally caused by one or more of the following:
+* a too-large JointVelocityController derivative gain in the PID controller (fix by making it smaller)
+* PID values in general are too big (fix by making them smaller)
+* inertia values of the robot too small (fix by making them bigger)
+
+It could also be problems with the setup of the <code><collision></code> tag (overlaps in collision objects between two or more joints, etc.), or the joint limits (e.g., you start a joint at a default joint angle that's outside the limits).
+
+If fixing the above doesn't solve the issue...
+* it may be "typical numerical instability of the current constraint solver. The redundant contacts of the cylinder/box with the ground has made the system stiff enough that your solution [j]itters/fails to converge."
+* recommended solutions are:
+** "switch to single contact (e.g. use spheres, trimeshes, etc) or shorten the moment arm between the two contacts on the same [geometric object] with the ground, [e.g.]... shorten your [geometric object] so the length is say 0.05m instead of 0.145m, your simulation will be stable"
+** "reduce mass ratio between the base and the [e.g.] wheels...  heavy objects sitting on top of light objects produces an ill conditioned system for ode formulation"
+** "lower <code><stepTime></code>, increase <code><quickStepIters></code> or decrease <code><quickStepW></code> ... [for a stable but] slower simulation" (see: [http://gazebosim.org/tutorials?tut=modifying_world link], [http://gazebosim.org/tutorials?tut=preset_manager&cat=physics link], and [http://sdformat.org/spec?elem=physics link])
+** "increase the [object's] inertia"
+*** "A[n] inertia matrix [with] diagonal terms that [are] lower than mass / 1000.0 makes the item unstable (w/ ground at least). Using standard inertia matrix for cubes, cylinders or spheres works good enough." (see: [https://github.com/awesomebytes/gazebo_tests link])
+*** Steps to fix:
+**** If there are any diagonal inertia values (ixx iyy izz) in the object that are less than 0.001, change them to 0.001 (or higher)
+**** Back-calculate from the new/revised inertia matrix what the mass should be for the object
+**** Update the mass for the object (but keep the center of mass the same)
+*** See also: [http://answers.gazebosim.org/question/4372/the-inertia-matrix-explained/ explanation of inertia matrix], and [http://gazebosim.org/tutorials?tut=inertia&cat=build_robot tutorial for computing the mass & center of mass & inertia matrix for a part from mesh files]
+
+References: [http://answers.gazebosim.org/question/4102/my-robot-blows-up-when-i-launch-the-controllers-update-2/ link], [http://ros-users.122217.n3.nabble.com/gazebo-robot-model-dances-td1601337.html link]
