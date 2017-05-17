@@ -8,7 +8,7 @@ __TOC__
 * Wil Selby ROS Integration ([https://www.wilselby.com/research/ros-integration/ link]) and the github repository ([https://github.com/wilselby/ROS_quadrotor_simulator link])
 * Autopilot for hector_quadrotor: github page ([https://github.com/AlessioTonioni/Autonomous-Flight-ROS AlessioTonioni/Autonomous-Flight-ROS])
 * Aerodynamics plugin for Gazebo: ([http://gazebosim.org/tutorials?tut=aerodynamics&cat=plugins link])
-* Path planning for moving quadrotor in 3D using ROS: github repository ([https://github.com/DaikiMaekawa/quadrotor_moveit_nav])
+* Path planning for moving quadrotor in 3D using ROS: github repository ([https://github.com/DaikiMaekawa/quadrotor_moveit_nav DaikiMaekawa/quadrotor_moveit_nav])
 
 <hr>
 <hr>
