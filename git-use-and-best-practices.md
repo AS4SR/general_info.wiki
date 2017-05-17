@@ -40,10 +40,3 @@
     $ touch .keep
 
 in the folder(s) you wish to be uploaded to github, then do a `git add` to those directories(/the `keep` files within each of those subfolders).
-
-## Additional references
-
-### For markdown text (for your README.md files):
-* [Markdown basics](http://markdown-guide.readthedocs.io/en/latest/basics.html) and [Markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
-* Nesting codeblocks within a list: [link](http://meta.stackexchange.com/questions/3792/how-to-nest-code-within-a-list-using-markdown)
-* adding spaces/indentation using html (`&nbsp;`), see: [link](http://stackoverflow.com/questions/6046263/how-to-indent-a-few-lines-in-markdown-markup)
