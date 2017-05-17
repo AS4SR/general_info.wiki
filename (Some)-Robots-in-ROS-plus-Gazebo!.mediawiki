@@ -1,0 +1,131 @@
+Master list provided at ROS wiki site: http://wiki.ros.org/Robots
+
+__TOC__
+
+<hr>
+<hr>
+== Used in current AS4SR projects: ==
+
+=== -- Rover systems -- ===
+
+==== Turtlebot: ====
+* [http://learn.turtlebot.com/ Landing page] for turtlebot tutorials and [http://wiki.ros.org/turtlebot/Tutorials/indigo/Turtlebot%20Installation package installation instructions] for ROS indigo + gazebo (e.g., [http://wiki.ros.org/turtlebot_simulator turtlebot_simulator])
+** [http://learn.turtlebot.com/2015/02/03/3/ gazebo + rviz tutorial] for ROS indigo
+*** for Kinect driver installation on Turtlebot netbook, see also: [http://learn.turtlebot.com/2015/02/01/5/ link]
+* [http://wiki.ros.org/Robots/TurtleBot ROS wiki page] with more straightforward turtlebot tutorials
+
+<hr>
+=== -- Manipulator systems -- ===
+
+==== WidowX arm: ====
+* [https://github.com/RobotnikAutomation/widowx_arm RobotnikAutomation/widowx_arm] -- official ROS packages
+** for an example of gazebo integration, see the [https://github.com/CRUMBproject/ROS "CRUMBproject/ROS"] page on the combined turtlebot+WidowX system, as-given below
+
+==== Inmoov dual-manipulator system: ====
+* [https://github.com/MatthewVerbryke/inmoov_ros MatthewVerbryke/inmoov_ros] -- amalgam of two other Inmoov repositories, being written to include a working Inmoov model in gazebo7 + ROS kinetic with the 'correct' hands
+
+===== Dual-arm manipulation info: =====
+* Dual-arm manipulation - a survey: [http://www.sciencedirect.com/science/article/pii/S092188901200108X paper link]
+* Theory and Implementation of Dual-Arm Manipulation Planning: [http://people.csail.mit.edu/jingjin/ICRA15/A-10.pdf paper link, direct to pdf]
+* Google search, <code>dual arm manipulation</code>: [https://www.google.com/search?q=dual+arm+manipulation&oq=dual+arm+manipulation&aqs=chrome..69i57.2754j0j7&sourceid=chrome&ie=UTF-8 link]
+
+<hr>
+=== -- Combined systems -- ===
+
+==== UAV + small balsa-wood manipulator arm: ====
+* ((in-progress))
+* UAV = DJI Flame Wheel (suggested by Brian)
+** available at UAV Master Lab
+** https://www.dji.com/flame-wheel-arf -- no known gazebo model for UAV
+* tutorials on creating gazebo(/sdf) files for a combined system
+** create a simple gripper: [http://gazebosim.org/tutorials/?tut=simple_gripper link]
+** combine the two separate robotic systems: [http://gazebosim.org/tutorials?tut=attach_gripper link]
+
+===== Gazebo model files for Aerial Manipulator (work still in-progress): =====
+* [https://github.com/medhijk/Aerial-Manipulator medhijk/Aerial-Manipulator] -- integration of simple gripper arm with [https://github.com/tu-darmstadt-ros-pkg/hector_quadrotor/tree/kinetic-devel hector_quadrotor] on gazebo 7, sdf and config files
+
+<hr>
+<hr>
+== Used in other UC labs: ==
+
+=== Used by Prof. Kelly Cohen's students in the UAV M.A.S.T.E.R. Lab: ===
+
+* mavros: [http://wiki.ros.org/mavros ROS Wiki page]
+* hector_quadrotor: [http://wiki.ros.org/hector_quadrotor ROS Wiki page] and [https://github.com/tu-darmstadt-ros-pkg/hector_quadrotor/tree/kinetic-devel github page]
+** keyboard control: [http://answers.ros.org/question/217686/controlling-hector-quadrotor-with-keyboard/ example]
+** remember to enable the motors first before you start trying to send <code>geometry_msgs/Twist</code> commands to <code>/cmd_vel</code> via:
+<pre>
+$ cd ~/catkin_ws
+$ source devel/setup.bash
+$ rosservice call /enable_motors true
+</pre>
+
+<hr>
+=== Used by Robotics Team @UC: ===
+* move_base: [http://wiki.ros.org/move_base ROS Wiki page]
+* ...
+
+<hr>
+<hr>
+== For reference: ==
+
+=== -- Rover systems -- ===
+
+==== Pioneer 3-DX: ====
+* [https://github.com/cmcghan/PioneerModel cmcghan/PioneerModel] -- updated for {ROS indigo + gazebo 2, ROS jade + gazebo 5}, uses the ROSARIA interface
+* [https://github.com/MobileRobots/amr-ros-config original model] from Adept MobileRobots and the [http://wiki.ros.org/Robots/AMR_Pioneer_Compatible ROS website] discussing the different available controllers/interfaces
+
+<hr>
+=== -- Manipulator systems -- ===
+
+==== Robonaut2: ====
+* [http://wiki.ros.org/Robots/Robonaut2 ROS wiki page] and [https://gitlab.com/nasa-jsc-robotics/robonaut2/wikis/R2%20Gazebo%20Simulation installation+runtime instructions] for ROS indigo + gazebo5
+
+==== DRC (DARPA Grand Robotics Challenge) setup: ====
+* [https://bitbucket.org/osrf/drcsim Bitbucket landing page] and [https://bitbucket.org/osrf/drcsim/wiki/Home wiki page]
+** [http://gazebosim.org/tutorials?cat=drcsim Gazebo-DRCSim tutorial listing] and [http://gazebosim.org/tutorials?tut=drcsim_install&cat=drcsim installation page]
+
+===== Robots related to the DRC (random-ish listing): =====
+* Walk-Man paper, with links to gitlab repositories: [http://journal.frontiersin.org/article/10.3389/frobt.2016.00025/full link]
+* Team ViGIR github repositories, including FlexBE behavior engine: [https://github.com/team-vigir link]
+
+<hr>
+=== -- Underwater vehicles -- ===
+
+==== UWSim + freefloating_gazebo(_demo): ====
+* UWSim:
+** [http://wiki.ros.org/uwsim ROS wiki page] and [http://www.irs.uji.es/uwsim/wiki/index.php?title=Installing_UWSim installation instructions] for the UWSim package
+** http://www.irs.uji.es/uwsim/ -- main website for the project
+* free_floating_gazebo:
+** [https://github.com/freefloating-gazebo/freefloating_gazebo freefloating-gazebo/freefloating_gazebo] -- base packages for gazebo plugins for UWSim
+** [https://github.com/freefloating-gazebo/freefloating_gazebo_demo freefloating-gazebo/freefloating_gazebo_demo] -- demo package that includes example AUV glider model with manipulator arm + controller interface
+
+<hr>
+=== -- Unmanned Air Vehicles (UAVs) -- ===
+
+==== Parrot Drones: ====
+* [http://wiki.ros.org/ardrone_autonomy ROS wiki page (ardrone_autonomy)] for Parrot AR-Drone 1.0 and 2.0
+** [http://wiki.ros.org/tum_simulatorROS wiki page for tum_simulator] -- gives gazebo functionality, based on the work done by [http://wiki.ros.org/tu-darmstadt-ros-pkg/ these folks]
+*** original [https://github.com/tum-vision/tum_simulator tum-vision] for ROS hydro
+*** newer [https://github.com/dougvk/tum_simulator dougvk] for ROS indigo
+*** ...but note that each is old, has been forked and modded since -- see: [https://github.com/tum-vision/tum_simulator/network tum-vision graph] and [https://github.com/dougvk/tum_simulator/network dougvk graph])
+*** [https://github.com/thinclab/thinc_simulator thinclab/thinc_simulator] -- tum-vision fork for multiple drones
+*** [https://github.com/hoangtungdinh/tum_simulator hoangtungdinh] or [https://github.com/pandora-auth-ros-pkg/tum_simulator pandora-auth-ros-pkg] -- dougvk forks that claim to have more realistic dynamics
+* [http://wiki.ros.org/bebop_autonomy ROS wiki page (bebop_autonomy)] for Parrot Bebop drone
+** [https://github.com/ayushgaud/rotors_simulator ayushgaud/rotors_simulator] -- gazebo model for the Parrot Bebop drone (that uses the ETH RotorS package)
+*** found through a [http://answers.ros.org/question/238596/is-there-a-ros-simulation-for-parrot-bebop-drone-2-using-bebop_autonomy/ short] but [https://github.com/AutonomyLab/bebop_autonomy/issues/60 circuitous] [http://stackoverflow.com/questions/41326090/how-to-fly-a-parrot-bebop-drone-in-tum-simulator/41365756#41365756 route]
+
+<hr>
+=== -- Combined systems -- ===
+
+==== Turtlebot + WidowX arm (CRUMBproject) ====
+* [https://github.com/CRUMBproject/ROS CRUMBproject/ROS] -- see also the University of Málaga's [http://babel.isa.uma.es/crumb/index.php/category/work/ros-simulator/ project website] for the combined system
+** this could be moved forward by connecting this to [https://github.com/KCL-Planning/ROSPlan ROS Plan] (which already has actions for the [https://github.com/KCL-Planning/ROSPlan/wiki/b.-Get-Started-with-ROSPlan turtlebot] and has an interface for the [https://github.com/KCL-Planning/ROSPlan_interface_Turtlebot2 turtlebot2])
+*** Documentation / wiki site is here: [https://github.com/KCL-Planning/ROSPlan/wiki link]
+** this could be expanded by adding actions for the manipulator arm in PDDL
+*** see downward [http://wiki.ros.org/downward ROS wiki page] and [https://github.com/phuicy/downward github page] for a very basic PDDL planner, which might be easier to start with than the more advanced ROS Plan Framework
+
+<hr>
+<hr>
+
+--eof--
