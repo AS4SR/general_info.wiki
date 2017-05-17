@@ -25,9 +25,6 @@ Master list provided at ROS wiki site: <http://wiki.ros.org/Robots>
 ---
 ### -- Combined systems --
 
-#### Turtlebot + WidowX arm
-* [CRUMBproject/ROS](https://github.com/CRUMBproject/ROS) -- see also the University of Málaga's [project website](http://babel.isa.uma.es/crumb/index.php/category/work/ros-simulator/) for the combined system
-
 #### UAV + small balsa-wood manipulator arm: 
 * ((in-progress))
 * UAV = DJI Flame Wheel (suggested by Brian)
@@ -90,6 +87,12 @@ Master list provided at ROS wiki site: <http://wiki.ros.org/Robots>
 * [ROS wiki page (bebop_autonomy)](http://wiki.ros.org/bebop_autonomy) for Parrot Bebop drone
     * [ayushgaud/rotors_simulator](https://github.com/ayushgaud/rotors_simulator) -- gazebo model for the Parrot Bebop drone (that uses the ETH RotorS package)
         * found through a [short](http://answers.ros.org/question/238596/is-there-a-ros-simulation-for-parrot-bebop-drone-2-using-bebop_autonomy/) but [circuitous](https://github.com/AutonomyLab/bebop_autonomy/issues/60) [route](http://stackoverflow.com/questions/41326090/how-to-fly-a-parrot-bebop-drone-in-tum-simulator/41365756#41365756)
+
+---
+### -- Combined systems --
+
+#### Turtlebot + WidowX arm
+* [CRUMBproject/ROS](https://github.com/CRUMBproject/ROS) -- see also the University of Málaga's [project website](http://babel.isa.uma.es/crumb/index.php/category/work/ros-simulator/) for the combined system
 
 ---
 ---
