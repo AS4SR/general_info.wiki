@@ -1,6 +1,6 @@
 == Gazebo support for VR headsets: ==
 
-Gazebo 3 through Gazebo 5 support the Oculus Rift DK1 headset (see [http://gazebosim.org/tutorials?cat=&tut=oculus&ver=3.0-5.0 link]). From Gazebo 6 onwards, the Oculus Rift DK2 has also been supported (see [http://gazebosim.org/tutorials?tut=oculus link]).
+Gazebo 3 through Gazebo 5 support the Oculus Rift DK1 headset (see [http://gazebosim.org/tutorials?cat=&tut=oculus&ver=3.0-5.0 link]). From Gazebo 6 onwards, both the Oculus Rift DK1 and DK2 have been supported (see [http://gazebosim.org/tutorials?tut=oculus link]).
 
 Instructions for getting the Oculus DK2 working with Gazebo 6+ are here: [http://gazebosim.org/tutorials?tut=oculus link] 
 
