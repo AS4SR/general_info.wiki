@@ -1,6 +1,6 @@
 __TOC__
 
-Note that having URDF model files that work in <code>rviz</code> isn't enough to have a controllable model that "jsut works" in Gazebo -- you need to add inertia, collision, and controllable property elements to the models, and create a specific .gazebo file, as well. (Sometimes .xacro files will make life easier.) See the tutorials below.
+Note that having URDF model files that work in <code>rviz</code> isn't enough to have a controllable model that "just works" in Gazebo -- you need to add inertia, collision, and controllable property elements to the models, and create a specific .gazebo file, as well. (Sometimes .xacro files will make life easier.) See the tutorials below.
 
 == Tutorials ==
 
