@@ -8,7 +8,7 @@ __TOC__
 
 === -- Rover systems -- ===
 
-==== Turtlebot: ====
+==== Turtlebot 2: ====
 * [http://learn.turtlebot.com/ Landing page] for turtlebot tutorials and [http://wiki.ros.org/turtlebot/Tutorials/indigo/Turtlebot%20Installation package installation instructions] for ROS indigo + gazebo (e.g., [http://wiki.ros.org/turtlebot_simulator turtlebot_simulator])
 ** [http://learn.turtlebot.com/2015/02/03/3/ gazebo + rviz tutorial] for ROS indigo
 *** for Kinect driver installation on Turtlebot netbook, see also: [http://learn.turtlebot.com/2015/02/01/5/ link]
