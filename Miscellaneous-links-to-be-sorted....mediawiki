@@ -4,10 +4,10 @@ __TOC__
 * ARSENL - Autonomous Swarm of 12, 20, 30, 50 UAVs - video: [https://wiki.nps.edu/display/~thchung/ARSENL link]
 
 == Code to look at (and gank/use?): ==
-* <code>rospy_message_converter</code>: github page ([https://github.com/baalexander/rospy_message_converter baalexander]) and ROS wiki page ([http://wiki.ros.org/rospy_message_converter link])
-* Wil Selby ROS Integration ([https://www.wilselby.com/research/ros-integration/ link]) and the github repository ([https://github.com/wilselby/ROS_quadrotor_simulator link])
-* Autopilot for hector_quadrotor: github page ([https://github.com/AlessioTonioni/Autonomous-Flight-ROS AlessioTonioni/Autonomous-Flight-ROS])
-* Aerodynamics plugin for Gazebo: ([http://gazebosim.org/tutorials?tut=aerodynamics&cat=plugins link])
+* <code>rospy_message_converter</code>: [https://github.com/baalexander/rospy_message_converter baalexander github page] and [http://wiki.ros.org/rospy_message_converter ROS wiki page]
+* Wil Selby ROS Integration: [https://www.wilselby.com/research/ros-integration/ main link] and [https://github.com/wilselby/ROS_quadrotor_simulator github page])
+* Autopilot for hector_quadrotor: [https://github.com/AlessioTonioni/Autonomous-Flight-ROS github page]
+* Aerodynamics plugin for Gazebo: [http://gazebosim.org/tutorials?tut=aerodynamics&cat=plugins link]
 
 <hr>
 <hr>
