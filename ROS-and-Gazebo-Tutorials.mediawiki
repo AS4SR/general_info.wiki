@@ -12,7 +12,7 @@
 ** note that this repo uses parts of [https://github.com/ethz-asl/rotors_simulator ethz-asl's RotorS MAV gazebo simulator] for AsTec multirotors (not the debatably newer one at [https://github.com/ayushgaud/rotors_simulator ayushgaud/rotors_simulator]), and is apparently currently planned to be folded back into the ethz-asl repository
 
 == Related: ==
-* From https://www.dronecode.org/source_code/: Dronecode is a project with [https://www.dronecode.org/source_code/ open-source code], encompassing several respositories:
+* Dronecode is a project with [https://www.dronecode.org/source_code/ open-source code], encompassing several respositories:
 ** the [https://github.com/Dronecode/ Dronecode] main organization repo
 ** [https://github.com/mavlink/qgroundcontrol QGroundControl Ground Control Station
 ** [https://github.com/PX4 PX4] flight stack
