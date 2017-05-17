@@ -149,11 +149,11 @@ References: [http://answers.gazebosim.org/question/4102/my-robot-blows-up-when-i
 * hector_quadrotor: [http://wiki.ros.org/hector_quadrotor ROS Wiki page] and [https://github.com/tu-darmstadt-ros-pkg/hector_quadrotor/tree/kinetic-devel github page]
 ** keyboard control: [http://answers.ros.org/question/217686/controlling-hector-quadrotor-with-keyboard/ example]
 ** remember to enable the motors first before you start trying to send <code>geometry_msgs/Twist</code> commands to <code>/cmd_vel</code> via:
-<source>
+<pre>
 $ cd ~/catkin_ws
 $ source devel/setup.bash
 $ rosservice call /enable_motors true
-</source>
+</pre>
 
 === Used by Robotics Team @UC: ===
 
