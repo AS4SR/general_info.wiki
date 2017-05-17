@@ -1,6 +1,8 @@
 __TOC__
 
-Note that having URDF model files that work in <code>rviz</code> isn't enough to have a controllable model that "just works" in Gazebo -- you need to add inertia, collision, and controllable property elements to the models, and create a specific .gazebo file, as well. (Sometimes .xacro files will make life easier.) See the tutorials below.
+Note that having URDF model files that work in <code>rviz</code> isn't enough to have a controllable model that "just works" in Gazebo -- you need to convert your base URDF files to add inertia, collision, and controllable property elements to the models, as well as gazebo tags; you may also need to create a specific .gazebo file, as well. (Sometimes .xacro files will make life easier.) See the tutorials below.
+
+Most files used in Gazebo are automatically converted from URDF to [http://sdformat.org/spec SDF format]. It's useful to write the files in URDF XML format rather than SDF XML format, though, because with URDF you can use ROS's <pre>xacro</pre> code macros to automatically stitch files together, add or pass parameters, etc.
 
 == Tutorials ==
 
