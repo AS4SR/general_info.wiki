@@ -16,9 +16,13 @@ Note that the [cmcghan/vagrant-rss](https://github.com/cmcghan/vagrant-rss/tree/
 
 ### Development tools in Ubuntu:
 
-Installation command to use at terminal prompt if editing files (under Ubuntu):
-
-    sudo apt-get install git git-gui git-cola meld gitg giggle geany spyder
+Installation commands to use at terminal prompt if editing files (under Ubuntu):
+* Git-related tools:  
+`sudo apt-get install git git-gui git-cola meld gitg giggle`
+* GUI version of apt(-get) and general IDEs:  
+`sudo apt install synaptic; sudo apt install geany spyder`
+* Text editors (gedit; Brackets: [link](http://brackets.io/), [link](https://github.com/adobe/brackets/wiki/Brackets-Linux-Guide)):  
+`sudo apt install gedit; sudo add-apt-repository ppa:webupd8team/brackets; sudo apt update; sudo apt install brackets`
 
 See [this other wiki page](https://github.com/cmcghan/vagrant-rss/wiki) for more information on what these programs are and can do for you.
 
