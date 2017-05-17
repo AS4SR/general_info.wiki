@@ -1,0 +1,7 @@
+Test page to try out syntax / wiki formatting! :)
+
+''emphasis''<br />
+'''bold'''<br />
+'''''emphasis and bold'''''
+
+--eof--
