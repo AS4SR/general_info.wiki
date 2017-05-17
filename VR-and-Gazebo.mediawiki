@@ -25,7 +25,7 @@ Note that we are currently ***NOT*** attempting to get the Oculus Rift CV1 worki
 *** In other words, Oculus would rather "force" developers to create VR programs that work properly, so that the update framerates and display resolutions are kept up to snuff / won't make people sick.
 * ...and yes, this is why it's likely easier to get the HTC Vive working with Gazebo's Oculus plugin than Oculus' own CV1 -- the Vive has a single hardware display like the DK1 and DK2
 
-=== VR-related: ===
+== Other VR-related resources: ==
 
 * MohitShridhar/oculus_gazebo_navigator: [https://github.com/MohitShridhar/oculus_gazebo_navigator github page] and [https://github.com/MohitShridhar/oculus_gazebo_navigator/wiki/1.-Installation-&-Setup Installation and Setup]
 * indoor localization using HTC Vive: [http://www.ros.org/news/2016/08/03mm-indoor-localization-with-ros-and-htc-vive.html news article] and [https://github.com/robosavvy/vive_ros github page]
