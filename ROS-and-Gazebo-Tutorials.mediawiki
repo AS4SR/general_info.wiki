@@ -8,7 +8,7 @@
 
 ==  Flight simulator for UAVs (using Gazebo): ==
 * [https://github.com/PX4/sitl_gazebo Gazebo for MAVLink SITL] -- see the webpage here for even more detailed instructions: [https://dev.px4.io/en/simulation/gazebo.html link]
-** note that "If you use this simulator in academic work, please cite RotorS as per the README [https://github.com/ethz-asl/rotors_simulator/blob/master/README.md at this link]."
+** note that "If you use this simulator in academic work, please cite RotorS as per the README [at this link:]" https://github.com/ethz-asl/rotors_simulator/blob/master/README.md
 ** note that this repo uses parts of [https://github.com/ethz-asl/rotors_simulator ethz-asl's RotorS MAV gazebo simulator] for AsTec multirotors (not the debatably newer one at [https://github.com/ayushgaud/rotors_simulator ayushgaud/rotors_simulator]), and is apparently currently planned to be folded back into the ethz-asl repository
 
 == Related: ==
