@@ -1,5 +1,5 @@
 If you have edit access and are modifying things here, please make sure that you use either one of two formats:
-* Markdown
+* Markdown  
 -OR-
 * MediaWiki
 
