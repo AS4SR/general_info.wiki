@@ -20,7 +20,7 @@ Installation commands to use at terminal prompt if editing files (under Ubuntu):
 * Git-related tools:  
 `sudo apt-get install git git-gui git-cola meld gitg giggle`
 * GUI version of apt(-get) and general IDEs:  
-`sudo apt install synaptic; sudo apt install geany spyder`
+`sudo apt install synaptic; sudo apt install geany geany-plugin-spellcheck spyder`
 * Text editors (gedit; Brackets: [link](http://brackets.io/), [link](https://github.com/adobe/brackets/wiki/Brackets-Linux-Guide)):  
 `sudo apt install gedit; sudo add-apt-repository ppa:webupd8team/brackets; sudo apt update; sudo apt install brackets`
 
