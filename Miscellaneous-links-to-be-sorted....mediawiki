@@ -11,6 +11,11 @@ __TOC__
 * Path planning for moving quadrotor in 3D using ROS: github repository ([https://github.com/DaikiMaekawa/quadrotor_moveit_nav DaikiMaekawa/quadrotor_moveit_nav])
 
 <hr>
+
+== Xbox controller on Ubuntu and ROS (driver installation, issues and fix): ==
+* Using an Xbox Controller on Ubuntu and ROS: ([https://andrewdai.co/xbox-controller-ros.html link])
+* Userspace Xbox/Xbox360 Gamepad Driver for Linux: [https://pingus.seul.org/~grumbel/xboxdrv/ xboxdrv]
+
 <hr>
 
 == Other random interesting-looking stuff from elsewhere that may or may not be useful to look into...: ==
