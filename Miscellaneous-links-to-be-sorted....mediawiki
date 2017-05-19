@@ -15,6 +15,7 @@ __TOC__
 == Xbox controller on Ubuntu and ROS (driver installation, issues and fix): ==
 * Using an Xbox Controller on Ubuntu and ROS: ([https://andrewdai.co/xbox-controller-ros.html link])
 * Userspace Xbox/Xbox360 Gamepad Driver for Linux: [https://pingus.seul.org/~grumbel/xboxdrv/ xboxdrv]
+Aside from the pure driver, xboxdrv also includes a rich set of configuration options that allow you to tweak the abilities of the virtual input devices that xboxdrv will create. This includes basic button and axis remapping, as well as more complicated things like mouse and keyboard emulation, auto-fire and throttle control emulation.
 
 <hr>
 
