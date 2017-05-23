@@ -5,6 +5,7 @@
     * To prevent some files from ever being added to a repo, create:
 * Advanced git procedures:
     * Updating a fork of another repository to include new branches from the original repo:
+    * Other good references:
 
 ---
 ---
@@ -109,3 +110,6 @@ You'll need to perform this update process for every new branch in the upstream 
 Once you have a branch from the upstream repo in your fork, though, you can update those branches from the github http/web interface using the pull request system, as usual.
 
 References: [link](https://help.github.com/articles/fork-a-repo/), [link](https://help.github.com/articles/syncing-a-fork/), [link](https://gist.github.com/blackfalcon/8428401), [link](https://stackoverflow.com/questions/4410091/github-import-upstream-branch-into-fork)
+
+=== Other good references: ===
+* https://github.com/git-tips/tips
