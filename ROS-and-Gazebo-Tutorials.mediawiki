@@ -19,3 +19,6 @@
 ** [https://github.com/mavlink MAVLink] comms code
 ** [https://github.com/dronekit DroneKit] and [https://github.com/ros ROS] APIs
 ** [https://github.com/Pixhawk Pixhawk] and [https://github.com/uavcan UAVCAN] firmware/hardware
+
+* Multiple robots in Gazebo(+rviz)
+** [https://github.com/applyhhj/ros_multi_robot_sim applyhhj/ros_multi_robot_sim] -- bash script similar in idea to vagrant-rss setup (ROS hydro, may need work)
