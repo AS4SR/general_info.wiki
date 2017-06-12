@@ -29,6 +29,9 @@ __TOC__
 * Theory and Implementation of Dual-Arm Manipulation Planning: [http://people.csail.mit.edu/jingjin/ICRA15/A-10.pdf paper link, direct to pdf]
 * Google search, <code>dual arm manipulation</code>: [https://www.google.com/search?q=dual+arm+manipulation&oq=dual+arm+manipulation&aqs=chrome..69i57.2754j0j7&sourceid=chrome&ie=UTF-8 link]
 
+===== NASA Space Robotics Challenge 2016 info: =====
+* [https://bitbucket.org/osrf/srcsim] -- Bitbucket site for the simulation code + models in ROS Indigo + Gazebo 7.0
+
 <hr>
 === -- Combined systems -- ===
 
