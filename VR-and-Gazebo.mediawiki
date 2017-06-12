@@ -34,5 +34,5 @@ Note that we are currently ***NOT*** attempting to get the Oculus Rift CV1 worki
 * short discussion on current VR devices supported by ROS/Gazebo: [https://www.quora.com/What-is-the-latest-VR-device-which-supports-ROS link]
 * oculus_rviz_plugins: [https://github.com/OSUrobotics/oculus_rviz_plugins/network github network diagram] and [https://github.com/OSUrobotics/oculus_rviz_plugins OSUrobotics github repo], FAQ says support is for Oculus DK2 ([https://github.com/OSUrobotics/oculus_rviz_plugins/wiki/FAQlink])
 
-
-* VR and Gazebo with Android (under ROS indigo): [https://www.safaribooksonline.com/library/view/ros-robotics-projects/9781783554713/ch11s09.html link]
+ROS Indigo:
+* VR and Gazebo with Android (online textbook, good resource): [https://www.safaribooksonline.com/library/view/ros-robotics-projects/9781783554713/ch11s09.html link]
