@@ -11,4 +11,4 @@ If it looks like you'll need a `__TOC__` (Table Of Contents) for the page, then 
 * adding spaces/indentation using html (`&nbsp;`), see: [link](http://stackoverflow.com/questions/6046263/how-to-indent-a-few-lines-in-markdown-markup)
 
 ### For MediaWiki text:
-* MediaWiki format help pages: [general formatting](https://www.mediawiki.org/wiki/Help:Formatting) and [the formatting of links](https://www.mediawiki.org/wiki/Help:Links)
+* MediaWiki format help pages: [general formatting](https://www.mediawiki.org/wiki/Help:Formatting), [adding links](https://www.mediawiki.org/wiki/Help:Links), and [adding tables](https://www.mediawiki.org/wiki/Help:Tables)
