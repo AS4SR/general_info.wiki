@@ -124,6 +124,7 @@ sudo apt ros-kinetic-hector-components-description ros-kinetic-hector-imu-tools 
 
 ==== Robonaut2: ====
 * [http://wiki.ros.org/Robots/Robonaut2 ROS wiki page] and [https://gitlab.com/nasa-jsc-robotics/robonaut2/wikis/R2%20Gazebo%20Simulation installation+runtime instructions] for ROS indigo + gazebo5
+** for the full list of nasa-jsc-repositories, click here: [https://gitlab.com/nasa-jsc-robotics/ link]
 
 ==== DRC (DARPA Grand Robotics Challenge) setup: ====
 * [https://bitbucket.org/osrf/drcsim Bitbucket landing page] and [https://bitbucket.org/osrf/drcsim/wiki/Home wiki page]
