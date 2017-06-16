@@ -3,6 +3,43 @@
 * http://gazebosim.org/tutorials?tut=ros_overview
 * http://gazebosim.org/tutorials?cat=guided_b&tut=guided_b2
 
+=== Recommended for ROS work: ===
+* <code>rqt_graph</code>, for visualizing nodes in real-time: [http://wiki.ros.org/ROS/Tutorials/UnderstandingTopics#ROS_Topics link]
+<pre># 'source ~/catkin_ws/devel/setup.bash' in each window, then:
+1$ roscore
+2$ rosrun rqt_graph rqt_graph</pre>
+** Qt GUI development for ROS [https://nimbus.unl.edu/2017/02/beginning-c-gui-development-in-ros/ in C++] and [http://wiki.ros.org/rqt/Tutorials/Writing%20a%20Python%20Plugin in Python] (mainly, for the creation of plugins that work with rqt)
+
+* ROSLab, high-level GUI editor for setting up skeleton code with nodes and topics (well-prior to run): [http://precise.github.io/ROSLab/ link] and [https://github.com/PRECISE/ROSLab github link]
+** with [http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=6843727 demo abstract] and [http://www.seas.upenn.edu/~nicbezzo/ROSLab.html tutorial demonstrations]
+** requires: eclipse (requires JDK 8+), e(fx)clipse, ???
+<pre>cd ~/Downloads
+git clone https://github.com/PRECISE/ROSLab.git
+cd ROSLab
+[[???]]
+</pre>
+
+=== Securing and Verifying Portions of ROS ===
+* Secure ROS(!! by SRI International, offshoot of Stanford University)
+** 
+
+* ROSGen (UPenn) -- NFM 2015 main paper [http://repository.upenn.edu/cgi/viewcontent.cgi?article=1831&context=cis_papers pdf] and main page for Coq code implementation ([https://rtg.cis.upenn.edu/HACMS/codegen.html html])
+** download [https://rtg.cis.upenn.edu/HACMS/rosgen.zip .zip file] and [https://rtg.cis.upenn.edu/HACMS/report.pdf technical report with VST specs]
+<pre>cd ~/Downloads && wget https://rtg.cis.upenn.edu/HACMS/rosgen.zip
+unzip rosgen.zip
+[[???]]</pre>
+** requires: (VST v1.8 works with CompCert 2.7.2 and Coq 8.6)
+*** CompCert ([http://compcert.inria.fr/ main page])
+<pre>cd ~/Downloads && wget https://github.com/ildyria/CompCert/archive/973a34753c95a3a3d2ddac582f196756f4c18ee6.zip
+unzip 973a34753c95a3a3d2ddac582f196756f4c18ee6.zip
+[[???]]</pre>
+*** VST (Verified Software Toolchain) ([http://vst.cs.princeton.edu/ link])
+<pre>cd ~/Downloads && wget http://vst.cs.princeton.edu/download/vst-1.8.tgz
+tar -xvzf vst-1.8.tgz
+[[???]]</pre>
+*** Coq (language) ([https://coq.inria.fr/ main page], [https://en.wikipedia.org/wiki/Coq Wikipedia link], [https://coq.inria.fr/a-short-introduction-to-coq basic intro])
+<pre>sudo apt install coq</pre>
+
 == Gazebo Tutorials with ROS for UAVs ==
 * https://magiccvs.byu.edu/wiki/Gazebo_Tutorials -- an excellent resource, has a lot of pages on more than "just" UAVs, everything from basic ROS and gazebo all the way up through creating and controlling your own UAV/MAV models
 
