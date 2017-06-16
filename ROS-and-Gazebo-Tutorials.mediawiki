@@ -26,8 +26,8 @@
 == Other: ==
 
 === Recommended for ROS work: ===
-* <code>rqt_graph</code>, for visualizing nodes in real-time: [http://wiki.ros.org/ROS/Tutorials/UnderstandingTopics#ROS_Topics link]
-<pre># 'source ~/catkin_ws/devel/setup.bash' in each window, then:
+* <code>rqt_graph</code>, for visualizing nodes in real-time: [http://wiki.ros.org/ROS/Tutorials/UnderstandingTopics#ROS_Topics link to tutorial]
+<pre># to run rqt_graph, 'source ~/catkin_ws/devel/setup.bash' in each window, then:
 1$ roscore
 2$ rosrun rqt_graph rqt_graph</pre>
 ** Qt GUI development for ROS [https://nimbus.unl.edu/2017/02/beginning-c-gui-development-in-ros/ in C++] and [http://wiki.ros.org/rqt/Tutorials/Writing%20a%20Python%20Plugin in Python] (mainly, for the creation of plugins that work with rqt)
