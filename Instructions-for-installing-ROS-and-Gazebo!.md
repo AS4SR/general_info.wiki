@@ -45,3 +45,14 @@ Then:
 * This is due to issues with ros_comm! (See [link](https://github.com/Microsoft/BashOnWindows/issues/1391) and [link](http://answers.ros.org/question/238646/installing-ros-on-ubuntu-bash-in-windows-10/) for more information.)
 * As of 2017-05-17 and the Windows Creators Update version of the Windows Subsystem for Linux (WSL), you may be able to install and compile under bash on Win10, but if you try running <code>roscore</code> and then <code>rostopic echo /rosout</code>, you'll get a TCP/IP warning/error after awhile, saying that you can't connect.
 * If you try running `roslaunch hector_quadrotor_demo indoor_slam_gazebo.launch`, because of the `ros_comm` TCP/IP stack issues, the `controller_manager` will 'warn' that it isn't able to load the controllers, and none of the services necessary to control the UAV are loaded -- `rosservice list` does now show `/enable_motors` or any of the `/controller_manager/*` services, an example of what you should see is here: [link](http://answers.ros.org/question/214712/gazebo-controller-spawner-warning/?answer=214731#post-id-214731)).
+
+### Partial fix of ros_comm issue (general pub-sub topics seem to work, hector_quadrotor still not working):
+* See: https://github.com/ros/ros_comm/pull/1069
+<pre>cd ~/Downloads && mkdir -p ros_comm_fix/src
+cd ros_comm_fix/src
+git clone -b transport_tcp_kinetic https://github.com/andyli/ros_comm.git
+catkin_init_workspace
+cd ..
+catkin_make
+catkin_make install
+</pre>
