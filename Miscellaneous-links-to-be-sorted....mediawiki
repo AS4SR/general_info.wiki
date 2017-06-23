@@ -35,14 +35,42 @@ __TOC__
 *** <code>cd v1</code>
 ** <u>Run with errors:</u> <code>java -jar roslab.jar</code>
 ** <u>Run eclipse:</u> <code>eclipse</code>
-*** <u>Load:</u> File->Import..., select "General->Archive File" and click Next, click "From archive file"'s "Browse...", navigate to and double-click on v1 directory and select roslab.jar and click "OK", set up a folder to import the files into under "Into folder..."'s "Browse..." (e.g., "roslab_v1"), then click "Finish" to exit the dialogue
-*** <u>Run:</u> in the Project Explorer click on roslab_v1 folder, then...?
+*** <u>Load:</u> "File->New->Project..." then "General->Project" and name it "roslab_v1", then "File->Import...", select "General->Archive File" and click Next, click "From archive file"'s "Browse...", navigate to directory holding v1.zip and select v1.zip and click "OK", then click "Finish" to exit the dialogue
+*** <u>Run:</u> (see [https://stackoverflow.com/questions/4505372/how-to-run-a-jar-file-in-eclipse link]) in the Project Explorer click on roslab_v1 folder, then "Run->External Tools->External Tools Configurations...", select Program then click on the "New" icon, click the "Main" tab, for "Location:" type "/usr/bin/java", for "Working Directory" type ${workspace_loc:/roslab_v1/v1}, for "Arguments" type "-jar ${workspace_loc:/roslab_v1/v1}/roslab.jar", click "Apply" then click "Run"
+**** From here on in, you can just click on "roslab_v1" and then click the "Run" icon (looks like a green play button)
+*** <u>Using ROSLab v1:</u> 
+**** <u>Create a configuration space:</u> right click on "Configurations" and click "New App Configuration...", then give your workspace a name
+***** YOU MUST DO THIS FIRST!! (otherwise, it'll error out every time -- you need a configuration first)
+**** <u>Add existing ROS Service to configuration</u>: right-click in the main area and select "Add component->ROS Service", select a pre-existing component type and give it a name, then Click "OK", and the thing should pop up in your space
+**** <u>Create new ROS Node</u>: Right-click on "User Defined Nodes" and select "New component type...", then give it a name and click "OK" to create the component, then right-click on the "<name>:ROS Node" and select "New port..." to add ports one at a time
+**** <u>Add existing ROS Node to configuration</u>: right-click in the main area and select "Add component->ROS Node", select an already-extant component type and give it a name, then Click "OK", and the thing should pop up in your space
+**** <u>Add a connection</u>: right-click in the main area and select "Add connection", then connect the pub-sub you want to connect (note that it won't let you connect topics that don't match in datatype)
+**** <u>Save your workspace:</u> click "File->Save Workspace As..." to save your current setup as a .wksp.xml file (give it a name)
+***** ''This saves everything in the left-side frame (your workspace + configurations) to an XML file''
+**** <u>Load a workspace:</u> click "File->Open Workspace..." to load a .wksp.xml file
+**** <u>ROS node creation</u>: right-click on your configuration file/folder and select "Generate ROS Node Bundle..." to save it as an ".cfg.xml" file -- it's recommended that you create an empty/clean directory to save the file into, since what it actually does here is generate subfolders for a C++ instantiation of the nodes
+***** ''This saves only those nodes that have at least one connection to/from them instantiated in the workspace''
 
 ==== Related: ====
 * MEAM 620 class page with older software instructions on [https://alliance.seas.upenn.edu/~meam620/wiki/index.php?n=Roslab.Software Matlab+Kinect+ROS] and [https://alliance.seas.upenn.edu/~meam620/wiki/index.php?n=Roslab.ROSTutorials general ROS install (including ROS development in eclipse)]
 * Instructions for the use of other IDEs for ROS development: [http://wiki.ros.org/IDEs link]
 
 ==== Eclipse things: ====
+* <u>Dependencies:</u> Install OpenJDK 7+ or 8+, or Oracle Java first
+* Native eclipse version under Ubuntu 16.04 (<code>sudo apt install eclipse</code>) is: 3.8.1
+** ''Does OSATE2-AADL use / set up eclipse 3.7.0?(???) as a partial install?''
+* Install newest version of eclipse (3.8.1? see [http://www.eclipse.org/downloads/eclipse-packages/ link]) manually to <code>/home/$USER/eclipse/java-neon</code> via:
+** <code>mkdir -p ~/Downloads/eclipse-neon</code>
+** <code>cd ~/Downloads/eclipse-neon</code>
+** <code>wget http://ftp.osuosl.org/pub/eclipse/oomph/epp/neon/R2a/eclipse-inst-linux64.tar.gz</code>
+** <code>tar xvzf eclipse-inst-linux64.tar.gz</code>
+** <code>cd eclipse-installer</code>
+** <code>./eclipse-inst</code>
+** Select "Eclipse IDE for Java Delveopers" to start with
+** <u>Run via:</u> /home/$USER/eclipse/java-neon/eclipse/eclipse
+** Select (new) workspace (so that incompatibilities will not result): /home/$USER/workspace-neon
+** Get newest release software plugins via: http://download.eclipse.org/releases/neon/
+*** Some things one might want include (see [http://www.eclipse.org/efxclipse/install.html link]): "General Purpose Tools->e(fx)clipse - IDE"
 * You can show the "path" (Java breadcrumbs) of any file open in the main tab via "Alt-Shift-B" (see [http://help.eclipse.org/luna/index.jsp?topic=%2Forg.eclipse.jdt.doc.user%2Freference%2Fref-java-editor-breadcrumb.htm link])
 * Show problems in more detail than the console by: "Window->Show View->Problems"
 * Run a .launch file: in the Project Explorer click on your project folder, then select "Run->Run"
