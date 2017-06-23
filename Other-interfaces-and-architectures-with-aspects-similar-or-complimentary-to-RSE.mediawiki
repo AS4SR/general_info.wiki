@@ -18,7 +18,17 @@
 ** ''This will show you a "Library (TestLibrary)" that includes the old ROSLab v1.0 services''
 * <u>Add new ROS Node to configuration:</u> Right-click on "ROSNode" under "Library (TestLibrary)" and select "Add Custom Topic Node...", then fill in the data fields and click "OK" to create the component
 * <u>Add new "controller" to configuration:</u> Right-click on "ROSNode" under "Library (TestLibrary)" and select "Add Custom Controller Node...", then give it a name and a rate and click "OK" to create the component
-* ...See [https://github.com/AS4SR/general_info/wiki/Miscellaneous-links-to-be-sorted...#Using_ROSLab_v10 "Using ROSLab v1.0"] below for other basic commands
+* <u>Add existing ROS Node to workspace</u>: right-click in the main area and select "Add Node", select an already-extant component type and give it a name, then Click "OK", and the thing should pop up in your space
+** ''Note that links will be automatically added for any existing topics that match those of the node''
+** Note that there is no editing nodes once they are instantiated, either in the workspace or the Library area; right-clicking only allows you to delete it. Changes can only be made by adding a new node in the Software tab under the "Library (TestLibrary)->ROSNode" area.
+* <u>Save your library:</u> click "File->Save Library As..." to save your node definitions as a .yaml file (give it a name)
+* <u>Save your configuration:</u> click "File->Save Configuration As..." to save your current workspace setup + library as a .lab file (give it a name)
+** ''This saves everything in the left-side frame (your workspace + configurations) to the file''
+** Note that this file is not readable at the command line
+* <u>Load a library:</u> click "File->Open Library..." to load a .yaml file
+* <u>Load a configuration (workspace+library):</u> click "File->Open Configuration..." to load a .lab file
+* <so><u>ROS node creation</u>: right-click on "Configuration (Demo)" and select "Generate source code only"</so>
+** '''''Currently, the ROS C++ skeleton code generation does not seem to work in this version, for whatever reason...'''''
 
 === ROSLab v1.0 ===
 * from [https://github.com/PRECISE/ROSLab/releases github releases page]
