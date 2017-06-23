@@ -88,7 +88,9 @@
 
 <hr>
 
-= Eclipse things: =
+= Code / IDE things =
+
+== Eclipse: ==
 * <u>Dependencies:</u> Install OpenJDK 7+ or 8+, or Oracle Java first
 * Native eclipse version under Ubuntu 16.04 (<code>sudo apt install eclipse</code>) is: 3.8.1
 ** ''Does OSATE2-AADL use / set up eclipse 3.7.0?(???) as a partial install?''
@@ -109,7 +111,7 @@
 * Run a .launch file: in the Project Explorer click on your project folder, then select "Run->Run"
 ** alt. way of doing this (from [https://stackoverflow.com/questions/5159550/how-to-open-a-launch-file-in-eclipse link]: right click on the Name_of_File.launch file, select "Run As->Name_of_File" 
 
-= Java things at the commandline: =
+== Java at the commandline: ==
 * Compile a .java file into a .class file: <code>javac name_of_file.java</code>
 * Run a name_of_file.class file: <code>java name_of_file</code>
 * Compile a .class file into a .jar file:
@@ -143,7 +145,7 @@ Reference: [https://stackoverflow.com/questions/16137713/how-do-i-run-a-java-pro
 * '''updated bitbucket page:''' [https://bitbucket.org/udg_cirs/cola2_core/wiki/Home wiki page] with links on [https://bitbucket.org/udg_cirs/cola2_core/wiki/installation_cola2 installation under Ubuntu 16.04 and ROS Kinetic with UWSim(!!)] and [https://bitbucket.org/udg_cirs/cola2_core/wiki/basic_usage basic usage], and [https://bitbucket.org/udg_cirs/cola2_core/src git source tree]
 * alt. bitbucket page(?): [https://bitbucket.org/pi19404/cola2_sparus overview page] and [https://bitbucket.org/pi19404/cola2_sparus/src git source tree]
 
-Related:
+== Related: ==
 * Behavior selection networks, refers to COLA2: [http://journals.sagepub.com/doi/full/10.5772/56088 paper online at SAGE Journals - International Journal of Advanced Robotic Systems]
 
 <hr>
