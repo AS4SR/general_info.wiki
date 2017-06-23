@@ -32,7 +32,7 @@ __TOC__
 ** ''This will show you a "Library (TestLibrary)" that includes the old ROSLab v1.0 services''
 * <u>Add new ROS Node to configuration:</u> Right-click on "ROSNode" under "Library (TestLibrary)" and select "Add Custom Topic Node...", then fill in the data fields and click "OK" to create the component
 * <u>Add new "controller" to configuration:</u> Right-click on "ROSNode" under "Library (TestLibrary)" and select "Add Custom Controller Node...", then give it a name and a rate and click "OK" to create the component
-* ''See [https://github.com/AS4SR/general_info/wiki/Miscellaneous-links-to-be-sorted.../#ROSLab_v10 "Using ROSLab v1.0"] below for other basic commands''
+* ...See [https://github.com/AS4SR/general_info/wiki/Miscellaneous-links-to-be-sorted...#Using_ROSLab_v10 "Using ROSLab v1.0"] below for other basic commands
 
 ==== ROSLab v1.0 ====
 * from [https://github.com/PRECISE/ROSLab/releases github releases page]
