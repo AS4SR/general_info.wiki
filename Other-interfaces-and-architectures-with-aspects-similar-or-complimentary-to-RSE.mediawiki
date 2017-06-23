@@ -133,7 +133,9 @@ Reference: [https://stackoverflow.com/questions/16137713/how-do-i-run-a-java-pro
 * Turtlebot2: [https://github.com/KCL-Planning/ROSPlan_interface_Turtlebot2 github page]
 * COLA2: [https://github.com/KCL-Planning/ROSPlan_interface_COLA2 github page]
 
-== COLA2 (from Research Center of Underwater Robotics (CIRS) in the University of Girona (UdG)) ==
+<hr>
+
+= COLA2 (from Research Center of Underwater Robotics (CIRS) in the University of Girona (UdG)) =
 * COLA2 = the Component Oriented Layered-base Architecture for Autonomy ([https://www.google.com/search?client=ubuntu&channel=fs&q=Component+Oriented+Layered-base+Architecture+for+Autonomy+%28COLA2%29&ie=utf-8&oe=utf-8 Google search page])
 ** IEEE 2012 paper ([http://ieeexplore.ieee.org/document/6263248/ link]): ''COLA2: A Control Architecture for AUVs''
 ** presentation at 'underwater vision winer school', Oct 17-21 2016: [http://www.strongmar.eu/site/underwater-vision-and-robotics-54 landing page] and [http://www.strongmar.eu/site/upload_files/1477473263_ws2-04-palomeras.pdf pdf] 
