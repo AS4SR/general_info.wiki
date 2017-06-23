@@ -28,7 +28,7 @@ __TOC__
 * ROSLab v1.0 (from [https://github.com/PRECISE/ROSLab/releases github releases] page)
 ** <u>Requires:</u> eclipse, Java 1.7
 ** <u>Install dependency:</u> <code>sudo apt install python-pyqtgraph</code>
-*** Dependencies also include "JGraph" (mxGraph) (see [https://github.com/jgraph/mxgraph link] and [https://jgraph.github.io/mxgraph/ link]), and others -- see MANIFEST.mf file
+*** Most dependencies are included as part of the <code>lib</code> directory (.tar.gz) and/or roslab.jar file (.zip) as separate .jar files themselves (e.g., "JGraph" (mxGraph) (see [https://github.com/jgraph/mxgraph link] and [https://jgraph.github.io/mxgraph/ link]) and others) -- see MANIFEST.mf file
 
 ** <u>(From tarball) Grab and unpack the tarball for the unbuilt-code:</u>
 *** <code>wget https://github.com/PRECISE/ROSLab/archive/v1.0.0.tar.gz</code>
