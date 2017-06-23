@@ -3,6 +3,8 @@ __TOC__
 == Videos to look into (is there open-source code available?) ==
 * ARSENL - Autonomous Swarm of 12, 20, 30, 50 UAVs - video: [https://wiki.nps.edu/display/~thchung/ARSENL link]
 
+<hr>
+
 == Code to look at (and gank/use?): ==
 * <code>rospy_message_converter</code>: github page ([https://github.com/baalexander/rospy_message_converter baalexander]) and ROS wiki page ([http://wiki.ros.org/rospy_message_converter link])
 * Wil Selby ROS Integration ([https://www.wilselby.com/research/ros-integration/ link]) and the github repository ([https://github.com/wilselby/ROS_quadrotor_simulator link])
@@ -11,35 +13,49 @@ __TOC__
 * Path planning for moving quadrotor in 3D using ROS: github repository ([https://github.com/DaikiMaekawa/quadrotor_moveit_nav DaikiMaekawa/quadrotor_moveit_nav])
 
 === ROSLab (at UPenn PRECISE / GRASP Lab) ===
-* Demo videos landing page: [http://www.seas.upenn.edu/~nicbezzo/ROSLab.html link]
-* [http://precise.github.io/ROSLab/ Main page]
-* [https://github.com/PRECISE/ROSLab github page (v2.0??)]
-** Requires: eclipse, Java 1.7+(???)
-** Download: <code>git clone https://github.com/PRECISE/ROSLab.git</code>
-** Run eclipse: <code>eclipse</code>
-** Inside eclipse: File->Import..., select "General->Existing Projects into Workspace" and click Next, select "Select root directory:" then click "Browse...", navigate to and double-click on v1 directory and click "OK", then click "Finish" to exit the dialogue
-** Inside eclipse: in the Project Explorer tab right-click on "ROSLab" folder and select "Properties", click on "Java Compiler" on the left, then check "Enable project specific settings" on the right and select "Compiler compliance level" of "1.7" on the right, click "Apply", click "OK" when it asks to build the project now, then click "OK" to exit the dialogue
-** To run inside eclipse: in the Project Explorer click on roslab folder, then select "Run->Run"
-*** alt. way of doing this (from [https://stackoverflow.com/questions/5159550/how-to-open-a-launch-file-in-eclipse link]: right click on "ROSLab (Fx).launch", select "Run As->ROSLab (Fx)" 
-*** Note that "ROSLab (Fx).launch" runs roslab->src->roslab->Main.java
-*** You can show the "path" (Java breadcrumbs) of any file open in the main tab via "Alt-Shift-B" (see [http://help.eclipse.org/luna/index.jsp?topic=%2Forg.eclipse.jdt.doc.user%2Freference%2Fref-java-editor-breadcrumb.htm link])
-*** You can show problems in more detail than the console shows by "Window->Show View->Problems"
-*** You can use "javac" at the commandline to compile a .java file into a .class file via ([https://stackoverflow.com/questions/16137713/how-do-i-run-a-java-program-from-the-command-line-on-windows link]): <code>javac name_of_file.java</code>
-*** You can run a name_of_file.class file at the commandline via ([https://stackoverflow.com/questions/16137713/how-do-i-run-a-java-program-from-the-command-line-on-windows link]): <code>java name_of_file</code>
-* [https://github.com/PRECISE/ROSLab/releases github releases page (v1.0)]
-** Requires: eclipse, Java 1.7
-** Install dependency: <code>sudo apt install python-pyqtgraph</code>
-** Download and extract zip file:
-<pre>wget https://github.com/PRECISE/ROSLab/releases/download/v1.0.0/v1.zip
-unzip v1.zip
-cd v1</pre>
-** ...You can try and run the .jar file from here (see [https://stackoverflow.com/questions/16137713/how-do-i-run-a-java-program-from-the-command-line-on-windows link]), but it gives errors: <code>java -jar roslab.jar</code>
-** Run eclipse: <code>eclipse</code>
-** Inside eclipse: File->Import..., select "General->Archive File" and click Next, click "From archive file"'s "Browse...", navigate to and double-click on v1 directory and select roslab.jar and click "OK", set up a folder to import the files into under "Into folder..."'s "Browse..." (e.g., "roslab_v1"), then click "Finish" to exit the dialogue
-** To run inside eclipse: in the Project Explorer click on roslab_v1 folder, then open ROSGui.st and...?
+[http://precise.github.io/ROSLab/ Main page] and [http://www.seas.upenn.edu/~nicbezzo/ROSLab.html demo videos landing page]
 
+* ROSLab v2.0(??) (from [https://github.com/PRECISE/ROSLab github page])
+** <u>Requires:</u> eclipse, Java 1.7+(???)
+** <u>Download:</u> <code>git clone https://github.com/PRECISE/ROSLab.git</code>
+** <u>Run eclipse:</u> <code>eclipse</code>
+*** <u>Import:</u> File->Import..., select "General->Existing Projects into Workspace" and click Next, select "Select root directory:" then click "Browse...", navigate to and double-click on v1 directory and click "OK", then click "Finish" to exit the dialogue
+*** <u>Set up:</u> in the Project Explorer tab right-click on "ROSLab" folder and select "Properties", click on "Java Compiler" on the left, then check "Enable project specific settings" on the right and select "Compiler compliance level" of "1.7" on the right, click "Apply", click "OK" when it asks to build the project now, then click "OK" to exit the dialogue
+*** <u>Run:</u> in the Project Explorer click on roslab folder, then select "Run->Run"
+**** <u>alt.:</u> right click on "ROSLab (Fx).launch", select "Run As->ROSLab (Fx)" 
+**** Note that "ROSLab (Fx).launch" runs roslab->src->roslab->Main.java
+
+* ROSLab v1.0 (from [https://github.com/PRECISE/ROSLab/releases github releases] page)
+** <u>Requires:</u> eclipse, Java 1.7
+** <u>Install dependency:</u> <code>sudo apt install python-pyqtgraph</code>
+*** Dependencies also include "JGraph" (mxGraph) (see [https://github.com/jgraph/mxgraph link] and [https://jgraph.github.io/mxgraph/ link]), and others -- see MANIFEST.mf file
+** <u>Download and extract zip file:</u>
+*** <code>wget https://github.com/PRECISE/ROSLab/releases/download/v1.0.0/v1.zip</code>
+*** <code>unzip v1.zip</code>
+*** <code>cd v1</code>
+** <u>Run with errors:</u> <code>java -jar roslab.jar</code>
+** <u>Run eclipse:</u> <code>eclipse</code>
+*** <u>Load:</u> File->Import..., select "General->Archive File" and click Next, click "From archive file"'s "Browse...", navigate to and double-click on v1 directory and select roslab.jar and click "OK", set up a folder to import the files into under "Into folder..."'s "Browse..." (e.g., "roslab_v1"), then click "Finish" to exit the dialogue
+*** <u>Run:</u> in the Project Explorer click on roslab_v1 folder, then...?
+
+==== Related: ====
 * MEAM 620 class page with older software instructions on [https://alliance.seas.upenn.edu/~meam620/wiki/index.php?n=Roslab.Software Matlab+Kinect+ROS] and [https://alliance.seas.upenn.edu/~meam620/wiki/index.php?n=Roslab.ROSTutorials general ROS install (including ROS development in eclipse)]
 * Instructions for the use of other IDEs for ROS development: [http://wiki.ros.org/IDEs link]
+
+==== Eclipse things: ====
+* You can show the "path" (Java breadcrumbs) of any file open in the main tab via "Alt-Shift-B" (see [http://help.eclipse.org/luna/index.jsp?topic=%2Forg.eclipse.jdt.doc.user%2Freference%2Fref-java-editor-breadcrumb.htm link])
+* Show problems in more detail than the console by: "Window->Show View->Problems"
+* Run a .launch file: in the Project Explorer click on your project folder, then select "Run->Run"
+** alt. way of doing this (from [https://stackoverflow.com/questions/5159550/how-to-open-a-launch-file-in-eclipse link]: right click on the Name_of_File.launch file, select "Run As->Name_of_File" 
+
+==== Java things at the commandline: ====
+* Compile a .java file into a .class file: <code>javac name_of_file.java</code>
+* Run a name_of_file.class file: <code>java name_of_file</code>
+* Compile a .class file into a .jar file:
+** <code>jar -cvfe name_of_file.jar <MainClass> name_of_file.class</code>
+** -OR- by creating a manifest file MANIFEST.mf (for multiple class+jar compilation) and then: <code>jar -cvfm name_of_file.jar MANIFEST.mf name_of_file.class</code>
+* Run a .jar file: <code>java -jar name_of_file.jar</code>
+Reference: [https://stackoverflow.com/questions/16137713/how-do-i-run-a-java-program-from-the-command-line-on-windows link]
 
 <hr>
 
