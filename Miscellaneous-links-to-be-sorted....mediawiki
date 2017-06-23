@@ -30,33 +30,34 @@ __TOC__
 ** <u>Install dependency:</u> <code>sudo apt install python-pyqtgraph</code>
 *** Most dependencies are included as part of the <code>lib</code> directory (.tar.gz) and/or roslab.jar file (.zip) as separate .jar files themselves (e.g., "JGraph" (mxGraph) (see [https://github.com/jgraph/mxgraph link] and [https://jgraph.github.io/mxgraph/ link]) and others) -- see MANIFEST.mf file
 
-** <u>(From tarball) Grab and unpack the tarball for the unbuilt-code:</u>
-*** <code>wget https://github.com/PRECISE/ROSLab/archive/v1.0.0.tar.gz</code>
-*** <code>tar -xvzf v1.0.0.tar.gz</code>
-*** <code>ls -al ROSLab-1.0.0</code>
-*** <u>Run eclipse:</u> <code>eclipse</code>
-**** <u>Import:</u> "File->Import...", select "General->Existing Projects into Workspace" and click Next, select "Select root directory:" then click "Browse...", navigate to and double-click on <code>ROSLab-1.0.0</code> directory and click "OK", then click "Finish" to exit the dialogue (this will create a "roslab" folder in eclipse)
-**** <u>Run:</u> right click on "ROSLab.launch", select "Run As->ROSLab" 
-***** Note that "ROSLab.launch" runs roslab->src->roslab->ROSLab.java
-***** Note that there are several workspace samples which come with this, under "./ROSLab-1.0.0/workspace_samples"
-
-** <u>(From .zip file -- NOT RECOMMENDED) Download and extract zip file:</u>
-*** <code>wget https://github.com/PRECISE/ROSLab/releases/download/v1.0.0/v1.zip</code>
-*** <code>unzip v1.zip</code>
-*** <code>cd v1</code>
-*** <u>Run with errors:</u> <code>java -jar roslab.jar</code>
-*** <u>Run eclipse:</u> <code>eclipse</code>
-**** <u>Load:</u> "File->New->Project..." then "General->Project" and name it "roslab_v1", then "File->Import...", select "General->Archive File" and click Next, click "From archive file"'s "Browse...", navigate to directory holding v1.zip and select v1.zip and click "OK", for "Into folder:" select "roslab_v1" via "Browse...", then click "Finish" to exit the dialogue
-**** <u>Run:</u> (see [https://stackoverflow.com/questions/4505372/how-to-run-a-jar-file-in-eclipse link]) in the Project Explorer click on roslab_v1 folder, then "Run->External Tools->External Tools Configurations...", select Program then click on the "New" icon, click the "Main" tab and set up the following:
-***** Location: <code>/usr/bin/java</code>
-***** Working Directory: <code>${workspace_loc:/roslab_v1/v1}</code>
-***** Arguments: <code>-jar ${workspace_loc:/roslab_v1/v1}/roslab.jar</code>
-***** -now- click "Apply" and click "Run"
-***** From here on in, you can just click on "roslab_v1" and then click the "Run" icon (looks like a green play button)
-** <u>Alternately, to get a look at the internals of the .jar file:</u>
+** <u>Unpack and set up + run ROSLab v1.0:</u>
+*** <u>(Option 1 - From tarball) Grab and unpack the tarball for the unbuilt-code:</u>
+**** <code>wget https://github.com/PRECISE/ROSLab/archive/v1.0.0.tar.gz</code>
+**** <code>tar -xvzf v1.0.0.tar.gz</code>
+**** <code>ls -al ROSLab-1.0.0</code>
 **** <u>Run eclipse:</u> <code>eclipse</code>
-***** <u>Load:</u> "File->New->Project..." then "General->Project" and name it "roslab.jar_v1", then "File->Import...", select "General->Archive File" and click Next, click "From archive file"'s "Browse...", navigate to and double-click on v1 directory and select roslab.jar and click "OK", for "Into folder:" select "roslab.jar_v1" via "Browse...", then click "Finish" to exit the dialogue
-****** ''This gets you everything but the "templates" directory and the "modules.xml" file''
+***** <u>Import:</u> "File->Import...", select "General->Existing Projects into Workspace" and click Next, select "Select root directory:" then click "Browse...", navigate to and double-click on <code>ROSLab-1.0.0</code> directory and click "OK", then click "Finish" to exit the dialogue (this will create a "roslab" folder in eclipse)
+***** <u>Run:</u> right click on "ROSLab.launch", select "Run As->ROSLab" 
+****** Note that "ROSLab.launch" runs roslab->src->roslab->ROSLab.java
+****** Note that there are several workspace samples which come with this, under "./ROSLab-1.0.0/workspace_samples"
+
+*** <u>(NOT RECOMMENDED -- Option 2 - From .zip file) Download and extract zip file:</u>
+**** <code>wget https://github.com/PRECISE/ROSLab/releases/download/v1.0.0/v1.zip</code>
+**** <code>unzip v1.zip</code>
+**** <code>cd v1</code>
+**** <u>Run with errors:</u> <code>java -jar roslab.jar</code>
+**** <u>Run eclipse:</u> <code>eclipse</code>
+***** <u>Load:</u> "File->New->Project..." then "General->Project" and name it "roslab_v1", then "File->Import...", select "General->Archive File" and click Next, click "From archive file"'s "Browse...", navigate to directory holding v1.zip and select v1.zip and click "OK", for "Into folder:" select "roslab_v1" via "Browse...", then click "Finish" to exit the dialogue
+***** <u>Run:</u> (see [https://stackoverflow.com/questions/4505372/how-to-run-a-jar-file-in-eclipse link]) in the Project Explorer click on roslab_v1 folder, then "Run->External Tools->External Tools Configurations...", select Program then click on the "New" icon, click the "Main" tab and set up the following:
+****** Location: <code>/usr/bin/java</code>
+****** Working Directory: <code>${workspace_loc:/roslab_v1/v1}</code>
+****** Arguments: <code>-jar ${workspace_loc:/roslab_v1/v1}/roslab.jar</code>
+****** -now- click "Apply" and click "Run"
+****** From here on in, you can just click on "roslab_v1" and then click the "Run" icon (looks like a green play button)
+**** <u>Alternately, to get a look at the .class internals of the .jar file:</u>
+****** <u>Run eclipse:</u> <code>eclipse</code>
+******* <u>Load:</u> "File->New->Project..." then "General->Project" and name it "roslab.jar_v1", then "File->Import...", select "General->Archive File" and click Next, click "From archive file"'s "Browse...", navigate to and double-click on v1 directory and select roslab.jar and click "OK", for "Into folder:" select "roslab.jar_v1" via "Browse...", then click "Finish" to exit the dialogue
+******** ''This gets you everything but the "templates" directory and the "modules.xml" file''
 
 ** <u>Using ROSLab v1.0:</u> 
 *** <u>Create a configuration space:</u> right click on "Configurations" and click "New App Configuration...", then give your workspace a name
