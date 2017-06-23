@@ -27,7 +27,7 @@
 ** Note that this file is not readable at the command line
 * <u>Load a library:</u> click "File->Open Library..." to load a .yaml file
 * <u>Load a configuration (workspace+library):</u> click "File->Open Configuration..." to load a .lab file
-* <so><u>ROS node creation</u>: right-click on "Configuration (Demo)" and select "Generate source code only"</so>
+* <strike><u>ROS node creation</u>: right-click on "Configuration (Demo)" and select "Generate source code only"</strike>
 ** '''''Currently, the ROS C++ skeleton code generation does not seem to work in this version, for whatever reason...'''''
 
 === ROSLab v1.0 ===
