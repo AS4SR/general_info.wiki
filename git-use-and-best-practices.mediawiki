@@ -1,37 +1,23 @@
-### Table Of Contents:
-* git procedures / use:
-    * General `git` procedure is as follows:
-    * To include/upload empty directories, use:
-    * To prevent some files from ever being added to a repo, create:
-* Advanced git procedures:
-    * Updating a fork of another repository to include new branches from the original repo:
-    * Other good references:
 
----
----
+<hr>
+<hr>
 
-## git procedures / use:
+== git procedures / use: ==
 
-### General `git` procedure is as follows:
+=== General `git` procedure is as follows: ===
 * initialize or fork the repository you want to make or change through the github.com interface
 * log into your Ubuntu machine and open a Terminal window (Ctrl-Alt-T) to edit the files:
-    * Initially (first-time only), `git clone` the repository you care about to your computer, e.g.,
-
-            $ cd ~
-            $ mkdir -p github_pulls && cd github_pulls
-            $ git clone -b ubuntu-16.04-xenial https://github.com/cmcghan/vagrant-rss.git
-
+** Initially (first-time only), `git clone` the repository you care about to your computer, e.g.,
+<pre>cd ~
+mkdir -p github_pulls && cd github_pulls
+git clone -b ubuntu-16.04-xenial https://github.com/cmcghan/vagrant-rss.git</pre>
 * make your changes to your files, e.g.,
-
-        $ cd ~/github_pulls/vagrant-rss  
-        $ gedit README.md &
-
+<pre>cd ~/github_pulls/vagrant-rss  
+gedit README.md &</pre>
 * when you are finished editing what you need to edit for a piece of your work...
-    * go to the top folder of your checkout
-
-            $ cd ~/github_pulls/vagrant-rss
-
-    * add your changes to your local git repository copy ('stage' your changes); interactive changes are recommended, try:
+** go to the top folder of your checkout
+<pre>$ cd ~/github_pulls/vagrant-rss</pre>
+** add your changes to your local git repository copy ('stage' your changes); interactive changes are recommended, try:
 
             $ git add -i
 
