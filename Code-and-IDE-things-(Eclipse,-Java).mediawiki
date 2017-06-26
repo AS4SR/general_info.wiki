@@ -1,0 +1,35 @@
+= Code / IDE things =
+
+== Eclipse: ==
+* <u>Dependencies:</u> Install OpenJDK 7+ or 8+, or Oracle Java first
+* Native eclipse version under Ubuntu 16.04 (<code>sudo apt install eclipse</code>) is: 3.8.1
+** ''Does OSATE2-AADL use / set up eclipse 3.7.0?(???) as a partial install?''
+* Install newest version of eclipse (3.8.1? see [http://www.eclipse.org/downloads/eclipse-packages/ link]) manually to <code>/home/$USER/eclipse/java-neon</code> via:
+** <code>mkdir -p ~/Downloads/eclipse-neon</code>
+** <code>cd ~/Downloads/eclipse-neon</code>
+** <code>wget http://ftp.osuosl.org/pub/eclipse/oomph/epp/neon/R2a/eclipse-inst-linux64.tar.gz</code>
+** <code>tar xvzf eclipse-inst-linux64.tar.gz</code>
+** <code>cd eclipse-installer</code>
+** <code>./eclipse-inst</code>
+** Select "Eclipse IDE for Java Delveopers" to start with
+** <u>Run via:</u> /home/$USER/eclipse/java-neon/eclipse/eclipse
+** Select (new) workspace (so that incompatibilities will not result): /home/$USER/workspace-neon
+** Get newest release software plugins via: http://download.eclipse.org/releases/neon/
+*** Some things one might want include (see [http://www.eclipse.org/efxclipse/install.html link]): "General Purpose Tools->e(fx)clipse - IDE"
+* You can show the "path" (Java breadcrumbs) of any file open in the main tab via "Alt-Shift-B" (see [http://help.eclipse.org/luna/index.jsp?topic=%2Forg.eclipse.jdt.doc.user%2Freference%2Fref-java-editor-breadcrumb.htm link])
+* Show workspace location in title bar by adding "-showlocation" to eclipse.ini file (see [https://mcuoneclipse.com/2012/08/01/show-workspace-location-in-the-title-bar/ link])
+* Show problems in more detail than the console by: "Window->Show View->Problems"
+* Run a .launch file: in the Project Explorer click on your project folder, then select "Run->Run"
+** alt. way of doing this (from [https://stackoverflow.com/questions/5159550/how-to-open-a-launch-file-in-eclipse link]: right click on the Name_of_File.launch file, select "Run As->Name_of_File" 
+
+== Java at the commandline: ==
+* Compile a .java file into a .class file: <code>javac name_of_file.java</code>
+* Run a name_of_file.class file: <code>java name_of_file</code>
+* Compile a .class file into a .jar file:
+** <code>jar -cvfe name_of_file.jar <MainClass> name_of_file.class</code>
+** -OR- by creating a manifest file MANIFEST.mf (for multiple class+jar compilation) and then: <code>jar -cvfm name_of_file.jar MANIFEST.mf name_of_file.class</code>
+* Run a .jar file: <code>java -jar name_of_file.jar</code>
+Reference: [https://stackoverflow.com/questions/16137713/how-do-i-run-a-java-program-from-the-command-line-on-windows link]
+
+<hr>
+
