@@ -107,6 +107,7 @@
 ** Get newest release software plugins via: http://download.eclipse.org/releases/neon/
 *** Some things one might want include (see [http://www.eclipse.org/efxclipse/install.html link]): "General Purpose Tools->e(fx)clipse - IDE"
 * You can show the "path" (Java breadcrumbs) of any file open in the main tab via "Alt-Shift-B" (see [http://help.eclipse.org/luna/index.jsp?topic=%2Forg.eclipse.jdt.doc.user%2Freference%2Fref-java-editor-breadcrumb.htm link])
+* Show workspace location in title bar by adding "-showlocation" to eclipse.ini file (see [https://mcuoneclipse.com/2012/08/01/show-workspace-location-in-the-title-bar/ link])
 * Show problems in more detail than the console by: "Window->Show View->Problems"
 * Run a .launch file: in the Project Explorer click on your project folder, then select "Run->Run"
 ** alt. way of doing this (from [https://stackoverflow.com/questions/5159550/how-to-open-a-launch-file-in-eclipse link]: right click on the Name_of_File.launch file, select "Run As->Name_of_File" 
