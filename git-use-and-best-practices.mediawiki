@@ -33,13 +33,13 @@ gedit README.md &</pre>
 
         * note that the website (github.com) will ask for your GitHub username and password before pushing the locally-committed changes to the server
 
-### To include/upload empty directories, use:
+=== To include/upload empty directories, use: ===
 
     $ touch .keep
 
 in the folder(s) you wish to be uploaded to github, then do a `git add` to those directories(/the `keep` files within each of those subfolders).
 
-### To prevent some files from ever being added to a repo, create:
+=== To prevent some files from ever being added to a repo, create: ===
 
     $ touch .gitignore
 
@@ -55,12 +55,12 @@ in the top folder of your git checkout, then `git add` that file to the reposito
     *.o
     *.so
 
----
----
+<hr>
+<hr>
 
-## Advanced git procedures:
+== Advanced git procedures: ==
 
-### Updating a fork of another repository to include new branches from the original repo:
+=== Updating a fork of another repository to include new branches from the original repo: ===
 
 This needs to be done at the Linux commandline -- github doesn't seem to have a good way of pulling updated remote branches into a fork via the http/web interface.
 
