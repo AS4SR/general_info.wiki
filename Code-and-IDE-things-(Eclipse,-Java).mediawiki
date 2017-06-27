@@ -1,3 +1,8 @@
+= Programming-related concepts =
+* Pseudo-random number generation has patterns in it!
+** [https://web.archive.org/web/20160306100113/http://blogs.unity3d.com/2015/01/07/a-primer-on-repeatable-random-numbers/ A Primer on Repeatable Random Numbers] (scroll down the page to get to the start of the article)
+** [https://www.javacodegeeks.com/2013/03/weaknesses-in-java-pseudo-random-number-generators-prngs.html Weaknesses in Java Pseudo Random Number Generators (PRNGs)]
+
 = Java =
 
 == Eclipse: ==
