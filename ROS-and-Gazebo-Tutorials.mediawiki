@@ -42,7 +42,9 @@
 
 === Securing and Verifying Portions of ROS ===
 * Secure ROS(!! by SRI International, offshoot of Stanford University)
-** 
+** [https://discourse.ros.org/t/announcing-secure-ros/1744 announcement page] and [http://secure-ros.csl.sri.com/ main landing page]
+** [https://github.com/SRI-CSL/secure_ros github page] and [https://sri-csl.github.io/secure_ros/ documentation with examples]
+** debian packages are available online at: [http://secure-ros.csl.sri.com/download/index.html link]
 
 * ROSGen (UPenn) -- NFM 2015 main paper [http://repository.upenn.edu/cgi/viewcontent.cgi?article=1831&context=cis_papers pdf] and main page for Coq code implementation ([https://rtg.cis.upenn.edu/HACMS/codegen.html html])
 ** download [https://rtg.cis.upenn.edu/HACMS/rosgen.zip .zip file] and [https://rtg.cis.upenn.edu/HACMS/report.pdf technical report with VST specs]
