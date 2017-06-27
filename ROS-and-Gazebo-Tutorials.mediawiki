@@ -26,13 +26,16 @@
 == Other: ==
 
 === Recommended for ROS work: ===
-* <code>rqt_graph</code>, for visualizing nodes in real-time: [http://wiki.ros.org/ROS/Tutorials/UnderstandingTopics#ROS_Topics link to tutorial]
+
+==== rqt_graph ====
+* rqt_graph is used for visualizing nodes in real-time: [http://wiki.ros.org/ROS/Tutorials/UnderstandingTopics#ROS_Topics link to tutorial]
 <pre># to run rqt_graph, 'source ~/catkin_ws/devel/setup.bash' in each window, then:
 1$ roscore
 2$ rosrun rqt_graph rqt_graph</pre>
 ** Qt GUI development for ROS [https://nimbus.unl.edu/2017/02/beginning-c-gui-development-in-ros/ in C++] and [http://wiki.ros.org/rqt/Tutorials/Writing%20a%20Python%20Plugin in Python] (mainly, for the creation of plugins that work with rqt)
 
-* ROSLab, high-level GUI editor for setting up skeleton code with nodes and topics (well-prior to run): [http://precise.github.io/ROSLab/ link] and [https://github.com/PRECISE/ROSLab github link]
+==== ROSLab ====
+* ROSLab is a high-level GUI editor for setting up skeleton code with nodes and topics (well-prior to run): [http://precise.github.io/ROSLab/ link] and [https://github.com/PRECISE/ROSLab github link]
 ** with [http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=6843727 demo abstract] and [http://www.seas.upenn.edu/~nicbezzo/ROSLab.html tutorial demonstrations]
 ** requires: eclipse (requires JDK 8+), e(fx)clipse, ???
 ** see this wiki page for installation and use: [https://github.com/AS4SR/general_info/wiki/Other-interfaces-and-architectures-with-aspects-similar-or-complimentary-to-RSE#ROSLab_from_UPenn_PRECISE__GRASP_Lab wiki link]
