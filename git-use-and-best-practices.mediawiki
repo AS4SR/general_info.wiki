@@ -51,6 +51,16 @@ in the top folder of your git checkout, then `git add` that file to the reposito
 
 == Advanced git procedures: ==
 
+=== Changing temporarily to an older commit, then back again ===
+If you just want to try things out in an older commit, try:
+<pre>git clone https://github.com/your_username/reponame.git # this is your fork of the repo
+cd reponame
+git log # use this to figure out which commit you want, and to see its hash value
+git checkout b8905e8002d29a94f2caa26c6e4c9398bcfda15b # replace the hash here with one of the hashes that the 'git log' command gave you</pre>
+
+One you're done trying things out, to change it back to the HEAD of the branch (e.g., <code>master</code>), try:
+<pre>git checkout master</pre>
+
 === Updating a fork of another repository to include new branches from the original repo: ===
 
 This needs to be done at the Linux commandline -- github doesn't seem to have a good way of pulling updated remote branches into a fork via the http/web interface.
@@ -58,13 +68,14 @@ This needs to be done at the Linux commandline -- github doesn't seem to have a 
 First, get a copy of your github repo fork on your machine, connect your repo to the original source repo, and get the info you need for updating your repo:
 <pre>
 git clone https://github.com/your_username/reponame.git # this is your fork of the repo
+cd reponame
 git remote -v # shows origin vs. upstream repos, likely no upstream yet exists
 git remote add upstream https://github.com/the_account_you_forked_from/reponame.git
-git remote -v # now you should see a list of both "origin" (your) and "upstream" (their) branches
-git branch # shows your current branch(es)
-git branch -r # shows branches your repo currently knows about
+#git remote -v # now you should see a list of both "origin" (your) and "upstream" (their) branches
+#git branch # shows your current branch(es)
+#git branch -r # shows branches your repo currently knows about
 git fetch upstream # fetches all info on and in the upstream branches from 'the_account_you_forked_from/reponame'
-git branch -r # should be updated
+#git branch -r # should be updated
 # ...we may need 'git fetch -p' to prune no-longer-extant branches at some point...?
 </pre>
 To update a pre-existing branch in your fork with info from the upstream repo ('the_account_you_forked_from/reponame'):
