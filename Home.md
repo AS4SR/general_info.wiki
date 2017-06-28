@@ -30,7 +30,7 @@ See [this other wiki page](https://github.com/cmcghan/vagrant-rss/wiki) for more
 
 ## License modification:
 
-Note that we use the **BSD 3-clause** license here. **This license file should not be changed**.
+Note that we use the **BSD 3-clause** license here. See [the LICENSE file for this repository](https://github.com/AS4SR/general_info/blob/master/LICENSE) for an example of what this should look like. **Once this license file has been created, this license file should not be changed.**
 
 ### Brief explanation for students:
 
