@@ -24,6 +24,26 @@ __TOC__
 ==== Inmoov dual-manipulator system: ====
 * [https://github.com/MatthewVerbryke/inmoov_ros MatthewVerbryke/inmoov_ros] -- amalgam of two other Inmoov repositories, being written to include a working Inmoov model in gazebo7 + ROS kinetic with the 'correct' hands
 
+===== To download for use: =====
+* Assuming that you've already installed ROS Kinetic and Gazebo 5+, but still need to set up a workspace for this, type the following at the command prompt:
+<pre>mkdir -p ~/catkin_ws/src
+cd ~/catkin_ws/src
+catkin_init_workspace
+git clone https://github.com/MatthewVerbryke/inmoov_ros.git
+cd ~/catkin_ws && catkin_make
+source ./devel/setup.bash
+roslaunch inmoov_gazebo inmoov_world.launch</pre>
+
+===== Just for fun! =====
+* Here's an old version of the model, which creates a flailing robot! (due to a starting pose vs. joint range mismatch)
+<pre>cd ~/catkin_ws/src
+git clone https://github.com/MatthewVerbryke/inmoov_ros.git
+cd ~/catkin_ws/src/inmoov_ros
+git checkout b8905e8002d29a94f2caa26c6e4c9398bcfda15b
+cd ~/catkin_ws && catkin_make
+source devel/setup.bash
+roslaunch inmoov_gazebo inmoov_world.launch</pre>
+
 ===== Dual-arm manipulation info: =====
 * Dual-arm manipulation - a survey: [http://www.sciencedirect.com/science/article/pii/S092188901200108X paper link]
 * Theory and Implementation of Dual-Arm Manipulation Planning: [http://people.csail.mit.edu/jingjin/ICRA15/A-10.pdf paper link, direct to pdf]
