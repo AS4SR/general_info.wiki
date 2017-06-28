@@ -7,8 +7,7 @@
 
 == Eclipse: ==
 * <u>Dependencies:</u> Install OpenJDK 7+ or 8+, or Oracle Java first
-* Native eclipse version under Ubuntu 16.04 (<code>sudo apt install eclipse</code>) is: 3.8.1
-** ''Does OSATE2-AADL use / set up eclipse 3.7.0?(???) as a partial install?''
+* Native eclipse version under Ubuntu 16.04 (<code>sudo apt install eclipse</code>) as of 2017-06-22 is: 3.8.1
 * Install newest version of eclipse (3.8.1? see [http://www.eclipse.org/downloads/eclipse-packages/ link]) manually to <code>/home/$USER/eclipse/java-neon</code> via:
 ** <code>mkdir -p ~/Downloads/eclipse-neon</code>
 ** <code>cd ~/Downloads/eclipse-neon</code>
