@@ -34,7 +34,7 @@ Note that we use the **BSD 3-clause** license here. See [the LICENSE file for th
 
 ### Brief explanation for students:
 
-For UC work, use the BSD 3-clause license that github.com supplies and modify it accordingly -- for AS4SR projects, use `University of Cincinnati` as the copyright holder. Then, put your name in the `AUTHORS` and/or `CONTRIBUTORS` file.
+For UC work, use the BSD 3-clause license that github.com supplies and modify it accordingly -- for AS4SR projects, use `University of Cincinnati` as the copyright holder (for an example, see [the LICENSE file](https://github.com/AS4SR/general_info/blob/master/LICENSE) discussed above). Then, put your name in the `AUTHORS` and/or `CONTRIBUTORS` file.
 
 As an example, the abbreviated one we use for all new, original work for this particular repository (`AS4SR/general_info`) is:
 
