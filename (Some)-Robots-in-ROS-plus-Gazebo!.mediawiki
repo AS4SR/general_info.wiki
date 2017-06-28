@@ -34,7 +34,7 @@ cd ~/catkin_ws && catkin_make
 source ./devel/setup.bash
 roslaunch inmoov_gazebo inmoov_world.launch</pre>
 
-===== Just for fun! =====
+Just for fun:
 * Here's an old version of the model, which creates a flailing robot! (due to a starting pose vs. joint range mismatch)
 <pre>cd ~/catkin_ws/src
 git clone https://github.com/MatthewVerbryke/inmoov_ros.git
