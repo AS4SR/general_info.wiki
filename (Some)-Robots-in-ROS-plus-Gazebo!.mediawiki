@@ -43,6 +43,9 @@ git checkout b8905e8002d29a94f2caa26c6e4c9398bcfda15b
 cd ~/catkin_ws && catkin_make
 source devel/setup.bash
 roslaunch inmoov_gazebo inmoov_world.launch</pre>
+* To get back to HEAD on this, try:
+<pre>cd ~/catkin_ws/src/inmoov_ros
+git checkout master</pre>
 
 ===== Dual-arm manipulation info: =====
 * Dual-arm manipulation - a survey: [http://www.sciencedirect.com/science/article/pii/S092188901200108X paper link]
@@ -136,7 +139,7 @@ sudo apt ros-kinetic-hector-components-description ros-kinetic-hector-imu-tools 
 === -- Rover systems -- ===
 
 ==== Pioneer 3-DX: ====
-* [https://github.com/cmcghan/PioneerModel cmcghan/PioneerModel] -- updated for {ROS indigo + gazebo 2, ROS jade + gazebo 5}, uses the ROSARIA interface
+* [https://github.com/AS4SR/PioneerModel AS4SR/PioneerModel] -- updated for {ROS kinetic and Gazebo 5+}, uses the ROSARIA interface
 * [https://github.com/MobileRobots/amr-ros-config original model] from Adept MobileRobots and the [http://wiki.ros.org/Robots/AMR_Pioneer_Compatible ROS website] discussing the different available controllers/interfaces
 
 <hr>
