@@ -1,0 +1,79 @@
+The SITL (software in the loop) simulator allows you to run Plane, Copter or Rover without any hardware. It is a build of the autopilot code using an ordinary C++ compiler, giving us a native executable that allows us to test the behaviour of the code without hardware.
+
+To learn more about the ArduPilot project click the link below:
+[Working with the ArduPilot Project Code](http://ardupilot.org/dev/docs/where-to-get-the-code.html)
+
+The following guidlines have been tried and tested in native ubuntu (16.04).
+A detailed instructions for setting up this autopilot in Linux can be found in the link below:
+[Setting up SITL on Linux](http://ardupilot.org/dev/docs/setting-up-sitl-on-linux.html)
+ 
+Download ArduPilot:
+----------------------------------------------
+Under the home directory in the terminal, run the following commands once to download the Ardupilot from github repository:
+
+       git clone git://github.com/ArduPilot/ardupilot.git
+       cd ardupilot
+       git submodule update --init --recursive
+
+Download JSBSim (Plane only)
+----------------------------------------------
+To fly the fixed wing (Plane) simulator, download the JSBSim flight simulator from github:
+
+       git clone git://github.com/tridge/jsbsim.git
+       sudo apt-get install libtool libtool-bin automake autoconf libexpat1-dev
+
+If you get an error message asking for a newer version of JSBSim then update it by running the following commands:
+
+       cd jsbsim
+       git pull
+       ./autogen.sh --enable-libraries
+       make
+
+Install some required packages:
+----------------------------------------------
+Run these commands once:
+
+       sudo apt-get install python-matplotlib python-serial python-wxgtk3.0 python-wxtools python-lxml
+       sudo apt-get install python-scipy python-opencv ccache gawk git python-pip python-pexpect
+       sudo pip2 install future pymavlink MAVProxy
+
+If you get an error saying 'pip' is not installed, install it using: sudo apt-get install pip
+
+Add some directories to your search path:
+----------------------------------------------
+Open to edit the .bashrc file. Under home directory on the terminal run the following command:
+
+       gedit .bashrc
+
+Add the following lines to the end of your ”.bashrc” in the home directory:
+
+       export PATH=$PATH:$HOME/jsbsim/src
+       export PATH=$PATH:$HOME/ardupilot/Tools/autotest
+       export PATH=/usr/lib/ccache:$PATH
+
+Reload your PATH by using the “dot” command in a terminal:
+
+       . ~/.bashrc
+
+Start SITL simulator;
+----------------------------------------------
+Start the simulator for the first time to load the right default parameters for the vehicle :
+
+       sim_vehicle.py -w
+
+After loading the default parameters, kill the simulator using Ctrl-C. After that, start the simulator normally:
+
+       sim_vehicle.py --console --map --aircraft test
+
+Load a mission:
+----------------------------------------------
+To load a test mission for the vehicle, under the same terminal that is running the simulator, run the following command once:
+
+       wp load ../Tools/autotest/ArduPlane-Missions/CMAC-toff-loop.txt
+
+For takeoff, run the following commands once under the same terminal:
+
+       arm throttle
+       mode auto
+
+The virtual plane should now take-off!!
