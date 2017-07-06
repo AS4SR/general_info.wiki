@@ -1,10 +1,10 @@
 The SITL (software in the loop) simulator allows you to run Plane, Copter or Rover without any hardware. It is a build of the autopilot code using an ordinary C++ compiler, giving us a native executable that allows us to test the behaviour of the code without hardware.
 
-To learn more about the ArduPilot project click the link below:
+To learn more about the ArduPilot project click this link:
 [Working with the ArduPilot Project Code](http://ardupilot.org/dev/docs/where-to-get-the-code.html)
 
 The following guidlines have been tried and tested in native ubuntu (16.04).
-A detailed instructions for setting up this autopilot in Linux can be found in the link below:
+A detailed instructions for setting up this autopilot in Linux can be found in this link:
 [Setting up SITL on Linux](http://ardupilot.org/dev/docs/setting-up-sitl-on-linux.html)
  
 Download ArduPilot:
