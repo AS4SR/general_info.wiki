@@ -55,7 +55,7 @@ Reload your PATH by using the “dot” command in a terminal:
 
        . ~/.bashrc
 
-Start SITL simulator;
+Start SITL simulator:
 ----------------------------------------------
 Start the simulator for the first time to load the right default parameters for the vehicle :
 
@@ -77,3 +77,25 @@ For takeoff, run the following commands once under the same terminal:
        mode auto
 
 The virtual plane should now take-off!!
+
+Playing around with the ArduCopter:
+----------------------------------------------
+MAVProxy is commonly used by developers to communicate with SITL. Run SITL with the following commands in a new terminal:
+
+       cd ~/ardupilot/ArduCopter
+       sim_vehicle.py -j4 --map --console
+
+Send commands to SITL from the command prompt and observe the results on the map. Watch the altitude increase in console with the following commands. Note that takeoff must start within 15 seconds of arming, or the motors will disarm.
+
+       mode guided
+       arm throttle
+       takeoff 40
+
+Change to CIRCLE mode and set the radius to 2000cm and watch the copter circle on the map!!
+
+       mode circle
+       param set circle_radius 2000
+
+To land the copter when done, set the mode to RTL:
+
+       mode rtl
