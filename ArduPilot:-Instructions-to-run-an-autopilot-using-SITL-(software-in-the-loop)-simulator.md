@@ -76,7 +76,7 @@ For takeoff, run the following commands once under the same terminal:
        arm throttle
        mode auto
 
-The virtual plane should now take-off!!
+The virtual plane should now take-off!! Close the simulator using Ctrl+C in the terminal when done.
 
 Playing around with the ArduCopter:
 ----------------------------------------------
