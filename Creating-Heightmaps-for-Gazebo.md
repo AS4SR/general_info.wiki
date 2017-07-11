@@ -28,12 +28,15 @@ In order for Gazebo to use a greyscale as a heightmap, it must meet two conditio
 1. The size of a side must satisfy pixels = 2^n-1, n = 1,2,3,...
 Based on these, the grayscale can be of sizes 3 pixels x 3 pixels, 5 pixels x 5 pixels, 7 pixels x 7 pixels,....
 (129 x 129, 257 x 257, 513 x 513 are good sizes)
+1. The image must be an 8-bit image (pixels of type uint8)
 
 It is therefore necessary to resize our image. This can be done through: right click menu --> `image` --> `scale image...`
 
 ![alt text](https://github.com/AS4SR/general_info/blob/master/pictures/gimp.png "Gimp")
 
 The image can then be saved by right click menu --> `file` --> `export as...`, and exporting it to the desktop as "YOURFILENAME.png". You can then exit gimp.
+
+Note: gimp seems to automatically save the image as an 8-bit integer if you follow the above steps. Be careful, though, as not all image editors will do this.
 
 ## Creating a Gazebo Model File
 
@@ -134,5 +137,3 @@ In the insert tab on the right side of the screen, find your model.
 When you find it, click its name and then click in the simulation window. The model will then spawn into the world (this may take a while depending on the size of your heightmap). You should now have a terrain heightmap in your Gazebo world.
     
 ![alt text](https://github.com/AS4SR/general_info/blob/master/pictures/final.png "Mill Creek Valley")
-
-###### Written by Matthew Verbryke
