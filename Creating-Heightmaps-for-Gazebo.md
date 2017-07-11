@@ -23,7 +23,7 @@ When the box is in the desired position, you can click the "export" button on th
 
 Now you can open up the greyscale image you want to use in Gimp. 
 
-In order for Gazebo to use a greyscale as a heightmap, it must meet two conditions:
+In order for Gazebo to use a greyscale as a heightmap, it must meet three conditions:
 1. The height and width must be equal (luckily, terrain party already did this for us)
 1. The size of a side must satisfy pixels = 2^n-1, n = 1,2,3,...
 Based on these, the grayscale can be of sizes 3 pixels x 3 pixels, 5 pixels x 5 pixels, 7 pixels x 7 pixels,....
