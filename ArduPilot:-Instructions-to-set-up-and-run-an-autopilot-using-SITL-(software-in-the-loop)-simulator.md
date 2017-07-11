@@ -99,3 +99,5 @@ Change to CIRCLE mode and set the radius to 2000cm and watch the copter circle o
 To land the copter when done, set the mode to RTL:
 
        mode rtl
+
+A number of common ArduPilot tasks to test the autopilot can be found [here](http://ardupilot.org/dev/docs/using-sitl-for-ardupilot-testing.html#using-sitl-for-ardupilot-testing)
