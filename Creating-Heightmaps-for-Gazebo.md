@@ -11,7 +11,7 @@ The GNU Image Manipulation Program (GIMP) was used for editing the grayscale ima
 
 ## Download Real-World Terrain Data
 
-Several sites exist to download terrain data, but this tutorial will use the [terrain.party](https://terrain.party/) site because it is much simpler than some of the alternatives.  Although originally intended for a video game, it nonetheless outputs a greyscale image of real-world terrain with a fair degree of control over the size and placement of the desired area.
+Several sites exist to download terrain data, but this tutorial will use the [terrain.party](https://terrain.party/) site because it is much simpler than some of the alternatives.  Although originally intended for a video game, it nonetheless outputs a greyscale image of real-world terrain with a fair degree of control over the size and placement of the desired area. (Warning: these images are 16-bit, which is not allowed by Gazebo; you will need to convert them to 8-bit images.)
 
 On the site, you will see a box on a world map. To place the box, you can either manually drag it to the desired position or use the search icon to move it to a certain location. On the right side of the screen is the scaling function, which can be used to expand or contract the size of the box; the size of the box is limited to 8km x 8km minimum and 60km x 60km maximum. (Note: the grids inside the box are only relevant to the video game, and can be ignored for our needs)
 
@@ -36,7 +36,7 @@ It is therefore necessary to resize our image. This can be done through: right c
 
 The image can then be saved by right click menu --> `file` --> `export as...`, and exporting it to the desktop as "YOURFILENAME.png". You can then exit gimp.
 
-Note: gimp seems to automatically save the image as an 8-bit integer if you follow the above steps. Be careful, though, as not all image editors will do this.
+Note: gimp seems to automatically save the image as an 8-bit integer if you follow the above steps. Be careful, though, as not all image editors seem do this.
 
 ## Creating a Gazebo Model File
 
