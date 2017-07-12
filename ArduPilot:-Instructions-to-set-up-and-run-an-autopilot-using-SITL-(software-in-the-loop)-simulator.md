@@ -101,3 +101,38 @@ To land the copter when done, set the mode to RTL:
        mode rtl
 
 A number of common ArduPilot tasks to test the autopilot can be found [here](http://ardupilot.org/dev/docs/using-sitl-for-ardupilot-testing.html#using-sitl-for-ardupilot-testing)
+
+Gazebo Plugin for Arducopter:
+----------------------------------------------
+If you haven't installed gazebo yet, download it now using this command:
+
+       sudo apt-get install libgazebo7-dev
+
+Get the Gazebo plugin from github and build the workspace.
+
+       git clone https://github.com/SwiftGust/ardupilot_gazebo
+       cd ardupilot_gazebo
+       mkdir build
+       cd build
+       cmake ..
+       make -j4
+       sudo make install
+
+Set the path of Gazebo Models:
+
+       echo 'export GAZEBO_MODEL_PATH=~/ardupilot_gazebo/gazebo_models' >> ~/.bashrc
+       source ~/.bashrc
+
+Copy Demo Worlds to Gazebo:
+
+       sudo cp -a ~/ardupilot_gazebo/gazebo_worlds/. /usr/share/gazebo-7/worlds
+
+Launch the ArduPilot SITL simulation in the terminal:
+
+       sim_vehicle.py -v ArduCopter -f gazebo-iris  -m --mav10 --map --console -I0
+
+On another terminal, launch Gazebo with demo 3DR Iris model:
+
+       gazebo --verbose worlds/iris_irlock_demo.world
+
+Done!! You can now send commands to the SITL like before and watch them simulate in Gazebo.
