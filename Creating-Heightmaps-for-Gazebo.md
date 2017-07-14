@@ -137,3 +137,11 @@ In the insert tab on the right side of the screen, find your model.
 When you find it, click its name and then click in the simulation window. The model will then spawn into the world (this may take a while depending on the size of your heightmap). You should now have a terrain heightmap in your Gazebo world.
     
 ![alt text](https://github.com/AS4SR/general_info/blob/master/pictures/final.png "Mill Creek Valley")
+
+## Other:
+
+### Latitude-Longitude conversion to x-y-z cartesian local coordinates
+Short answer is that there are two main libraries for handling this with ROS:
+* [geodesy](http://wiki.ros.org/geodesy)
+* [gps_common](http://wiki.ros.org/gps_common)
+See [this post](http://answers.ros.org/question/50763/need-help-converting-lat-long-coordinates-into-meters/) for more details.
