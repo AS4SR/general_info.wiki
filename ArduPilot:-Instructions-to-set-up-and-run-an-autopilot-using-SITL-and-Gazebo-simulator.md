@@ -22,7 +22,7 @@ To fly the fixed wing (Plane) simulator, download the JSBSim flight simulator fr
        git clone git://github.com/tridge/jsbsim.git
        sudo apt-get install libtool libtool-bin automake autoconf libexpat1-dev
 
-In order to avoid getting an error message asking for a newer version of JSBSim when you try to run `sim_vehicle.py -w` below, update it first by running the following commands:
+If you get an error message asking for a newer version of JSBSim when you try to run `sim_vehicle.py -w` below, update it by running the following commands:
 
        cd jsbsim
        git pull
@@ -61,6 +61,10 @@ Start the simulator for the first time to load the right default parameters for 
 
        cd ~/ardupilot/ArduPlane
        sim_vehicle.py -w
+
+If you get an error to do with mavgen or mavlink when trying this, run the following then try again:
+
+       sudo pip install --upgrade pymavlink MAVProxy
 
 After loading the default parameters, kill the simulator using Ctrl-C. After that, start the simulator normally:
 
