@@ -64,9 +64,12 @@ Start the simulator for the first time to load the right default parameters for 
        cd ~/ardupilot/ArduPlane
        sim_vehicle.py -w
 
+## Potential errors and their solutions:
+
 If you get an error to do with mavgen or mavlink when trying this, run the following then try again:
 
-       sudo pip install --upgrade pymavlink MAVProxy
+       sudo pip install --upgrade pymavlink
+       sudo pip install --upgrade MAVProxy
 
 If you get an error to do with 'from future import' not finding future, try: (ref: [link](http://python-future.org/quickstart.html#installation), [link](https://github.com/fogleman/Minecraft/issues/65))
 
@@ -77,6 +80,20 @@ If you get an error to do with 'from future import' not finding future, try: (re
        sudo pip2 install unittest2
        sudo pip2 install argparse
        sudo apt-get install python-future
+
+If you get an error with mavproxy 'missing parentheses in call to print', then you're having python 3 (vs python 2) issues. Edit the file to include the parentheses at line 944, 945, 980, and change line 12 from "Queue" to "queue", then try again:
+
+       sudo gedit /usr/local/bin/mavproxy.py
+
+If you get an error with loading MAVProxy, try installing the library locally, rather than system-wide: ([link](http://ardupilot.github.io/MAVProxy/html/getting_started/download_and_installation.html)):
+
+       pip install MAVProxy
+
+Then add the following to your ".bashrc" file:
+       export PATH=$PATH:$HOME/.local/bin
+       export PYTHONPATH=$PYTHONPATH:$HOME/.local/bin
+
+## Once any initial errors are resolved and the sim actually runs...
 
 After loading the default parameters, kill the simulator using Ctrl-C. After that, start the simulator normally:
 
