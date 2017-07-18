@@ -59,6 +59,7 @@ Start SITL simulator:
 ----------------------------------------------
 Start the simulator for the first time to load the right default parameters for the vehicle :
 
+       cd ~/ardupilot/ArduPlane
        sim_vehicle.py -w
 
 After loading the default parameters, kill the simulator using Ctrl-C. After that, start the simulator normally:
