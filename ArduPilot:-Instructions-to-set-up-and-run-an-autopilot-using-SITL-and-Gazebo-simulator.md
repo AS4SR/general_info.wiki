@@ -73,6 +73,9 @@ If you get an error to do with 'from future import' not finding future, try: (re
        sudo pip install importlib
        sudo pip install unittest2
        sudo pip install argparse
+       sudo pip2 install importlib
+       sudo pip2 install unittest2
+       sudo pip2 install argparse
        sudo apt-get install python-future
 
 After loading the default parameters, kill the simulator using Ctrl-C. After that, start the simulator normally:
