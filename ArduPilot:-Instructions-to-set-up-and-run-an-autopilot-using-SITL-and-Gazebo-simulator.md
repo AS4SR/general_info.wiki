@@ -64,7 +64,7 @@ Start the simulator for the first time to load the right default parameters for 
        cd ~/ardupilot/ArduPlane
        sim_vehicle.py -w
 
-## Potential errors and their solutions:
+### Potential errors and their solutions:
 
 If you get an error to do with mavgen or mavlink when trying this, run the following then try again:
 
@@ -93,7 +93,7 @@ Then add the following to your ".bashrc" file:
        export PATH=$PATH:$HOME/.local/bin
        export PYTHONPATH=$PYTHONPATH:$HOME/.local/bin
 
-## Once any initial errors are resolved and the sim actually runs...
+### Once any initial errors are resolved and the sim actually runs...
 
 After loading the default parameters, kill the simulator using Ctrl-C. After that, start the simulator normally:
 
