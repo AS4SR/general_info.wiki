@@ -68,8 +68,11 @@ If you get an error to do with mavgen or mavlink when trying this, run the follo
 
        sudo pip install --upgrade pymavlink MAVProxy
 
-If you get an error to do with 'from future import' not finding future, try:
+If you get an error to do with 'from future import' not finding future, try: (ref: [link](http://python-future.org/quickstart.html#installation), [link](https://github.com/fogleman/Minecraft/issues/65))
 
+       sudo pip install importlib
+       sudo pip install unittest2
+       sudo pip install argparse
        sudo apt-get install python-future
 
 After loading the default parameters, kill the simulator using Ctrl-C. After that, start the simulator normally:
