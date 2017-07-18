@@ -39,6 +39,8 @@ Run these commands once:
 
 If you get an error saying 'pip' is not installed, install it using: sudo apt-get install pip
 
+Alternately, upgrade it via: `sudo pip2 install --upgrade pip`
+
 Add some directories to your search path:
 ----------------------------------------------
 Open to edit the .bashrc file. Under home directory on the terminal run the following command:
