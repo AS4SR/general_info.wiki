@@ -68,6 +68,10 @@ If you get an error to do with mavgen or mavlink when trying this, run the follo
 
        sudo pip install --upgrade pymavlink MAVProxy
 
+If you get an error to do with 'from future import' not finding future, try:
+
+       sudo apt-get install python-future
+
 After loading the default parameters, kill the simulator using Ctrl-C. After that, start the simulator normally:
 
        sim_vehicle.py --console --map --aircraft test
