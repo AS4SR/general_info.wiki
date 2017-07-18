@@ -22,7 +22,7 @@ To fly the fixed wing (Plane) simulator, download the JSBSim flight simulator fr
        git clone git://github.com/tridge/jsbsim.git
        sudo apt-get install libtool libtool-bin automake autoconf libexpat1-dev
 
-If you get an error message asking for a newer version of JSBSim then update it by running the following commands:
+If you get an error message asking for a newer version of JSBSim when you try to run `sim_vehicle.py -w` below, then update it by running the following commands:
 
        cd jsbsim
        git pull
