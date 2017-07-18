@@ -89,7 +89,7 @@ If you get an error with loading MAVProxy, try installing the library locally, r
 
        pip install MAVProxy
 
-Then add the following to your ".bashrc" file:
+and add the following to your ".bashrc" file:
 
        export PATH=$PATH:$HOME/.local/bin
        export PYTHONPATH=$PYTHONPATH:$HOME/.local/bin
