@@ -122,11 +122,15 @@ MAVProxy is commonly used by developers to communicate with SITL. Run SITL with 
        cd ~/ardupilot/ArduCopter
        sim_vehicle.py -j4 --map --console
 
-Send commands to SITL from the command prompt and observe the results on the map. Watch the altitude increase in console with the following commands. Note that takeoff must start within 15 seconds of arming, or the motors will disarm.
+Send commands to SITL from the command prompt and observe the results on the map. Watch the altitude increase in console with the following commands. Note that takeoff must start within 15 seconds of arming (`arm throttle` command), or the motors will disarm (ignore the `takeoff 40` command).
 
        mode guided
        arm throttle
        takeoff 40
+
+To keep constant altitude for circle mode, after we've hit altitude of 40m, try: ([link](https://discuss.ardupilot.org/t/multirotor-in-sitl-wont-hold-alt-in-loiter-and-other-modes/6366/6) -- this sets the throttle to 1500, you can undo this via `rc 3 1100`)
+
+       rc 3 1500
 
 Change to CIRCLE mode and set the radius to 2000cm and watch the copter circle on the map!!
 
@@ -137,7 +141,7 @@ To land the copter when done, set the mode to RTL:
 
        mode rtl
 
-A number of common ArduPilot tasks to test the autopilot can be found [here](http://ardupilot.org/dev/docs/using-sitl-for-ardupilot-testing.html#using-sitl-for-ardupilot-testing)
+A number of common ArduPilot tasks to test the autopilot can be found [here](http://ardupilot.org/dev/docs/using-sitl-for-ardupilot-testing.html#using-sitl-for-ardupilot-testing), [here](http://ardupilot.github.io/MAVProxy/html/uav_configuration/index.html), and [here](http://ardupilot.org/dev/docs/copter-sitl-mavproxy-tutorial.html).
 
 Gazebo Plugin for Arducopter:
 ----------------------------------------------
