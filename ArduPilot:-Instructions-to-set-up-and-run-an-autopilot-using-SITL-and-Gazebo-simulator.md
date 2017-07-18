@@ -102,7 +102,7 @@ After loading the default parameters, kill the simulator using Ctrl-C. After tha
 
 Load a mission:
 ----------------------------------------------
-To load a test mission for the vehicle, under the same terminal that is running the simulator, run the following command once:
+To load a test mission for the vehicle, in the same terminal that is running the simulator, run the following command once (you may need to hit enter to get a 'clean' `MANUAL>` prompt):
 
        wp load ../Tools/autotest/ArduPlane-Missions/CMAC-toff-loop.txt
 
@@ -110,6 +110,8 @@ For takeoff, run the following commands once under the same terminal:
 
        arm throttle
        mode auto
+
+(Note that once you type `mode auto` that the prompt should now read `MANUAL> AUTO>`, not just `MANUAL>` anymore.)
 
 The virtual plane should now take-off!! Close the simulator using Ctrl+C in the terminal when done.
 
