@@ -21,6 +21,10 @@ Installation commands to use at terminal prompt if editing files (under Ubuntu):
 `sudo apt-get install git git-gui git-cola meld gitg giggle`
 * GUI version of apt(-get) and general IDEs:  
 `sudo apt install synaptic; sudo apt install geany geany-plugin-spellcheck spyder`
+* PyCharm (community version) Python IDE ([link](http://ubuntuhandbook.org/index.php/2017/03/pycharm-2017-1-released-how-to-install-it-via-ppa/), [main link](https://www.jetbrains.com/pycharm/), [edu link](https://www.jetbrains.com/pycharm-edu/quickstart/installation.html)):
+`sudo sh -c 'echo "deb http://archive.getdeb.net/ubuntu $(lsb_release -sc)-getdeb apps" >> /etc/apt/sources.list.d/getdeb.list'`
+`wget -q -O - http://archive.getdeb.net/getdeb-archive.key | sudo apt-key add -`
+`sudo apt update; sudo apt install pycharm`
 * Text editors (gedit; Brackets: [link](http://brackets.io/), [link](https://github.com/adobe/brackets/wiki/Brackets-Linux-Guide)):  
 `sudo apt install gedit; sudo add-apt-repository ppa:webupd8team/brackets; sudo apt update; sudo apt install brackets`
 
