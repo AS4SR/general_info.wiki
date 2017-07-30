@@ -1,7 +1,7 @@
 
 In order to have more realistic environments for robotics scenarios, Gazebo is capable of using 3D terrain heightmaps created from greyscale images. This guide runs through the process of creating such heightmaps and using them in Gazebo.
 
-(This tutorial is heavily based on this video: https://vimeo.com/58409707)
+(This tutorial is heavily based on this [https://vimeo.com/58409707 video])
 
 == What You'll Need ==
 
@@ -24,11 +24,9 @@ When the box is in the desired position, you can click the "export" button on th
 Now you can open up the greyscale image you want to use in Gimp. 
 
 In order for Gazebo to use a greyscale as a heightmap, it must meet three conditions:
-1. The height and width must be equal (luckily, terrain party already did this for us)
-1. The size of a side must satisfy pixels = 2^n-1, n = 1,2,3,...
-Based on these, the grayscale can be of sizes 3 pixels x 3 pixels, 5 pixels x 5 pixels, 7 pixels x 7 pixels,....
-(129 x 129, 257 x 257, 513 x 513 are good sizes)
-1. The image must be an 8-bit image (pixels of type uint8)
+# The height and width must be equal (luckily, terrain party already did this for us)
+# The size of a side must satisfy pixels = 2^n-1, n = 1,2,3,... ; Based on these, the gray-scale can be of sizes 3 x 3, 5 x 5, 7 x 7, and so on. (129 x 129, 257 x 257, 513 x 513 are good sizes)
+# The image must be an 8-bit image (pixels of are 8-bit unsigned integers a.k.a. 'uint8')
 
 It is therefore necessary to resize our image. This can be done through: right click menu --> <code>image</code> --> <code>scale image...</code>
 
@@ -140,16 +138,20 @@ gazebo
 
 In the insert tab on the right side of the screen, find your model. 
 
-[https://github.com/AS4SR/general_info/blob/master/pictures/insertbar.png "Model Location"]
+[[https://github.com/AS4SR/general_info/blob/master/pictures/insertbar.png|"Model Location"]]
 
 When you find it, click its name and then click in the simulation window. The model will then spawn into the world (this may take a while depending on the size of your heightmap). You should now have a terrain heightmap in your Gazebo world.
-    
+
 [[https://github.com/AS4SR/general_info/blob/master/pictures/final.png|"Mill Creek Valley"]]
 
-== Other: ==
+== Code ==
+
+A program that attempts to automate some of this process and prevent errors being made, can be found [https://github.com/MatthewVerbryke/gazebo_terrain here].
+
+== Other ==
 
 === Latitude-Longitude conversion to x-y-z cartesian local coordinates ===
-Short answer is that there are two main libraries for handling this with ROS:
+There are two main libraries for handling this with ROS:
 * [http://wiki.ros.org/geodesy geodesy]
 * [http://wiki.ros.org/gps_common gps_common]
 See [http://answers.ros.org/question/50763/need-help-converting-lat-long-coordinates-into-meters/ this post] for more details.
