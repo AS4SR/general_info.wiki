@@ -3,7 +3,7 @@ The SITL (software in the loop) simulator allows you to run Plane, Copter or Rov
 To learn more about the ArduPilot project click this link:
 [http://ardupilot.org/dev/docs/where-to-get-the-code.html Working with the ArduPilot Project Code]
 
-The following guidlines have been tried and tested in native ubuntu (16.04).
+The following guidlines have been tried and tested in native Ubuntu (14.04). (Ubuntu 16.04 still has some compilation issues that we and others are tracking down.)
 A detailed instructions for setting up this autopilot in Linux can be found in this link:
 [http://ardupilot.org/dev/docs/setting-up-sitl-on-linux.html Setting up SITL on Linux]
  
