@@ -177,3 +177,47 @@ On another terminal, launch Gazebo with demo 3DR Iris model:
        gazebo --verbose worlds/iris_irlock_demo.world
 
 Done!! You can now send commands to the SITL like before and watch them simulate in Gazebo.
+
+Connecting with ArduPilot with ROS:
+----------------------------------------------
+Install MAVROS with the following command:
+
+       sudo apt install ros-kinetic-mavros
+
+Install RQT for simpler usage on a desktop computer:
+
+       sudo apt-get install ros-kinetic-rqt ros-kinetic-rqt-common-plugins ros-kinetic-rqt-robot-plugins
+
+Install catkin-tools:
+
+       sudo apt-get install python-catkin-tools
+
+Launch an SITL instance:
+
+       sim_vehicle.py -v ArduCopter --console --map
+
+The next step is to create a new directory for a launch file. In a new terminal, we run these:
+
+       cd ardupilot
+       mkdir launch
+
+We then copy mavros default launch file for ardupilot and then open to edit it:
+
+       roscp mavros apm.launch apm.launch
+       gedit apm.launch
+
+To connect to SITL we modify the first line to
+
+       <arg name="fcu_url" default="udp://127.0.0.1:14551@14555" />
+
+We save the file and launch it with:
+
+       roslaunch apm.launch
+
+The connection is now complete.
+
+Additionally, we can use RQT to see all the topics that mavros has to create from ardupilot information. In a new terminal, type:
+
+       rqt
+
+We can now see all the topics that mavros has to create from ardupilot information.
