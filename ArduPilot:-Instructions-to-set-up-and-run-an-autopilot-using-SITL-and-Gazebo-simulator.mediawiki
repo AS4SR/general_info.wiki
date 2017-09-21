@@ -221,3 +221,7 @@ Additionally, we can use RQT to see all the topics that mavros has to create fro
        rqt
 
 We can now see all the topics that mavros has to create from ardupilot information.
+
+= Summer of Innovation 2017 (AFRL): =
+
+For the summer, a common goal for the AS4SR group was to set up a toolchain that would allow AFRL's Unmanned Systems Autonomy Services (UxAS) software to be used in conjunction with ROS. Subsequently, we developed a ROS node that can automatically receive waypoints from UxAS and perform waypoint navigation in simulated environment. All the code along with documented instructions can be found in this github repository: [https://github.com/medhijk/soi_waypoint_work soi_waypoint_work]
