@@ -153,13 +153,13 @@ In your robot's URDF file, change the <code>hardwareTransmission</code> tags of 
 
 === Gazebo Package ===
 
-Create a new Gazebo launch file for the new controllers, with name like <code>YOURROBOT_moveit_world.launch</code>.
+Create a new Gazebo launch file for the new controllers, with a name like <code>YOURROBOT_moveit_world.launch</code>.
 
 == Testing == 
 
 You should now be able to use Gazebo and RViz together.
 
-First, launch the Gazebo using the launch file you just created:
+First, launch Gazebo using the launch file you just created:
 
 <pre>
 roslaunch YOURROBOT_gazebo YOURROBOT_moveit_world.launch
