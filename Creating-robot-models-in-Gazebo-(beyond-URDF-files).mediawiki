@@ -48,3 +48,7 @@ If fixing the above doesn't solve the issue...
 *** See also: [http://answers.gazebosim.org/question/4372/the-inertia-matrix-explained/ explanation of inertia matrix], and [http://gazebosim.org/tutorials?tut=inertia&cat=build_robot tutorial for computing the mass & center of mass & inertia matrix for a part from mesh files]
 
 References: [http://answers.gazebosim.org/question/4102/my-robot-blows-up-when-i-launch-the-controllers-update-2/ link], [http://ros-users.122217.n3.nabble.com/gazebo-robot-model-dances-td1601337.html link]
+
+=== Be careful with how you set up the inertias! ===
+
+Note that the location of the link's coordinate system in the world vs. rest of the robot vs. single-link can potentially be clear as mud. See [https://answers.ros.org/question/39107/urdf-link-mass-inertia-properties/ this link], and it is recommended that you bring up the model in Gazebo and turn on 'show coordinate systems'/links to get a better sense of what corresponds to what, has what "offsets", etc., when figuring this out. You'll need to know where each link's coordinate system is relative to that link/part in order to calculate out the inertias (Ixx, Iyy, Izz, etc.) properly from the mass/density of the link.
