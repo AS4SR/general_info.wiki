@@ -43,7 +43,7 @@ Then:
 
        echo "export DISPLAY=:0" >> ~/.bashrc
        source ~/.bashrc
-       sudo apt update & sudo apt install gedit
+       sudo apt update & sudo apt install gedit gnome-terminal
 
 Note that if you're using the vagrant-rss scripts to install ROS, then aptdcon and dbus need to be installed for the ROS stuff to install / work at all due to the methods being used in the scripts for installation. Install these via the following:
 
@@ -61,6 +61,18 @@ And then try installing ROS using the vagrant-rss scripts:
        cd vagrant-rss/single_installers
        sudo su
        ./quick_install_ros_gazebo_and_catkin_ws.sh kinetic cmcghan
+
+This will have roscore working -- but -very- laggy -- under Windows 10 Fall Creators Update. Try this out in a new `gnome-terminal` window:
+
+       # tab 1:
+       source ~/catkin_ws/devel/setup.bash
+       roscore
+       # tab 2:
+       source ~/catkin_ws/devel/setup.bash
+       rostopic echo /testint
+       # tab 3:
+       source ~/catkin_ws/devel/setup.bash
+       rostopic pub /testint std_msgs/Int32 "data: 5"
 
 ***Note that ROS does NOT currently work under the "Bash on Ubuntu on Windows" Windows Subsystem for Linux on the Windows 10 Creators Update! To install a working version of ROS for the older Linux subsystem, you will need to install VirtualBox (see above).***
 * This is due to issues with ros_comm! (See [link](https://github.com/Microsoft/BashOnWindows/issues/1391) and [link](http://answers.ros.org/question/238646/installing-ros-on-ubuntu-bash-in-windows-10/) for more information.)
