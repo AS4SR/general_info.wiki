@@ -36,3 +36,19 @@ Note that we are currently ***NOT*** attempting to get the Oculus Rift CV1 worki
 
 ROS Indigo:
 * VR and Gazebo with Android (online textbook, good resource): [https://www.safaribooksonline.com/library/view/ros-robotics-projects/9781783554713/ch11s09.html link]
+
+== Some newer Vive-ROS projects to look at ==
+* https://github.com/ishiguroJSK/vive_image_view
+* https://github.com/robosavvy/vive_ros
+* http://www.ros.org/news/2016/08/03mm-indoor-localization-with-ros-and-htc-vive.html
+
+== VR with Android phone-headsets ==
+* http://proquest.safaribooksonline.com/book/hardware/9781783554713/11dot-teleoperating-a-robot-using-a-vr-headset-and-leap-motion/ch11s07_html
+
+== Going at this sideways -- Unity and Microsoft HoloLens: ==
+It looks like there's some VR support for Microsoft HoloLens and Unity (from the Unity side) plus ROS via rosbridge. This requires a Windows computer running Unity and supporting the Microsoft HoloLens, and an Ubuntu Linux computer running ROS and rosbridge.
+
+See holoROS project:
+* https://github.com/soliagabriel/holoROS
+* https://forums.hololens.com/discussion/1757/project-hololens-integration-with-ros
+* https://tams.informatik.uni-hamburg.de/lehre/2016ws/seminar/tams/doc/krupke-TAMSOS-WS1617.pdf
