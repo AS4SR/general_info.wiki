@@ -43,8 +43,16 @@ ROS Indigo:
 * https://github.com/robosavvy/vive_ros
 * http://www.ros.org/news/2016/08/03mm-indoor-localization-with-ros-and-htc-vive.html
 
+<hr>
+<hr>
+<hr>
+
 = ROS + VR with Android phone-headsets =
 * http://proquest.safaribooksonline.com/book/hardware/9781783554713/11dot-teleoperating-a-robot-using-a-vr-headset-and-leap-motion/ch11s07_html
+
+<hr>
+<hr>
+<hr>
 
 = Going at this sideways -- ROS + Unity and Microsoft HoloLens: =
 It looks like there's some VR support for Microsoft HoloLens and Unity (from the Unity side) plus ROS via rosbridge. This requires a Windows computer running Unity and supporting the Microsoft HoloLens, and an Ubuntu Linux computer running ROS and rosbridge.
