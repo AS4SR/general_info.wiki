@@ -68,3 +68,7 @@ See holoROS project:
 * https://github.com/soliagabriel/holoROS
 * https://forums.hololens.com/discussion/1757/project-hololens-integration-with-ros
 * https://tams.informatik.uni-hamburg.de/lehre/2016ws/seminar/tams/doc/krupke-TAMSOS-WS1617.pdf
+
+= Potential alternate path for Oculus Rift CV1 =
+Once Microsoft HoloLens is working with Unity, could maybe get Oculus Rift CV1 also working in a similar way:
+* https://developer.oculus.com/downloads/unity/
