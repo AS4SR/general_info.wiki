@@ -28,7 +28,7 @@ Note that we are currently ***NOT*** attempting to get the Oculus Rift CV1 worki
 
 <hr>
 Source code and files all-in-one-place:
-* gazebosim.org/tutorials?tut=oculusa -- ( ~/.gazebo.gui.ini , etc. )
+* https://gazebosim.org/tutorials?tut=oculusa -- ( ~/.gazebo.gui.ini , etc. )
 * https://bitbucket.org/osrf/gazebo -- ( worlds/camera.world )
 * https://bitbucket.org/osrf/oculussdk -- ( check against original SDK (0.4? 0.4.4?) for gazebo-needed mods )
 * https://developer.oculus.com/documentation/pcsdk/0.4/concepts/dg-sdk-setup/
