@@ -1,6 +1,8 @@
 == Intro ==
 This tutorial will go through the process of integrating a Gazebo-compatible ROS robot model with MoveIt, building upon the main tutorial given on the [http://docs.ros.org/kinetic/api/moveit_tutorials/html/ MoveIt website]. MoveIt installation instructions can be found [http://moveit.ros.org/install/ here]. (This tutorial assumes you have a URDF model of your robot that is already set up to work in Gazebo.) 
 
+[http://docs.ros.org/kinetic/api/moveit_tutorials/html/index.html Based on the MoveIt! Tutorials]
+
 == What You'll Need ==
 
 * ROS Kinetic
@@ -16,7 +18,7 @@ To begin, launch the MoveIt setup assistant and follow the steps listed in the [
 * Planning groups like grippers should have their Kinematic Solver set as "none", as they do not need one.
 * Robot poses defined in the setup assistant (or manually later) can be called directly when using the MoveIt API.
 * Passive joints are ignored by the path planner.
-Put the output of the setup assistant (a ROS package) in a new directory called <code>YOURROBOT_moveit</code>. Don't forget to build the catkin workspace after generating the package. You can test the new MoveIt configuration at this point in RViz using the following command.
+Put the output of the setup assistant (a ROS package) in a new directory called <code>YOUR_ROBOT_moveit</code>. Don't forget to build the catkin workspace after generating the package. You can test the new MoveIt configuration at this point in RViz using the following command.
 
 <pre>
 roslaunch YOURROBOT_moveit demo.launch
@@ -32,7 +34,7 @@ Further steps need to be taken beyond the setup assistant to bring full MoveIt f
 === MoveIt Config Directory ===
 
 
-First, you will need to create a configuration file for MoveIt. In the config directory of the auto-generated MoveIt config  directory create a new file called <code>controllers.yaml</code>. In this file, create a controller for each of the planning groups you made in the setup assistant like the template below, substituting the names of your robot, planning groups, and joints. Ensure that you give the controller the proper topic name in the <code>name</code> parameter. 
+First, you will need to create a configuration file for your robot. In the <code>config</code> directory of the MoveIt directory create a new file called <code>controllers.yaml</code>. In this file, create a controller for each of the planning groups you made in the setup assistant like the template below, substituting the names of your robot, planning groups, and joints. Ensure that you give the controller the proper topic name in the <code>name</code> parameter. 
 
 <pre>
   controller_manager_ns: ''
@@ -57,63 +59,78 @@ First, you will need to create a configuration file for MoveIt. In the config di
         - joint_7
         - joint_8
         ...
-    ...</pre>
+    ...
+</pre>
+
+If you robot has 3D sensor(s), such as a Kinect, you will also need to create a configuration file for it. The file should be named sensors_YOURSENSOR.yaml and should have the following in it:
+
+<pre>
+sensors:
+  - sensor_plugin: occupancy_map_monitor/PointCloudOctomapUpdater
+    point_cloud_topic: DEPTHTOPIC
+    max_range: 5.0
+    point_subsample: 1
+    padding_offset: 0.1
+    padding_scale: 1.0
+    filtered_cloud_topic: filtered_cloud
+</pre>
+
+Insert the parameters of your sensors into the file, ensuring that your image topic name points to the right ros-topic. 
 
 === MoveIt Launch Directory ===
 
-In the MoveIt launch directory, there will be a file called <code>YOURROBOT_moveit_controller_manager.launch.xml</code>. In it, copy the code below, filling in the info specific to your robot:
+In the MoveIt launch directory, there will be an empty file called <code>YOURROBOT_moveit_controller_manager.launch.xml</code>. Copy the following code snippet into, filling in the info specific to your robot:
 
 <pre>
 <launch>
 
-  <!-- Set the param that trajectory_execution_manager needs to find the controller plugin -->
-  <param name="moveit_controller_manager" value="moveit_simple_controller_manager/MoveItSimpleControllerManager"/>
+  # Set the param that trajectory_execution_manager needs to find the controller plugin
+  <arg name="moveit_controller_manager" default="moveit_simple_controller_manager/MoveItSimpleControllerManager" />
+  <param name="moveit_controller_manager" value="$(arg moveit_controller_manager)"/>
 
-  <!-- The rest of the params are specific to this plugin -->
+  # load controller_list
   <rosparam file="$(find YOURROBOT_moveit)/config/controllers.yaml"/>
 
 </launch>
 </pre>
 
-Next, create a new file called <code>moveit_planner.launch</code>, which will be the main launch file for RViz and MoveIt while running Gazebo. In it put the following content, again substituting your robot's information:
+Next, create a new file called <code>moveit_planning_execution.launch</code>, which will be the main launch file for MoveIt and the Rviz window while running Gazebo. In it, put the following content, again substituting your robot's information:
 
 <pre>
 <launch>
 
-  <!-- By default, we do not start a database (it can be large) -->
-  <arg name="db" default="false" />
-
-  <!-- By default, we are not in debug mode -->
-  <arg name="debug" default="false" />
-
-  <!-- Load the URDF, SRDF and other .yaml configuration files on the param server -->
-  <include file="$(find YOURROBOT_moveit)/launch/planning_context.launch">
-    <arg name="load_robot_description" value="true"/>
-  </include>
-
-  <!---->
-  <node name="joint_state_publisher" pkg="joint_state_publisher" type="joint_state_publisher">
-    <param name="/use_gui" value="false"/>
-    <rosparam param="/source_list">[/move_group/fake_controller_joint_states]</rosparam>
-  </node>
-
-  <!-- Run the main MoveIt executable without trajectory execution (we do not have controllers configured by default) -->
+  # The planning and execution components of MoveIt! configured to 
+  # publish the current configuration of the robot (simulated or real) 
+  # and the current state of the world as seen by the planner
   <include file="$(find YOURROBOT_moveit)/launch/move_group.launch">
-    <arg name="allow_trajectory_execution" value="true"/>  
-    <!-- <arg name="fake_execution" value="true"/> -->
-    <arg name="info" value="true"/>
-    <arg name="debug" value="$(arg debug)"/>
+    <arg name="publish_monitored_planning_scene" value="true" />
   </include>
 
-  <!-- Run Rviz and load the default config to see the state of the move_group node -->
-  <include file="$(find YOURROBOT_moveit)/launch/moveit_rviz.launch">
-    <arg name="config" value="true"/>
-    <arg name="debug" value="$(arg debug)"/>
-  </include>
+  # The visualization component of MoveIt!
+  <include file="$(find YOURROBOT_moveit)/launch/moveit_rviz.launch"/>
 
-  <!-- If database loading was enabled, start mongodb as well -->
-  <include file="$(find YOURROBOT_moveit)/launch/default_warehouse_db.launch" if="$(arg db)"/>
+</launch>
+</pre>
 
+Finally, replace the contents of the auto-generated file <code>sensor_manager.launch.xml</code> with the following code.
+
+<pre>
+<launch>
+
+  # This file makes it easy to include the settings for sensor managers 
+
+  # Sensor configuration files
+  <rosparam command="load" file="$(find YOURROBOT_moveit)/config/sensors_YOURSENSOR.yaml" />
+
+  # Params for the octomap monitor
+  <param name="octomap_frame" type="string" value="map" />
+  <param name="octomap_resolution" type="double" value="0.025" />
+  <param name="max_range" type="double" value="5.0" />
+
+  # Load the robot specific sensor manager; this sets the moveit_sensor_manager ROS parameter
+  <arg name="moveit_sensor_manager" default="YOURROBOT" />
+  <include file="$(find YOURROBOT_moveit)/launch/$(arg moveit_sensor_manager)_moveit_sensor_manager.launch.xml" />
+  
 </launch>
 </pre>
 
@@ -145,30 +162,24 @@ YOUR_ROBOT:
   ...
 </pre>
 
-
-
 === Robot Description Package ===
 
 In your robot's URDF file, change the <code>hardwareTransmission</code> tags of any transmissions whose corresponding joint is part of a trajectory controller to <code>hardware_interface/PositionJointInterface</code>
-
-=== Gazebo Package ===
-
-Create a new Gazebo launch file for the new controllers, with a name like <code>YOURROBOT_moveit_world.launch</code>.
 
 == Testing == 
 
 You should now be able to use Gazebo and RViz together.
 
-First, launch Gazebo using the launch file you just created:
+First, launch Gazebo:
 
 <pre>
-roslaunch YOURROBOT_gazebo YOURROBOT_moveit_world.launch
+roslaunch YOURROBOT_gazebo YOURROBOT_world.launch
 </pre>
 
 Then, launch RViz and MoveIt in a new terminal:
 
 <pre>
-roslaunch YOURROBOT_moveit moveit_planner.launch
+roslaunch YOURROBOT_moveit moveit_planning_execution.launch
 </pre>
 
 If all is set up properly, sending execution commands in the RViz GUI will send commands to the robot in Gazebo.
