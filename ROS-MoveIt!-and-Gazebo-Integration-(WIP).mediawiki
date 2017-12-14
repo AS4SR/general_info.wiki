@@ -1,40 +1,43 @@
 == Intro ==
-This tutorial will go through the process of integrating a Gazebo-compatible ROS robot model with MoveIt, building upon the main tutorial given on the [http://docs.ros.org/kinetic/api/moveit_tutorials/html/ MoveIt website]. MoveIt installation instructions can be found [http://moveit.ros.org/install/ here]. (This tutorial assumes you have a URDF model of your robot that is already set up to work in Gazebo.) 
+This tutorial will go through the process of integrating a Gazebo-compatible ROS robot model with MoveIt!, building upon the main tutorial given on the [http://docs.ros.org/kinetic/api/moveit_tutorials/html/ MoveIt! website]. MoveIt! installation instructions can be found [http://moveit.ros.org/install/ here]. (This tutorial assumes you have a URDF model of your robot that is already set up to work in Gazebo.) 
 
-[http://docs.ros.org/kinetic/api/moveit_tutorials/html/index.html Based on the MoveIt! Tutorials]
+A (WIP) working example of a MoveIt! configuration can be found in the [https://github.com/MatthewVerbryke/inmoov_ros AS4SR inmoov_ros repository].
 
 == What You'll Need ==
 
-* ROS Kinetic
+* ROS
 * URDF model of your robot
-* MoveIt for ROS Kinetic
-* Gazebo 7.0
+* MoveIt!
+* Gazebo
+
+This specific tutorial was completed with:
+* ROS Kinetic
+* MoveIt! for ROS Kinetic
+* Gazebo 7.9
 
 == Setup Assistant ==
 
-To begin, launch the MoveIt setup assistant and follow the steps listed in the [http://docs.ros.org/kinetic/api/moveit_tutorials/html/doc/setup_assistant/setup_assistant_tutorial.html main tutorial]. Things to note for this process:
+To begin, launch the MoveIt! setup assistant and follow the steps listed in the [http://docs.ros.org/kinetic/api/moveit_tutorials/html/doc/setup_assistant/setup_assistant_tutorial.html main tutorial]. Things to note for this process:
 * If your robot is fixed in place, it will not need to have a virtual joint.
 * When creating a planning group for a group of several joints in sequence (such as an arm), use the <code>kinematic chain</code> option to select the joints. Otherwise define the group by individual joints, links, or both.
-* Planning groups like grippers should have their Kinematic Solver set as "none", as they do not need one.
-* Robot poses defined in the setup assistant (or manually later) can be called directly when using the MoveIt API.
+* Planning groups like grippers or other low DOF groups should have their Kinematic Solver set as "none".
+* Robot poses defined in the setup assistant (or manually later) can be called directly when using the MoveIt! API.
 * Passive joints are ignored by the path planner.
-Put the output of the setup assistant (a ROS package) in a new directory called <code>YOUR_ROBOT_moveit</code>. Don't forget to build the catkin workspace after generating the package. You can test the new MoveIt configuration at this point in RViz using the following command.
+Put the output of the setup assistant (a ROS package) into a new directory called <code>YOURROBOT_moveit</code>. Don't forget to build the catkin workspace after generating the package.
+
+You can test the new MoveIt! configuration at this point in RViz using the following command.
 
 <pre>
 roslaunch YOURROBOT_moveit demo.launch
 </pre>
 
-
 == Configuration ==
 
+Further steps need to be taken beyond the setup assistant to bring full MoveIt! functionality to the robot model:
 
-Further steps need to be taken beyond the setup assistant to bring full MoveIt functionality to the robot model:
+=== MoveIt! Config Directory ===
 
-
-=== MoveIt Config Directory ===
-
-
-First, you will need to create a configuration file for your robot. In the <code>config</code> directory of the MoveIt directory create a new file called <code>controllers.yaml</code>. In this file, create a controller for each of the planning groups you made in the setup assistant like the template below, substituting the names of your robot, planning groups, and joints. Ensure that you give the controller the proper topic name in the <code>name</code> parameter. 
+First, you will need to create a configuration file for your robot. In the <code>config</code> directory of the MoveIt! directory create a new file called <code>controllers.yaml</code>. In this file, create a controller for each of the planning groups you made in the setup assistant like the template below, substituting the names of your robot, planning groups, and joints. Ensure that you give the controller the proper topic name in the <code>name</code> parameter. 
 
 <pre>
   controller_manager_ns: ''
@@ -62,7 +65,7 @@ First, you will need to create a configuration file for your robot. In the <code
     ...
 </pre>
 
-If you robot has 3D sensor(s), such as a Kinect, you will also need to create a configuration file for it. The file should be named sensors_YOURSENSOR.yaml and should have the following in it:
+If your robot has 3D sensor(s) such as a Kinect, you will also need to create a configuration file for it. The file should be named sensors_YOURSENSOR.yaml and should have the following in it:
 
 <pre>
 sensors:
@@ -75,11 +78,11 @@ sensors:
     filtered_cloud_topic: filtered_cloud
 </pre>
 
-Insert the parameters of your sensors into the file, ensuring that your image topic name points to the right ros-topic. 
+Insert the parameters of your sensors into this structure, ensuring that your point_cloud_topic name points to the right topic (as defined in your URDF). 
 
-=== MoveIt Launch Directory ===
+=== MoveIt! Launch Directory ===
 
-In the MoveIt launch directory, there will be an empty file called <code>YOURROBOT_moveit_controller_manager.launch.xml</code>. Copy the following code snippet into, filling in the info specific to your robot:
+In the MoveIt! launch directory, there will be an empty file called <code>YOURROBOT_moveit_controller_manager.launch.xml</code>. Copy the following code snippet into, filling in the info specific to your robot:
 
 <pre>
 <launch>
@@ -94,7 +97,7 @@ In the MoveIt launch directory, there will be an empty file called <code>YOURROB
 </launch>
 </pre>
 
-Next, create a new file called <code>moveit_planning_execution.launch</code>, which will be the main launch file for MoveIt and the Rviz window while running Gazebo. In it, put the following content, again substituting your robot's information:
+Next, create a new file called <code>moveit_planning_execution.launch</code>, which will be the main launch file for MoveIt! and the RViz window while running in parallel with Gazebo. In it, put the following content, again substituting your robot's information:
 
 <pre>
 <launch>
@@ -136,10 +139,10 @@ Finally, replace the contents of the auto-generated file <code>sensor_manager.la
 
 === Robot Control Package ===
 
-In the same directory you put the Gazebo controllers for your robot, create a new file and call it <code>trajectory_control.yaml</code>. You will need to create a controller for each of the planning groups in your MoveIt configuation, which should be of the type <code>position_controller/JointTrajectoryController</code>. The result will look something like that shown below. It is important that these controllers have the same names and lists of joints as defined in the <code>controllers.yaml</code> file in the MoveIt config directory, otherwise MoveIt cannot communicate with the trajectory controllers.
+In the <code>YOURROBOT_control</code> directory, you will need to modify your controller configuration file (probably called something like <code>YOURROBOT_control.yaml</code>) creating a new controller for each of the planning groups in your MoveIt! configuation, all of the type <code>position_controller/JointTrajectoryController</code>. The format for these controllers is as shown below:
 
 <pre>
-YOUR_ROBOT:
+YOURROBOT:
   joint_state_controller:
     type: joint_state_controller/JointStateController
     publish_rate: 50
@@ -162,9 +165,26 @@ YOUR_ROBOT:
   ...
 </pre>
 
+It is important that these controllers have the same names and lists of joints as defined in the <code>controllers.yaml</code> file in the MoveIt! config directory, otherwise MoveIt! cannot communicate with the trajectory controllers. If you have joints that are not defined in the MoveIt! configuration, you can leave them unmodified and listed below in the same file.
+
+Additionally, do not forget to update the controller launch file to reflect these changes to the configuration file.
+
 === Robot Description Package ===
 
-In your robot's URDF file, change the <code>hardwareTransmission</code> tags of any transmissions whose corresponding joint is part of a trajectory controller to <code>hardware_interface/PositionJointInterface</code>
+In your robot's URDF file, change the <code>hardwareTransmission</code> tags of any transmissions whose corresponding joint is part of a MoveIt! planning group to a <code>PositionJointInterface</code>:
+
+<pre>
+<transmission name="TRANSNAME">
+  <type>transmission_interface/SimpleTransmission</type>
+  <joint name="JOINTNAME">
+    <hardwareInterface>hardware_interface/PositionJointInterface</hardwareInterface>
+  </joint>
+  <actuator name="ACCUATENAME">
+    <hardwareInterface>hardware_interface/PositionJointInterface</hardwareInterface>
+    <mechanicalReduction>1</mechanicalReduction>
+  </actuator>
+</transmission>
+</pre>
 
 == Testing == 
 
@@ -176,10 +196,12 @@ First, launch Gazebo:
 roslaunch YOURROBOT_gazebo YOURROBOT_world.launch
 </pre>
 
-Then, launch RViz and MoveIt in a new terminal:
+Then, launch RViz and MoveIt! in a new terminal:
 
 <pre>
 roslaunch YOURROBOT_moveit moveit_planning_execution.launch
 </pre>
 
-If all is set up properly, sending execution commands in the RViz GUI will send commands to the robot in Gazebo.
+If all is set up properly, sending execution commands in the RViz GUI will send commands to the robot in Gazebo, and sensor data from the Gazebo model will appear as an octomap in the RViz GUI.
+
+'''NOTE''': in the XML formated files above, replace the comment blocks started with a # to the comment style for xml (this comment style will not display properly in a MediaWiki file.
