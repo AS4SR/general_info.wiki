@@ -200,7 +200,7 @@ The next step is to create a new directory for a launch file. In a new terminal,
 
        cd ardupilot
        mkdir launch
-
+       cd launch
 We then copy mavros default launch file for ardupilot and then open to edit it:
 
        roscp mavros apm.launch apm.launch
