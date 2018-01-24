@@ -216,6 +216,12 @@ We save the file and launch it with:
 
 The connection is now complete.
 
+Troubleshooting: Since GeographicLib requires certain datasets (mainly the geoid dataset) so to fulfill certain calculations, these may be needed to be installed manually by the user. If you run into GeographicLib error, run these:
+
+       wget https://raw.githubusercontent.com/mavlink/mavros/master/mavros/scripts/install_geographiclib_datasets.sh
+       chmod +x install_geographiclib_datasets.sh
+       sudo ./install_geographiclib_datasets.sh
+
 Additionally, we can use RQT to see all the topics that mavros has to create from ardupilot information. In a new terminal, type:
 
        rqt
