@@ -191,7 +191,9 @@ sudo apt ros-kinetic-hector-components-description ros-kinetic-hector-imu-tools 
 ** this could be moved forward by connecting this to [https://github.com/KCL-Planning/ROSPlan ROS Plan] (which already has actions for the [https://github.com/KCL-Planning/ROSPlan/wiki/b.-Get-Started-with-ROSPlan turtlebot] and has an interface for the [https://github.com/KCL-Planning/ROSPlan_interface_Turtlebot2 turtlebot2])
 *** Documentation / wiki site is here: [https://github.com/KCL-Planning/ROSPlan/wiki link]
 ** this could be expanded by adding actions for the manipulator arm in PDDL
-*** see downward [http://wiki.ros.org/downward ROS wiki page] and [https://github.com/phuicy/downward github page] for a very basic PDDL planner, which might be easier to start with than the more advanced ROS Plan Framework
+*** see downward [http://wiki.ros.org/downward ROS wiki page] and [https://github.com/phuicy/downward github page] for a very basic PDDL planner, which might be easier to start with than the more advanced ROS Plan Framework (main documentation is [http://www.fast-downward.org here])
+
+* Artificial Intelligence A Modern Approach -- '''''the''''' AI textbook that everybody uses: see Ch. 11 pdf on planning ("illegal" 3rd edition as pdf [https://www.google.com/search?q=russell+norvig+artificial+intelligence&source=lnms&sa=X&ved=0ahUKEwiw097_pY_ZAhUMKawKHUyCBk8Q_AUICSgA&biw=1282&bih=672&dpr=1 from Google search], or just the 2nd edition [http://aima.cs.berkeley.edu/2nd-ed/newchap11.pdf Ch.11 pdf on Planning] from [http://aima.cs.berkeley.edu/ the official website]) and python and other code at the [https://github.com/aimacode official github repository(/ies)] for the book (Ch. 11 planning repo file is available [https://github.com/aimacode/aima-python/blob/master/planning.py here])
 
 <hr>
 <hr>
