@@ -8,6 +8,10 @@ This is a wiki for the **Autonomous Systems for S.P.A.C.E. R.O.B.O.T.I.C.S. Lab*
 
 (You know you're in trouble when your acronym needs an acronym, no? ;)
 
+## Wiki Table of Contents:
+
+Available here: [https://github.com/AS4SR/general_info/wiki](https://github.com/AS4SR/general_info/wiki)
+
 ## Recommended O/S and programs for editing/working on AS4SR projects:
 
 If you want to do robotics work, it's recommended that you (1) get yourself a copy of Ubuntu ([14.04](http://releases.ubuntu.com/14.04/ubuntu-14.04.5-desktop-amd64.iso) or [16.04](http://releases.ubuntu.com/16.04/ubuntu-16.04.1-desktop-amd64.iso)) and install ROS ([indigo](http://wiki.ros.org/indigo/Installation/Ubuntu) for Ubuntu 14.04, [kinetic](http://wiki.ros.org/kinetic/Installation/Ubuntu) for Ubuntu 16.04).
