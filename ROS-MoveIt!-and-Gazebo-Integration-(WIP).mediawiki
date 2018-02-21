@@ -205,3 +205,7 @@ roslaunch YOURROBOT_moveit moveit_planning_execution.launch
 If all is set up properly, sending execution commands in the RViz GUI will send commands to the robot in Gazebo, and sensor data from the Gazebo model will appear as an octomap in the RViz GUI.
 
 '''NOTE''': in the XML formated files above, replace the comment blocks started with a # to the comment style for xml (this comment style will not display properly in a MediaWiki file.
+
+== Notes ==
+
+* In robots with multiple planning groups, you cannot execute two groups separately but at the same time. MoveIt! does not allow this, and will preempt one of the executions. A solution to this is to create a "super-planning group" which contains the two (or more) other groups that you want to execute.
