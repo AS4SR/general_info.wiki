@@ -49,8 +49,8 @@ It looks like there are a couple possible paths forward. Currently the two most-
 **** cd ~/Downloads
 **** tar -Jxvf amdgpu-pro-17.40-492261.tar.xz
 **** cd amdgpu-pro-17.30-NNNNNN
-./amdgpu-pro-install –y
-sudo reboot
+**** ./amdgpu-pro-install –y
+**** sudo reboot
 *** After rebooting, the new driver should now be active!
 *** Note that if you run into problems with the display / at GUI login, it's probably because he kernel got updated and the AMDGPU-PRO driver needed to be updated, as well. You will need to Ctrl-Alt-F1 to a terminal, log in there, uninstall the AMDGPU-PRO driver (remove it from the kernel) for the moment, and then reboot first, so that you can log in and get the new combination of updated driver(s) via Firefox or similar
 **** amdgpu-pro-uninstall
