@@ -60,7 +60,7 @@ The following has been tested-working under Ubuntu 16.04 with the new hardware s
 ** <code>sudo reboot</code>
 
 
-== Commands/instructions: AMDGPU-PRO 17.50 driver for Ubuntu 16.04.3 + Vulkan SDK v1.0.65.0 ==
+== AMDGPU-PRO 17.50 driver for Ubuntu 16.04.3 + Vulkan SDK v1.0.65.0 ==
 * You are [https://support.amd.com/en-us/download using this site] to obtain the correct driver for your video card, specifically [https://support.amd.com/en-us/kb-articles/Pages/Radeon-Software-for-Linux-Release-Notes.aspx this link for "Desktop Graphics"+"Radeon RX Series"+"Radeon RX4xx Series"+"Ubuntu x86_64"] and [https://support.amd.com/en-us/kb-articles/Pages/Installation-Instructions-for-amdgpu-Graphics-Stacks.aspx this link for Linux installation]
 * <code>cd ~/Downloads</code>
 * <code>wget https://www2.ati.com/drivers/linux/ubuntu/amdgpu-pro-17.50-511655.tar.xz</code>
