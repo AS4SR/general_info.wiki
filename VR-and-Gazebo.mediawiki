@@ -14,73 +14,74 @@ Work is underway to get the HTC Vive working with Gazebo 7 under ROS kinetic and
 It looks like there are a couple possible paths forward. Currently the two most-promising are:
 * Just trying to set up Gazebo to stream visuals from a stereo camera feed to an application made from Doc-ok's [http://doc-ok.org/?p=1508 Vrui for the HTC Vive] (since that's been tested-working under Ubuntu 16.04 with the new hardware stack enabled (4.10 kernels beyond 16.04's 4.4 kernels) via <code>sudo apt-get install --install-recommends linux-generic-hwe-16.04 xserver-xorg-hwe-16.04</code> and with an AMD card of the newest [http://support.amd.com/en-us/kb-articles/Pages/AMDGPU-PRO-Install.aspx AMDGPU-PRO] drivers (though [http://support.amd.com/en-us/kb-articles/Pages/AMDGPU-PRO-Driver-for-Linux-Release-Notes.aspx install the vulcan SDK first!] via the [https://vulkan.lunarg.com/doc/sdk/1.1.70.1/linux/getting_started.html vulkan installation instructions] ([http://support.amd.com/en-us/kb-articles/Pages/AMD-Radeon-GPU-PRO-Linux-Beta-Driver%E2%80%93Release-Notes.aspx old link])) -- [https://help.ubuntu.com/community/BinaryDriverHowto/AMD ***NOT*** fglrx]!).
 ** Commands/instructions: AMDGPU-PRO 17.40 driver for Ubuntu 16.04.3 + Vulkan SDK v1.0.61.0
-*** cd ~/Downloads
-*** wget https://www2.ati.com/drivers/linux/ubuntu/amdgpu-pro-17.40-492261.tar.xz
-*** firefox https://vulkan.lunarg.com/sdk/home &
-**** (In firefox, download "1.0.61.0", listed as release date of 13-Sep-2017: vulkansdk-linux-x86_64-1.0.61.0.run (20MB))
+*** <code>cd ~/Downloads</code>
+*** <code>wget https://www2.ati.com/drivers/linux/ubuntu/amdgpu-pro-17.40-492261.tar.xz</code>
+*** <code>firefox https://vulkan.lunarg.com/sdk/home &</code>
+**** In firefox, download "1.0.61.0", listed as release date of 13-Sep-2017: vulkansdk-linux-x86_64-1.0.61.0.run (20MB)
 ** Commands/instructions: AMDGPU-PRO 17.50 driver for Ubuntu 16.04.3 + Vulkan SDK v1.0.65.0 (see [https://support.amd.com/en-us/download this site for the correct driver for your video card], [https://support.amd.com/en-us/kb-articles/Pages/Radeon-Software-for-Linux-Release-Notes.aspx this link for "Desktop Graphics"+"Radeon RX Series"+"Radeon RX4xx Series"+"Ubuntu x86_64"] and [https://support.amd.com/en-us/kb-articles/Pages/Installation-Instructions-for-amdgpu-Graphics-Stacks.aspx this link for Linux installation])
-*** cd ~/Downloads
-*** wget https://www2.ati.com/drivers/linux/ubuntu/amdgpu-pro-17.50-511655.tar.xz
-*** firefox https://vulkan.lunarg.com/sdk/home &
-**** (In firefox, download "1.0.65.0", listed as release date of 02-Nov-2017: vulkansdk-linux-x86_64-1.0.65.0.run (24MB))
+*** <code>cd ~/Downloads</code>
+*** <code>wget https://www2.ati.com/drivers/linux/ubuntu/amdgpu-pro-17.50-511655.tar.xz</code>
+*** <code>firefox https://vulkan.lunarg.com/sdk/home &</code>
+**** In firefox, download "1.0.65.0", listed as release date of 02-Nov-2017: vulkansdk-linux-x86_64-1.0.65.0.run (24MB)
 *** Generally, need to do this before installing anything driver (make sure have latest system kernel):
-**** sudo apt update
-**** sudo apt dist-upgrade
-**** sudo reboot
+**** <code>sudo apt update</code>
+**** <code>sudo apt dist-upgrade</code>
+**** <code>sudo reboot</code>
 *** Install the vulkan sdk first:
-**** sudo apt-get install graphviz
-**** sudo apt-get install libglm-dev graphviz libxcb-dri3-0 libxcb-present0 libpciaccess0 cmake libpng-dev libxcb-keysyms1-dev libxcb-dri3-dev libx11-dev libmirclient-dev libwayland-dev libxrandr-dev
-**** sudo apt-get install git libpython2.7
-**** cd ~
-**** mkdir vulkan
-**** cd vulkan
+**** <code>sudo apt-get install graphviz</code>
+**** <code>sudo apt-get install libglm-dev graphviz libxcb-dri3-0 libxcb-present0 libpciaccess0 cmake libpng-dev libxcb-keysyms1-dev libxcb-dri3-dev libx11-dev libmirclient-dev libwayland-dev libxrandr-dev</code>
+**** <code>sudo apt-get install git libpython2.7</code>
+**** <code>cd ~ && mkdir vulkan && cd vulkan</code>
 *** For the 1.0.61.0 version, run:
-**** cp ~/Downloads/vulkansdk-linux-x86_64-1.0.61.0.run ./
-**** chmod ugo+x vulkansdk-linux-x86_64-1.0.61.0.run
-**** ./vulkansdk-linux-x86_64-1.0.61.0.run
-**** gedit ~/.bashrc
-**** (and then add the following lines to the bottom of the file, and save the file)
-***** export VULKAN_SDK=~/vulkan/VulkanSDK/1.0.61.0/x86_64
-***** export PATH=$VULKAN_SDK/bin:$PATH
-***** export LD_LIBRARY_PATH=$VULKAN_SDK/lib:$LD_LIBRARY_PATH
-***** export VK_LAYER_PATH=$VULKAN_SDK/etc/explicit_layer.d
-**** (then close the terminal and reopen a new terminal, so that these environment variables will be set up)
+**** <code>cp ~/Downloads/vulkansdk-linux-x86_64-1.0.61.0.run ./</code>
+**** <code>chmod ugo+x vulkansdk-linux-x86_64-1.0.61.0.run</code>
+**** <code>./vulkansdk-linux-x86_64-1.0.61.0.run</code>
+**** <code>gedit ~/.bashrc</code>
+**** and then add the following lines to the bottom of the file, and save the file
+***** <code>export VULKAN_SDK=~/vulkan/VulkanSDK/1.0.61.0/x86_64</code>
+***** <code>export PATH=$VULKAN_SDK/bin:$PATH</code>
+***** <code>export LD_LIBRARY_PATH=$VULKAN_SDK/lib:$LD_LIBRARY_PATH</code>
+***** <code>export VK_LAYER_PATH=$VULKAN_SDK/etc/explicit_layer.d</code>
+**** Close the terminal
+**** Reopen a new terminal, so that the vulkan environment variables will be set up
 *** For the 1.0.65.0 version, run:
-**** cp ~/Downloads/vulkansdk-linux-x86_64-1.0.65.0.run ./
-**** chmod ugo+x vulkansdk-linux-x86_64-1.0.65.0.run
-**** ./vulkansdk-linux-x86_64-1.0.65.0.run
-**** gedit ~/.bashrc
-**** (and then add the following lines to the bottom of the file, and save the file)
-***** export VULKAN_SDK=~/vulkan/VulkanSDK/1.0.65.0/x86_64
-***** export PATH=$VULKAN_SDK/bin:$PATH
-***** export LD_LIBRARY_PATH=$VULKAN_SDK/lib:$LD_LIBRARY_PATH
-***** export VK_LAYER_PATH=$VULKAN_SDK/etc/explicit_layer.d
-**** (then close the terminal and reopen a new terminal, so that these environment variables will be set up)
+**** <code>cp ~/Downloads/vulkansdk-linux-x86_64-1.0.65.0.run ./</code>
+**** <code>chmod ugo+x vulkansdk-linux-x86_64-1.0.65.0.run</code>
+**** <code>./vulkansdk-linux-x86_64-1.0.65.0.run</code>
+**** <code>gedit ~/.bashrc</code>
+**** and then add the following lines to the bottom of the file, and save the file
+***** <code>export VULKAN_SDK=~/vulkan/VulkanSDK/1.0.65.0/x86_64</code>
+***** <code>export PATH=$VULKAN_SDK/bin:$PATH</code>
+***** <code>export LD_LIBRARY_PATH=$VULKAN_SDK/lib:$LD_LIBRARY_PATH</code>
+***** <code>export VK_LAYER_PATH=$VULKAN_SDK/etc/explicit_layer.d</code>
+**** Close the terminal
+**** Reopen a new terminal, so that the vulkan environment variables will be set up
 *** Add yourself to the video group, so that you can use the vulkan driver, as well:
-**** sudo usermod -a -G video $LOGNAME
+**** <code>sudo usermod -a -G video $LOGNAME</code>
 *** Now, to install the AMDGPU-PRO driver, first try:
-**** dpkg -l amdgpu-pro
+**** <code>dpkg -l amdgpu-pro</code>
 *** and if packages are found, uninstall the old packages before reinstalling the new ones (if you need to reinstall):
-**** amdgpu-pro-uninstall
+**** <code>amdgpu-pro-uninstall</code>
 *** Install the AMDGPU-PRO driver:
 **** For version 17.40, run:
-***** cd ~/Downloads
-***** tar -Jxvf amdgpu-pro-17.40-492261.tar.xz
-***** cd amdgpu-pro-17.40-492261.tar.xz
-***** ./amdgpu-pro-install –y
-***** sudo reboot
+***** <code>cd ~/Downloads</code>
+***** <code>tar -Jxvf amdgpu-pro-17.40-492261.tar.xz</code>
+***** <code>cd amdgpu-pro-17.40-492261.tar.xz</code>
+***** <code>./amdgpu-pro-install –y</code>
+***** <code>sudo reboot</code>
 **** For version 17.50, run:
-***** cd ~/Downloads
-***** tar -Jxvf amdgpu-pro-17.50-511655.tar.xz
-***** cd amdgpu-pro-17.50-511655.tar.xz
-***** ./amdgpu-pro-install -y --opencl=legacy # for pre-Vega 10 video cards, such as the RX480
-***** sudo reboot
+***** <code>cd ~/Downloads</code>
+***** <code>tar -Jxvf amdgpu-pro-17.50-511655.tar.xz</code>
+***** <code>cd amdgpu-pro-17.50-511655.tar.xz</code>
+***** <code>./amdgpu-pro-install -y --opencl=legacy # for pre-Vega 10 video cards, such as the RX480</code>
+***** <code>sudo reboot</code>
 *** After rebooting, the new driver should now be active!
 *** Note that if you run into problems with the display / at GUI login, it's probably because he kernel got updated and the AMDGPU-PRO driver needed to be updated, as well. You will need to Ctrl-Alt-F1 to a terminal, log in there, uninstall the AMDGPU-PRO driver (remove it from the kernel) for the moment, and then reboot first, so that you can log in and get the new combination of updated driver(s) via Firefox or similar
-**** amdgpu-pro-uninstall
-**** sudo reboot
+**** <code>amdgpu-pro-uninstall</code>
+**** <code>sudo reboot</code>
 *** See the following page for the newest combination of drivers:
 **** firefox https://support.amd.com/en-us/kb-articles/Pages/AMDGPU-PRO-Driver-for-Linux-Release-Notes.aspx &
+
 ** Vrui links: [http://doc-ok.org/?p=1508 main blog with explanation] and [http://idav.ucdavis.edu/~okreylos/ResDev/Vrui/ Vrui main site] (with generic/non-Vive-specific [http://idav.ucdavis.edu/~okreylos/ResDev/Vrui/ download] and [http://idav.ucdavis.edu/~okreylos/ResDev/Vrui/InstallationGuide.html quick-install] pages)
 ** reddit thread with help on the libraries: [https://www.reddit.com/r/Vive/comments/580ep4/vive_is_working_on_linux_steamvr_still_isnt_though/ link] (though pay attention specifically to [https://www.reddit.com/r/Vive/comments/580ep4/vive_is_working_on_linux_steamvr_still_isnt_though/d8y9ent/ this part on down to the solution], which involves modding the libraries+paths referenced in the <code>RunViveTracker.sh</code> file)
 ** Note that you do need to install SteamVR (and Steam) under Linux also, since Vrui depends on their half-working VR for Linux support. This is discussed (and done) as part of the Vrui installation instructions (see above).
