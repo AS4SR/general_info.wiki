@@ -3,7 +3,11 @@ The following has been tested-working under Ubuntu 16.04 with the new hardware s
 * and with an AMD card of the newest AMDGPU-PRO drivers
 ** though install the vulcan SDK first! -- [https://help.ubuntu.com/community/BinaryDriverHowto/AMD ***NOT*** fglrx]!)
 
-= Commands/instructions: AMDGPU-PRO 17.40 driver for Ubuntu 16.04.3 + Vulkan SDK v1.0.61.0 =
+= See the following page for the newest combination of drivers =
+* <code>firefox https://support.amd.com/en-us/kb-articles/Pages/AMDGPU-PRO-Driver-for-Linux-Release-Notes.aspx &</code>
+
+= Commands/instructions for AMDGPU-PRO driver installation under Ubuntu: =
+== AMDGPU-PRO 17.40 driver for Ubuntu 16.04.3 + Vulkan SDK v1.0.61.0 ==
 * You are [http://support.amd.com/en-us/kb-articles/Pages/AMDGPU-PRO-Driver-for-Linux-Release-Notes.aspx installing the vulcan SDK first!] via the [https://vulkan.lunarg.com/doc/sdk/1.1.70.1/linux/getting_started.html vulkan installation instructions] ([http://support.amd.com/en-us/kb-articles/Pages/AMD-Radeon-GPU-PRO-Linux-Beta-Driver%E2%80%93Release-Notes.aspx old link]) prior to installing [http://support.amd.com/en-us/kb-articles/Pages/AMDGPU-PRO-Install.aspx AMDGPU-PRO]
 
 * <code>cd ~/Downloads</code>
@@ -56,7 +60,7 @@ The following has been tested-working under Ubuntu 16.04 with the new hardware s
 ** <code>sudo reboot</code>
 
 
-= Commands/instructions: AMDGPU-PRO 17.50 driver for Ubuntu 16.04.3 + Vulkan SDK v1.0.65.0 =
+== Commands/instructions: AMDGPU-PRO 17.50 driver for Ubuntu 16.04.3 + Vulkan SDK v1.0.65.0 ==
 * You are [https://support.amd.com/en-us/download using this site] to obtain the correct driver for your video card, specifically [https://support.amd.com/en-us/kb-articles/Pages/Radeon-Software-for-Linux-Release-Notes.aspx this link for "Desktop Graphics"+"Radeon RX Series"+"Radeon RX4xx Series"+"Ubuntu x86_64"] and [https://support.amd.com/en-us/kb-articles/Pages/Installation-Instructions-for-amdgpu-Graphics-Stacks.aspx this link for Linux installation]
 * <code>cd ~/Downloads</code>
 * <code>wget https://www2.ati.com/drivers/linux/ubuntu/amdgpu-pro-17.50-511655.tar.xz</code>
@@ -108,7 +112,3 @@ The following has been tested-working under Ubuntu 16.04 with the new hardware s
 * Note that if you run into problems with the display / at GUI login, it's probably because the kernel got updated and the AMDGPU-PRO driver needed to be updated, as well. You will need to Ctrl-Alt-F1 to a terminal, log in there, uninstall the AMDGPU-PRO driver (remove it from the kernel) for the moment, and then reboot first, so that you can log in and get the new combination of updated driver(s) via Firefox or similar
 ** <code>amdgpu-pro-uninstall</code>
 ** <code>sudo reboot</code>
-
-
-= See the following page for the newest combination of drivers =
-* <code>firefox https://support.amd.com/en-us/kb-articles/Pages/AMDGPU-PRO-Driver-for-Linux-Release-Notes.aspx &</code>
