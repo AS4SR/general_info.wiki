@@ -111,4 +111,4 @@ The following has been tested-working under Ubuntu 16.04 with the new hardware s
 
 
 = See the following page for the newest combination of drivers =
-* firefox https://support.amd.com/en-us/kb-articles/Pages/AMDGPU-PRO-Driver-for-Linux-Release-Notes.aspx &
+* <code>firefox https://support.amd.com/en-us/kb-articles/Pages/AMDGPU-PRO-Driver-for-Linux-Release-Notes.aspx &</code>
