@@ -1,7 +1,7 @@
 The following has been tested-working under Ubuntu 16.04 with the new hardware stack enabled (4.10 kernels beyond 16.04's 4.4 kernels) via:
 * <code>sudo apt-get install --install-recommends linux-generic-hwe-16.04 xserver-xorg-hwe-16.04</code>
 * and with an AMD card of the newest AMDGPU-PRO drivers
-** though install the vulcan SDK first! -- [https://help.ubuntu.com/community/BinaryDriverHowto/AMD ***NOT*** fglrx]!)
+** though install the vulcan SDK first! -- [https://help.ubuntu.com/community/BinaryDriverHowto/AMD ***NOT*** fglrx]!
 
 = See the following page for the newest combination of drivers =
 * <code>firefox https://support.amd.com/en-us/kb-articles/Pages/AMDGPU-PRO-Driver-for-Linux-Release-Notes.aspx &</code>
