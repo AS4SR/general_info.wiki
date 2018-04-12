@@ -4,7 +4,7 @@ The following has been tested-working under Ubuntu 16.04 with the new hardware s
 ** though install the vulcan SDK first! -- [https://help.ubuntu.com/community/BinaryDriverHowto/AMD ***NOT*** fglrx]!
 
 = See the following page for the newest combination of drivers =
-* <code>firefox https://support.amd.com/en-us/kb-articles/Pages/AMDGPU-PRO-Driver-for-Linux-Release-Notes.aspx &</code>
+* https://support.amd.com/en-us/kb-articles/Pages/AMDGPU-PRO-Driver-for-Linux-Release-Notes.aspx
 
 = Commands/instructions for AMDGPU-PRO driver installation under Ubuntu: =
 == AMDGPU-PRO 17.40 driver for Ubuntu 16.04.3 + Vulkan SDK v1.0.61.0 ==
