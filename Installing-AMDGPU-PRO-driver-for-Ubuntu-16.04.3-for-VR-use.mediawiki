@@ -107,12 +107,12 @@ and with an AMD card of the newest AMDGPU-PRO drivers
 *** <code>sudo reboot</code>
 * After rebooting, the new driver should now be active!
 
-== AMDGPU-PRO 18.10 driver for Ubuntu 16.04.3 + Vulkan SDK v1.0.70.0 ==
+== AMDGPU-PRO 18.10 driver for Ubuntu 16.04.3 + Vulkan SDK v1.1.70.0 ==
 * Similar to above, except you want:
 * <code>cd ~/Downloads</code>
 * <code>wget https://www2.ati.com/drivers/linux/ubuntu/amdgpu-pro-18.10-572953.tar.xz</code>
 * <code>firefox https://vulkan.lunarg.com/sdk/home &</code>
-** In firefox, download "1.0.70.0", listed as release date of 05-Mar-2018: vulkansdk-linux-x86_64-1.1.70.0.run (22MB)
+** In firefox, download "1.1.70.0", listed as release date of 05-Mar-2018: vulkansdk-linux-x86_64-1.1.70.0.run (22MB)
 
 = Display/login problems at GUI login after AMDGPU-PRO installation? =
 * Note that if you run into problems with the display / at GUI login, it's probably because the kernel got updated and the AMDGPU-PRO driver needed to be updated, as well. You will need to Ctrl-Alt-F1 to a terminal, log in there, uninstall the AMDGPU-PRO driver (remove it from the kernel) for the moment, and then reboot first, so that you can log in and get the new combination of updated driver(s) via Firefox or similar
