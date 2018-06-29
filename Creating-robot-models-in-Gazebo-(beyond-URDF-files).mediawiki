@@ -22,6 +22,28 @@ Most files used in Gazebo are automatically converted from URDF to [http://sdfor
 ** simulation environment(s) for FIRST Robotics and Robocup 2016
 ** an aerodynamics plugin (for an example with a Cessna C-172 model, see: [http://gazebosim.org/tutorials?tut=aerodynamics&cat=plugins link])
 
+== Model Starting Configuration==
+
+The starting position and joint states of a model can be specified in the scenario roslaunch file. Under the 'urdf_spawner' node, the position of the robot and the can be specified using a set of arguments.
+
+Example:
+
+ <node name="urdf_spawner" pkg="gazebo_ros" type="spawn_model" respawn="false" output="screen"
+   args="-urdf -model YOURMODELNAME -param MODELDESCRIPTIONPARAM
+    -x XPOSITION
+    -y YPOSITION
+    -z ZPOSITION
+    -R ROLLANGLE
+    -P PITCHANGLE
+    -Y YAWANGLE
+    -J JOINTNAME JOINTANGLE
+    -unpause
+     />
+
+When doing this it is important to start the simulation paused, through the "paused" argument earlier in the launch file. The '-unpause' argument in the model spawner will then unpause the simulation once it is launched.
+
+An example of this method can be found [https://github.com/MatthewVerbryke/boxbot_ros/blob/master/boxbot_gazebo/launch/block_world.launch here]: 
+
 == ROS+gazebo model, normal issues ==
 
 === Issues with "exploding robots": ===
