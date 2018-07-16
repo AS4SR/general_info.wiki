@@ -42,9 +42,13 @@ Example:
 
 When doing this it is important to start the simulation paused, through the "paused" argument earlier in the launch file. The '-unpause' argument in the model spawner will then unpause the simulation once it is launched.
 
-An example of this method can be found [https://github.com/MatthewVerbryke/boxbot_ros/blob/master/boxbot_gazebo/launch/block_world.launch here]: 
+An example of this method can be found [https://github.com/MatthewVerbryke/boxbot_ros/blob/master/boxbot_gazebo/launch/block_world.launch here]
 
 == ROS+gazebo model, normal issues ==
+
+=== Gazebo 'Bumper' plugin not working ===
+
+When Gazebo uses a URDF model, it will merge all links that are connected by 'fixed' type joints, combining their properties, such as collision geometry. This merged joint will have a new collision property name, which the bumper sensor is not set to find. To fix this, you will first need to find this new name, which is normally long and contains the phrase "fixed_joint_lump", and put it into the <collision> tag inside of the bumper definition inside your URDF. See [https://answers.ros.org/question/282774/gazebo-ros-bumper-not-working-with-fused-links/ this ROS answer thread].
 
 === Issues with "exploding robots": ===
 
