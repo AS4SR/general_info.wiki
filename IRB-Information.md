@@ -23,7 +23,7 @@ https://research.uc.edu/support/offices/hrpp
 ## Page that gives instructions
 http://researchhow2.uc.edu/home/browse-by-offices/hrpp
 
-Scroll down towards the bottom.  Under the Select area(s) of interest
+Scroll down towards the bottom.  Under the Select area(s) of interest,
 select the filters you are interested in and the results will be at the bottom of the page.  Some are websites other are documents.
 
 
