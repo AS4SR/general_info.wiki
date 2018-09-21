@@ -13,5 +13,5 @@ PhD students:
     * ...
 
 MEng students
-* Yu-Hsuan ("Sharon") Huang (graduated
+* Yu-Hsuan ("Sharon") Huang (graduated Summer 2018!)
 
