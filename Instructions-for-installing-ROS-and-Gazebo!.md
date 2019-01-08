@@ -47,10 +47,20 @@ Then:
 
 Note that if you're using the vagrant-rss scripts to install ROS, then aptdcon and dbus need to be installed for the ROS stuff to install / work at all due to the methods being used in the scripts for installation. Install these via the following:
 
+For Ubuntu 16.04 app:
+
        sudo apt install aptdcon dbus
        sudo service dbus start
 
 (Ref.s: [link](https://www.google.com/search?ei=7zn6WbLoJ8LBjwSkzYu4BQ&q=aptdcon+%22dbus.exceptions.DBusException%3A+org.freedesktop.DBus.Error.FileNotFound%3A+Failed+to+connect+to+socket+%2Fvar%2Frun%2Fdbus%2Fsystem_bus_socket%3A+No+such+file+or+directory%22&oq=aptdcon+%22dbus.exceptions.DBusException%3A+org.freedesktop.DBus.Error.FileNotFound%3A+Failed+to+connect+to+socket+%2Fvar%2Frun%2Fdbus%2Fsystem_bus_socket%3A+No+such+file+or+directory%22&gs_l=psy-ab.3...8153.10439.0.10596.8.6.0.0.0.0.0.0..0.0....0...1.1.64.psy-ab..8.0.0....0.YpDUKN8iVyk), [link](https://www.reddit.com/r/bashonubuntuonwindows/comments/63ptid/anyway_to_make_softwarecenter_gtk_works/), and you may need to create the machine-id manually via [link](https://github.com/activatedgeek/docker-videostack/issues/1), but -don't- do [link](https://www.reddit.com/r/Windows10/comments/4rsmzp/bash_on_windows_getting_dbus_and_x_server_working/) because we want it using Unix sockets not Windows protocols)
+
+For Ubuntu 18.04 app:
+
+       sudo apt install dbus dbus-x11
+       sudo service dbus start
+       sudo systemd-machine-id-setup
+
+(Ref.s: [link](https://www.reddit.com/r/bashonubuntuonwindows/comments/9lpc0o/ubuntu_1804_dbus_fix_instructions_with/), which discusses installing dbus and creating a machine-id)
 
 And then try installing ROS using the vagrant-rss scripts:
 
