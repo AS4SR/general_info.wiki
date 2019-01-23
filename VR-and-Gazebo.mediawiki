@@ -12,20 +12,22 @@ The OSRF has no plans to try and support the HTC Vive, but there is community in
 
 More updates on this project will be coming soon, but the TL;DR is: success!! :) We have the HTC Vive working with Gazebo 7 under ROS kinetic and Ubuntu 16.04 LTS on a mid-level "VR-ready" system. It's a bit noticeably laggy, but we're working on some simple modifications that should make it faster/better. (For now, turning off collision-detection and using simpler robot models is recommended.)
 
-We have published a conference paper detailing our current setup.
-* https://arc.aiaa.org/doi/abs/10.2514/6.2018-5229
-
-We'll be linking to a pdf of that conference paper, and also a copy of the conference presentation, soon. (A technical note has also been submitted and is currently in-review.)
-
 The source code (BSD 3-clause) with some barebones instructions is currently available here:
 * https://github.com/zhenyushi/vrui_mdf
 
 This has installation dependencies of: ROS kinetic, Gazebo 7.0, Vrui 4.5, OpenCV, SteamVR for Linux.
 
+If you run into any issues with the setup, please post them under issues at the [https://github.com/zhenyushi/vrui_mdf zhenyushi/vrui_mdf] repository. If you'd like to help us with testing, please write to us under the [https://github.com/AS4SR/general_info AS4SR/general_info] issues page here, instead! :)
+
+We have published a conference paper detailing our current setup.
+* https://arc.aiaa.org/doi/abs/10.2514/6.2018-5229
+
+We'll be linking to a pdf of that conference paper, and also a copy of the conference presentation, soon. (A technical note has also been submitted and is currently in-review.)
+
 Currently, we have not tested this under Ubuntu 18.04, but that is in the pipeline. Also note that right now, this is for the HTC Vive only, 'not' the HTC Vive Pro (sorry).
 
 Note that we're also currently comparing this single-computer Linux-based system to the ROS# + Unity(+ ROS + Gazebo) setup mentioned below, because the ROS# + Unity interface now has support for the HTC Vive and several other headsets.
-* This ROS# + Unity setup solves the headset display lag issue by decoupling the headset display from Gazebo by using Unity to handle the visuals/rendering-only. The robot and general environmental responsiveness itself is still restricted by the speed at which the Gazebo simulator can update the scene using the dynamic physics engine.
+* This ROS# + Unity setup solves the headset display lag issue by decoupling the headset display from Gazebo, using the Unity environment to handle the visuals/rendering-only. The robot and general environmental responsiveness itself is still restricted by the speed at which Gazebo (the dynamics simulator) can update the scene using the physics engine.
 
 === Status of HTC Vive + Gazebo: ===
 '''Last updated 2018 Apr 12:'''
