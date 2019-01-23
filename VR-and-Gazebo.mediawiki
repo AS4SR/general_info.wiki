@@ -1,5 +1,5 @@
 = ROS + Gazebo and VR =
-== Gazebo support for VR headsets: ==
+== Official Gazebo support for VR headsets: ==
 
 Gazebo 3 through Gazebo 5 support the Oculus Rift DK1 headset (see [http://gazebosim.org/tutorials?cat=&tut=oculus&ver=3.0-5.0 link]). From Gazebo 6 onwards, both the Oculus Rift DK1 and DK2 have been supported (see [http://gazebosim.org/tutorials?tut=oculus link]).
 
@@ -7,7 +7,28 @@ Instructions for getting the Oculus DK2 working with Gazebo 6+ are here: [http:/
 
 The OSRF has no plans to try and support the HTC Vive, but there is community interest, see [http://answers.gazebosim.org/question/12911/support-for-the-htc-vive/ link].
 
+== "Unofficial" Gazebo support for VR headsets (efforts by our group and others) ==
+'''Last updated 2019 Jan 23:'''
+
+More updates on this project will be coming soon, but the TL;DR is: success!! :) We have the HTC Vive working with Gazebo 7 under ROS kinetic and Ubuntu 16.04 LTS on a mid-level "VR-ready" system. It's a bit noticeably laggy, but we're working on some simple modifications that should make it faster/better. (For now, turning off collision-detection and using simpler robot models is recommended.)
+
+We have published a conference paper detailing our current setup.
+* https://arc.aiaa.org/doi/abs/10.2514/6.2018-5229
+
+We'll be linking to a pdf of that conference paper, and also a copy of the conference presentation, soon. (A technical note has also been submitted and is currently in-review.)
+
+The source code (BSD 3-clause) with some barebones instructions is currently available here:
+* https://github.com/zhenyushi/vrui_mdf
+
+This has installation dependencies of: ROS kinetic, Gazebo 7.0, Vrui 4.5, OpenCV, SteamVR for Linux.
+
+Currently, we have not tested this under Ubuntu 18.04, but that is in the pipeline. Also note that right now, this is for the HTC Vive only, 'not' the HTC Vive Pro (sorry).
+
+Note that we're also currently comparing this single-computer Linux-based system to the ROS# + Unity(+ ROS + Gazebo) setup mentioned below, because the ROS# + Unity interface now has support for the HTC Vive and several other headsets.
+* This ROS# + Unity setup solves the headset display lag issue by decoupling the headset display from Gazebo by using Unity to handle the visuals/rendering-only. The robot and general environmental responsiveness itself is still restricted by the speed at which the Gazebo simulator can update the scene using the dynamic physics engine.
+
 === Status of HTC Vive + Gazebo: ===
+'''Last updated 2018 Apr 12:'''
 
 Work is underway to get the HTC Vive working with Gazebo 7 under ROS kinetic and Ubuntu 16.04 LTS on a VR-capable system. This is currently a side project for the AS4SR lab, though.
 
@@ -39,6 +60,7 @@ Source code and files all-in-one-place:
 * http://gazebosim.org/tutorials?tut=gui_overlay -- ( other plugins/overlays )
 
 == Other VR-related resources: ==
+'''Last updated 2018 Apr 12:'''
 
 * MohitShridhar/oculus_gazebo_navigator: [https://github.com/MohitShridhar/oculus_gazebo_navigator github page] and [https://github.com/MohitShridhar/oculus_gazebo_navigator/wiki/1.-Installation-&-Setup Installation and Setup]
 * indoor localization using HTC Vive: [http://www.ros.org/news/2016/08/03mm-indoor-localization-with-ros-and-htc-vive.html news article] and [https://github.com/robosavvy/vive_ros github page]
@@ -48,7 +70,8 @@ Source code and files all-in-one-place:
 ROS Indigo:
 * VR and Gazebo with Android (online textbook, good resource): [https://www.safaribooksonline.com/library/view/ros-robotics-projects/9781783554713/ch11s09.html link]
 
-== Some newer Vive-ROS projects to look at ==
+== Some newer Vive-ROS projects to look at: ==
+'''Last updated 2018 Apr 12:'''
 * https://github.com/ishiguroJSK/vive_image_view
 * https://github.com/robosavvy/vive_ros
 * http://www.ros.org/news/2016/08/03mm-indoor-localization-with-ros-and-htc-vive.html
@@ -58,6 +81,7 @@ ROS Indigo:
 <hr>
 
 = ROS + VR with Android phone-headsets =
+'''Last updated 2018 Apr 12:'''
 * http://proquest.safaribooksonline.com/book/hardware/9781783554713/11dot-teleoperating-a-robot-using-a-vr-headset-and-leap-motion/ch11s07_html
 
 <hr>
@@ -65,6 +89,8 @@ ROS Indigo:
 <hr>
 
 = Going at this sideways -- ROS + Unity and Microsoft HoloLens: =
+'''Last updated 2018 Apr 12:'''
+
 It looks like there's some VR support for Microsoft HoloLens and Unity (from the Unity side) plus ROS via rosbridge. This requires a Windows computer running Unity and supporting the Microsoft HoloLens, and an Ubuntu Linux computer running ROS and rosbridge.
 
 See holoROS project:
@@ -73,5 +99,7 @@ See holoROS project:
 * https://tams.informatik.uni-hamburg.de/lehre/2016ws/seminar/tams/doc/krupke-TAMSOS-WS1617.pdf
 
 = Potential alternate path for Oculus Rift CV1 =
+'''Last updated 2018 Apr 12:'''
+
 Once Microsoft HoloLens is working with Unity, could maybe get Oculus Rift CV1 also working in a similar way:
 * https://developer.oculus.com/downloads/unity/
