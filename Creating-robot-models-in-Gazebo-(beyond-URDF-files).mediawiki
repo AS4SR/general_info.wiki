@@ -6,6 +6,12 @@ Note that having URDF model files that work in <code>rviz</code> isn't enough to
 
 Most files used in Gazebo are automatically converted from URDF to [http://sdformat.org/spec SDF format]. It's useful to write the files in URDF XML format rather than SDF XML format, though, because with URDF you can use ROS's <code>xacro</code> code macros to automatically stitch files together, add or pass parameters, etc.
 
+From https://github.com/wilselby/ROS_quadrotor_simulator/blob/master/README.md
+...note that this is the entire set of models from the Gazebo database (around 450MB) and that this is ''not'' a ROS package (these are "just" the sdf files, not the deprecated http://wiki.ros.org/gazebo_worlds)
+* sudo apt install mercurial
+* cd ~/catkin_ws/src
+* hg clone https://bitbucket.org/osrf/gazebo_models
+
 == Tutorials ==
 
 * URDF model tutorial for Gazebo: [http://gazebosim.org/tutorials/?tut=ros_urdf link]
