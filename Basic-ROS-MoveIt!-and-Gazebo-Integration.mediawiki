@@ -1,5 +1,5 @@
 == Intro ==
-This tutorial will go through the process of integrating a Gazebo-compatible ROS robot model with MoveIt!, building upon the main tutorial given on the [http://docs.ros.org/kinetic/api/moveit_tutorials/html/ MoveIt! website]. MoveIt! installation instructions can be found [http://moveit.ros.org/install/ here]. (This tutorial assumes you have a URDF model of your robot that is already set up to work in Gazebo.) 
+This tutorial will go through the process of integrating a Gazebo-compatible ROS robot model with MoveIt!, building upon the main tutorial given on the [http://docs.ros.org/kinetic/api/moveit_tutorials/html/ MoveIt! website]. MoveIt! installation instructions can be found [http://moveit.ros.org/install/ here]. (This tutorial assumes you have a URDF model of your robot, which is already set up to work in Gazebo with launch and world files.) This tutorial assumes you are running Ubuntu 16.04 with ROS Kinetic and Gazebo 7.9 or higher.
 
 A (WIP) working example of a MoveIt! configuration can be found in the [https://github.com/MatthewVerbryke/inmoov_ros AS4SR inmoov_ros repository].
 
@@ -190,7 +190,7 @@ In your robot's URDF file, change the <code>hardwareTransmission</code> tags of 
 
 You should now be able to use Gazebo and RViz together.
 
-First, launch Gazebo:
+First, launch Gazebo using the launch file you created for the robot:
 
 <pre>
 roslaunch YOURROBOT_gazebo YOURROBOT_world.launch
@@ -209,3 +209,4 @@ If all is set up properly, sending execution commands in the RViz GUI will send 
 == Notes ==
 
 * In robots with multiple planning groups, you cannot execute two groups separately but at the same time. MoveIt! does not allow this, and will preempt one of the executions. A solution to this is to create a "super-planning group" which contains the two (or more) other groups that you want to execute.
+* I have not yet used ROS Melodic or the new version of MoveIt , but it appears that they have streamlined the process of getting Gazebo and MoveIt working together.
