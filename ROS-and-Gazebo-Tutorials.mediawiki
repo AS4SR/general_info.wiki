@@ -1,7 +1,12 @@
 == ROS Tutorials and Gazebo Tutorials: ==
-* http://wiki.ros.org/ROS/Tutorials
+* http://wiki.ros.org/ROS/Tutorials and http://wiki.ros.org/ROS/Introduction
 * http://gazebosim.org/tutorials?tut=ros_overview
 * http://gazebosim.org/tutorials?cat=guided_b&tut=guided_b2
+
+Directed tutorials:
+* Turtlebot2: http://www.theconstructsim.com/ros-for-beginners/
+* Turtlebot3: Recommend [http://emanual.robotis.com/docs/en/platform/turtlebot3/pc_setup/#install-ubuntu-on-remote-pc 6.1], [http://emanual.robotis.com/docs/en/platform/turtlebot3/simulation/ 11.2], and then playing around with the rest ([http://emanual.robotis.com/docs/en/platform/turtlebot3/bringup/ 7], [http://emanual.robotis.com/docs/en/platform/turtlebot3/basic_operation/ 8], [http://emanual.robotis.com/docs/en/platform/turtlebot3/slam/ 9], and [http://emanual.robotis.com/docs/en/platform/turtlebot3/navigation/ 10])
+** for fun, there is also [http://emanual.robotis.com/docs/en/platform/turtlebot3/autonomous_driving/ autonomous driving] and an [http://emanual.robotis.com/docs/en/platform/turtlebot3/autonomous_driving/#autorace-with-gazebo autorace in Gazebo]
 
 == Gazebo Tutorials with ROS for UAVs ==
 * https://magiccvs.byu.edu/wiki/#!gazebo_tutorials/make_a_robot.md -- an excellent resource, has a lot of pages on more than "just" UAVs, everything from [https://magiccvs.byu.edu/wiki/#!ros_tutorials/intro.md basic ROS] and gazebo all the way up through [https://magiccvs.byu.edu/wiki/#!gazebo_tutorials/assignments/make_a_fixed_wing_mav.md creating] and [https://magiccvs.byu.edu/wiki/#!gazebo_tutorials/assignments/flying_your_mav.md controlling] your own UAV/MAV models
