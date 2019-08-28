@@ -29,7 +29,7 @@ __TOC__
 == Doing cool things using ROS! ==
 
 === Just trying out ROS and Gazebo and moving a rover around! ===
-* Open three tabs in the terminal (i.e., type <code>Ctrl-Alt-T</code> and then type <code>Ctrl-Shift-T</code> three times).
+* Open three tabs in the terminal (i.e., type <code>Ctrl-Alt-T</code> and then type <code>Ctrl-Shift-T</code> two times).
 * In the first tab, type the following:
  source /opt/ros/melodic/setup.bash
  roscore
