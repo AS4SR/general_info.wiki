@@ -42,16 +42,16 @@ __TOC__
  source /opt/ros/melodic/setup.bash
  export TURTLEBOT3_MODEL=burger
  roslaunch turtlebot3_teleop turtlebot3_teleop_key.launch
-
+<br>
 * Play around with maneuvering the turtlebot around using the wasdx keys!
 ** Note that you need to do this with this third tab of the terminal window as the active window at the forefront of the screen, or the commands won't register to the turtlebot_teleop control program.
 ** Note that it may be easier to move the turtlebot around by doing a 'move forwards' (<code>w</code>) or 'move backwards' (<code>x</code>) command, stopping it in place (by hitting the <code>s</code> key), and then doing a 'turn left' or 'turn right' command to turn in place for awhile, then stop it in place again (by hitting the <code>s</code> key), and then performing another 'move forwards' (<code>w</code>) or 'move backwards' (<code>x</code>) command again.
 *** In other words, just hit the <code>w</code>, <code>a</code>, <code>d</code>, or <code>x</code> keys multiple times to get the robot up to the speed that you want, let it move forward/back or turn in place clockwise/counterclockwise for awhile until you hit the distance/angle that you want, and then hit the <code>s</code> key to stop it and then enter in the new speed command! :)
-
+<br>
 * Press <code>Ctrl-C</code> in the third tab window when you are done with the teleoperation command.
 ** If you want to try other methods of moving the Turtlebot3 burger around, see: http://emanual.robotis.com/docs/en/platform/turtlebot3/basic_examples/#basic-examples
 ** If you want to try out the Turtlebot3 Wafflebot instead, type <code>Ctrl-C</code> into the second tab (you may have to type it twice and wait a few seconds for Gazebo to close/stop on its own), and then re-run the commands in the second and third tabs of the terminal window, but substitute <code>burger</code> for <code>waffle</code> in the <code>export TURTLEBOT3_MODEL=</code> lines.
-
+<br>
 * When you are completely done with playing around with the rover / ROS, type <code>Ctrl-C</code> into every tab in that terminal that is open, then close the terminal window. (This will cleanly shut down Gazebo and also the ROS communications server / roscore.)
 <br>
 <br>
