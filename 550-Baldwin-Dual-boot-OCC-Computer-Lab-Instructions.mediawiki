@@ -1,0 +1,89 @@
+__TOC__
+
+== Logging in (/ Getting into the Ubuntu Linux O/S) ==
+
+=== Step 1: Get the computer into a power-off state ===
+* Move the mouse to get the monitor to turn on / come out of sleep mode.
+* If the screen comes up showing the normal Windows 10 splash screen (and it probably will):
+** If no-one is logged in, just press the power button. (e.g., press the power button on the front of the machine in for a half-second or so and let go). The screen should turn blue and say "Shutting down". Let it do that.
+** If someone is logged in, press and hold the power button until the computer turns off (i.e., the screen goes black and the computer turns off / powers down -- the LED light of the power button should be completely off, not blinking with white light every second or so or anything else).
+** If the screen stays black even after moving the mouse around, the computer should already be off (i.e., the LED light of the power button is completely off, not blinking with white light every second or so or anything else).
+
+=== Step 2: Get from a powered-down machine into Ubuntu 18.04 Linux ===
+* Press the power button on the front of the machine to turn the computer on.
+* The Dell logo should come up. Wait for a red screen to appear. (This should come up in a little over 15 seconds after you hit the power button.)
+* On this red screen, there should be a list. Quickly press the up arrow on the keyboard at least once. (This turns off the timeout that would automatically boot the computer into Windows 10 using the "Windows Boot Manager (on /dev/sda2)".)
+* Use the arrow keys to Select the "Ubuntu" option at the top of the list on the red (grub) screen and hit enter.
+* Wait for the Ubuntu 18.04 operating system (O/S) to load. (This should happen in a little over 10 seconds or so.)
+
+=== Step 3: Log into Ubuntu 18.04  Linux ===
+* You should see a dark purple splash screen that says "ubuntu" at the bottom of it. There should be a box with "Username:" listed above it.
+* If you have just gotten done booting the computer into Ubuntu, wait about 2 minutes before trying to log in for the first time.
+** This is because it takes awhile for the networking to finish connecting out to the uiversity servers properly to allow for login.
+* Once two minutes has passed, log in to the machine using your 6+2 login as you normally would in any computer lab. (The desktop should appear in a little over 10 seconds after login.)
+
+== "Miscellaneous login stuff" ==
+* If you want to be able to print from this machine, then in the popup that comes up when you first log in, type in your 6+2 and password. (The print program has a distinctive green boxy 'p'-looking icon.) Once logged in, this should show your print balance in the upper-right-hand corner of the screen.
+* If you want to view these instructions on the desktop machine, double-click on the big question mark icon in the upper-left corner of the desktop that has the text "Configuration Instructions". (This will automatically open a Firefox tab with this webpage on it.)
+
+== Doing cool things using ROS! ==
+
+=== Just trying out ROS and Gazebo and moving a rover around! ===
+* Open four tabs in the terminal (i.e., type Ctrl-Alt-T and then type Ctrl-Shift-T three times).
+* In the first tab, type the following:
+ source /opt/ros/melodic/setup.bash
+ roscore
+* In the second tab, type the following:
+ source /opt/ros/melodic/setup.bash
+ export TURTLEBOT3_MODEL=burger
+ roslaunch turtlebot3_gazebo turtlebot3_world.launch
+** This will open up the Gazebo simulation environment and give you a top-down view. Click back to the terminal (i.e., left-click on the black icon on the left toolbar with a '>_' in grey inside it).
+* In the third tab, type the following:
+ source /opt/ros/melodic/setup.bash
+ export TURTLEBOT3_MODEL=burger
+ roslaunch turtlebot3_teleop turtlebot3_teleop_key.launch
+* Play around with maneuvering the turtlebot around using the wasdx keys! :)
+** Note that it may be easier to move the turtlebot around by doing a 'move forwards' or 'move backwards' command, stopping it in place (by hitting the 's' key), and then doing a 'turn left' or 'turn right' command to turn in place for awhile, then stop it in place again (by hitting the 's' key), and then performing another 'move forwards' or 'move backwards' command again.
+*** In other words, just hit the 'w', 'a', 'd', or 'x' keys multiple times to get the robot up to the speed that you want, let it move forward/back or turn in place clockwise/counterclockwise for awhile until you hit the distance/angle that you want, and then hit the 's' key to stop it and then enter in the new speed command.
+* Press Ctrl-C in the third tab window when you are done with the teleoperation command.
+** If you want to try other methods of moving the Turtlebot3 burger around, see: http://emanual.robotis.com/docs/en/platform/turtlebot3/basic_examples/#basic-examples
+** If you want to try out the Turtlebot3 Wafflebot instead, type Ctrl-C into the second tab (you may have to type it twice and wait a few seconds for Gazebo to close/stop on its own), and then re-run the commands in the second and third tabs of the terminal window, but substitute "<nowiki>burger</nowiki>" for "<nowiki>waffle</nowiki>" in the <nowiki>export TURTLEBOT3_MODEL=</nowiki> lines.
+* When you are completely done with playing around with the rover / ROS, type Ctrl-C into every tab in that terminal that is open, then close the terminal window. (This will cleanly shut down Gazebo and also the ROS communications server / roscore.)
+
+== Code development on the lab machines using ROS with catkin/catkin_make! ==
+
+=== <u>''First-time instructions''</u> for setting up your home space for <u>ROS source code development</u> ===
+* Type Ctrl-Alt-T to open a terminal window.
+** (You can type 'ls' to see the files and folders of your home directory at this point.)
+<!-- This currently doesn't work! For some reason, I get errors when trying to run catkin_make inside the CEAS_FILESPACE folder...
+* Type this command at the console:
+ cd CEAS_FILESPACE
+* This command will get you into your CEAS filespace (not local storage). Anything done within this folder will be automatically saved to the server, not the local lab computer you are logged into -- which is what you want! :)
+--->
+<!-- for now, we'll do stuff locally -->
+* For now, we will work in your homespace. Note that files stored here will be saved to that specific local computer and will be deleted after the next refresh. (We are currently working to get the CEAS_FILESPACE directory set up to allow <nowiki>catkin_make</nowiki> compilation to work properly inside it.)
+* Now, we will set up your catkin workspace for ROS use for the first time. Type the following into the console:
+ source /opt/ros/melodic/setup.bash
+ mkdir -p catkin_ws/src
+ cd catkin_ws
+ catkin_make
+* This sets up your workspace for ROS development!
+
+=== "First-time logging into this particular computer" instructions (and/or "I need to change the catkin workspace that I'm using" instructions) for <u>ROS source code development</u> ===
+* If you need to, set up a catkin workspace following the instructions above.
+* Next, we need to tell the computer where it should always look for ROS ''and'' your particular workspace automatically, every time you open a terminal window. '''''Note that you will need to perform this step every time you log in to a new machine!'''''
+* Type this command at the console:
+ gedit ~/.bashrc &
+* This should open a text editor window (gedit).
+* Scroll down to the bottom of this file (around line 117).
+* If you don't see the following lines in the file, add them to the very bottom of the file:
+ source /opt/ros/melodic/setup.bash
+ source /home/$USER/catkin_ws/devel/setup.bash
+** Note that if you need to use a different workspace, that you will need to change the second line given here to the appropriate catkin workspace directory. (If you don't know what we're talking about here, just type the above and don't worry about it :)
+* Save the file (i.e., type Ctrl-S or click the 'Save' button in the upper-right of the text editor screen, just below the title bar that reads ".bashrc").
+* Close the file (click on the red 'x' in the upper-right corner of the window).
+* In the terminal, open a new tab (type Ctrl-Shift-T). (This gives you a terminal with the proper ROS 'source'ing already done for you, so that you don't need to type in those commands yourself every time that you open a new terminal window!)
+* cd into your catkin workspace, and go from there! :)
+
+== More later! ==
+Stay tuned for more instructions! :)

@@ -1,1 +1,0 @@
-Instructions for setting up your home space to be added!
