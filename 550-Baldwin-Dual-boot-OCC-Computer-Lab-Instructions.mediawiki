@@ -53,6 +53,16 @@ __TOC__
 ** If you want to try out the Turtlebot3 Wafflebot instead, type <code>Ctrl-C</code> into the second tab (you may have to type it twice and wait a few seconds for Gazebo to close/stop on its own), and then re-run the commands in the second and third tabs of the terminal window, but substitute <code>burger</code> for <code>waffle</code> in the <code>export TURTLEBOT3_MODEL=</code> lines.
 <br>
 * When you are completely done with playing around with the rover / ROS, type <code>Ctrl-C</code> into every tab in that terminal that is open, then close the terminal window. (This will cleanly shut down Gazebo and also the ROS communications server / roscore.)
+
+== Logging out of Linux and/or Restarting the machine into Windows 10 when you're done! ==
+* To log out of the desktop, but the leave the computer in the Linux O/S:
+** Click on the white power icon in the top right corner of the screen.
+** Move the mouse down to your name and click on it.
+** Click "Log Out".
+* If you want to be nice to the next person who doesn't need to use Linux, and restart the computer into Windows 10 for them instead:
+** Click on the white power icon in the top right corner of the screen.
+** Move the mouse down to the power icon inside the menu at the lower right and click on it.
+** Click "Restart" in the dialog box that pops up next. (Yes, that's all you have to do. The computer will automatically restart itself and load up Windows 10 even if you don't do anything else! :)
 <br>
 <br>
 <br>
