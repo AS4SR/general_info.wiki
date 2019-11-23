@@ -116,13 +116,49 @@ Here, I am using / recommending the following tutorial pages:
 There is also Autorace with Gazebo:
 * http://emanual.robotis.com/docs/en/platform/turtlebot3/autonomous_driving/#autorace-with-gazebo
 
-For Navigation (with SLAM used by the robot), in one terminal window, run the following:
+For Navigation (with SLAM used by the robot), in one terminal window, you first need a map of the space, so run the SLAM tutorial first to help generate the map that the navigation run can use:
+
+In terminal 1:
 <pre>
 source /opt/ros/melodic/setup.bash
 export TURTLEBOT3_MODEL=waffle_pi
 roslaunch turtlebot3_gazebo turtlebot3_world.launch
 </pre>
 
+In terminal 2:
+<pre>
+source /opt/ros/melodic/setup.bash
+export TURTLEBOT3_MODEL=waffle_pi
+roslaunch turtlebot3_slam turtlebot3_slam.launch slam_methods:=gmapping
+</pre>
+
+In terminal 3:
+<pre>
+source /opt/ros/melodic/setup.bash
+roslaunch turtlebot3_teleop turtlebot3_teleop_key.launch
+</pre>
+
+Keep terminal 3 at the forefront and use the keyboard to control the turtlebot rover, moving it around the simulated area/room.
+
+Then, once you think the turtlebot's got a good map of the room, run:
+In terminal 4:
+<pre>
+source /opt/ros/melodic/setup.bash
+rosrun map_server map_saver -f ~/map
+</pre>
+
+This saves the map generated during your run as a file called map.yaml that you can use later with the navigation tutorial/nodes below.
+
+Then, to try out the turtlebot navigation nodes, run the following:
+
+In terminal 1:
+<pre>
+source /opt/ros/melodic/setup.bash
+export TURTLEBOT3_MODEL=waffle_pi
+roslaunch turtlebot3_gazebo turtlebot3_world.launch
+</pre>
+
+In terminal 2:
 <pre>
 source /opt/ros/melodic/setup.bash
 export TURTLEBOT3_MODEL=waffle_pi
