@@ -145,14 +145,15 @@ roslaunch turtlebot3_teleop turtlebot3_teleop_key.launch
 
 Keep terminal 3 at the forefront and use the keyboard to control the turtlebot rover, moving it around the simulated area/room.
 
-Then, once you think the turtlebot's got a good map of the room, run:
+Then, once you think the turtlebot's got a good map of the room...
+
 In terminal 4:
 <pre>
 source /opt/ros/melodic/setup.bash
 rosrun map_server map_saver -f ~/map
 </pre>
 
-This saves the map generated during your run as a file called map.yaml that you can use later with the navigation tutorial/nodes below.
+This saves the map generated during your run as two files (map.yaml and map.pgm) that you can use later with the navigation tutorial/nodes below.
 
 Then, to try out the turtlebot navigation nodes, run the following:
 
