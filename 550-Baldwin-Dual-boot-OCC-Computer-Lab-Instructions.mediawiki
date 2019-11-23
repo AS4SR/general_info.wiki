@@ -223,3 +223,34 @@ and
 https://linuxize.com/post/how-to-install-opencv-on-ubuntu-18-04/  
 and my own (stripped down) vagrant-rss stuff from before, as usual :)  
 )
+
+== Remote login to University resources (and potentially the Linux computers!) ==
+
+Go to this website for instructions on downloading and installing the Cisco VPN client (there is one for Windows, Mac OSX, and Linux):  
+https://kb.uc.edu/KBArticles/VPN-InstallandUse.aspx
+
+Run this client if you want to be able to access anything online as if you are sitting on-campus with an on-campus IP address! (This includes library searches and things like journal articles online from Google search).
+
+If yo want to log in to a dual-boot computer in the lab remotely, you will first need to shutdown and restart that computer into Linux (I recommend you do this in the back of the classroom at the end of the day). You'll also need to log in and run "ifconfig -a" to get the IP address for that particular computer, so that yo uknow what you're trying to connect to.
+
+Then you need a campus IP address for your computer (that you're using remotely) to log in remotely to the campus machine. Run the VPN client if you aren't in one of the campus dorms to give yourself a campus IP address. (The VPN will route all your internet traffic through the university, so things will load a bit slower, but now you can actually access things.)
+
+Then you need to run a termimal (ssh client) and potentially also a X-Window interface so you can see GUI windows.
+* Under Windows, I recommend PuTTY and X-Ming. See:
+** https://www.chiark.greenend.org.uk/~sgtatham/putty/
+** https://sourceforge.net/projects/xming/
+
+Run XMing, set up PuTTY to allow X-Forwarding, log into the system using PuTTY and your 6+2, and then you're all set!
+
+If you're using Mac OSX or Linux, you will need to install ssh locally. (You can probably use the same package names as Ubuntu Linux).
+
+The command you run at the terminal window to log in remotely if you're using a native ssh client at a terminal is going to look something like:
+<pre>ssh -Y your6plus2@the.ip.address.here</pre>
+or
+<pre>ssh -X your6plus2@the.ip.address.here</pre>
+for example:
+<pre>ssh -Y darlinjh@10.52.5.43</pre>
+
+One in, do what you want. To log out and close the session, type:
+<pre>exit</pre>
+at the terminal.
