@@ -107,6 +107,33 @@ __TOC__
 * In the terminal, open a new tab (type <code>Ctrl-Shift-T</code>). (This gives you a terminal with the proper ROS <code>source</code>'ing already done for you, so that you don't need to type in those commands yourself every time that you open a new terminal window!)
 * <code>cd</code> into your catkin workspace, and go from there! :)
 
+== ROS Gazebo Navigation with Turtlebot 3 platform ==
+Here, I am using / recommending the following tutorial pages:
+* (for general tutorial walkthrough videos): http://emanual.robotis.com/docs/en/platform/turtlebot3/learn/#turtlebot3-simulation-on-ros-indigo --> https://www.youtube.com/playlist?list=PLRG6WP3c31_U7TFGduEIJWVtkOw6AJjFf
+* (for virtual SLAM in Gazebo, 11.2.1.4): http://emanual.robotis.com/docs/en/platform/turtlebot3/simulation/#turtlebot3-simulation-using-gazebo
+* (for navigation in Gazebo, 11.2.1.5): http://emanual.robotis.com/docs/en/platform/turtlebot3/simulation/#turtlebot3-simulation-using-gazebo
+
+There is also Autorace with Gazebo:
+* http://emanual.robotis.com/docs/en/platform/turtlebot3/autonomous_driving/#autorace-with-gazebo
+
+For Navigation (with SLAM used by the robot), in one terminal window, run the following:
+<pre>
+source /opt/ros/melodic/setup.bash
+export TURTLEBOT3_MODEL=waffle_pi
+roslaunch turtlebot3_gazebo turtlebot3_world.launch
+</pre>
+
+<pre>
+source /opt/ros/melodic/setup.bash
+export TURTLEBOT3_MODEL=waffle_pi
+roslaunch turtlebot3_navigation turtlebot3_navigation.launch map_file:=$HOME/map.yaml
+</pre>
+
+If you want to see your current environment variables for any terminal, type:
+<pre>env</pre>
+at the command line. Things like <pre>$HOME</pre> reference/use/insert the environment variable into the string for you in bash (at the bash command line) automatically.
+
+
 == More later! ==
 Stay tuned for more instructions! :)
 
@@ -115,6 +142,19 @@ Stay tuned for more instructions! :)
 
 
 == Installation stuff beyond basic Ubuntu package install ==
+
+If you want to install the same packages that are on the 550 Baldwin computers on your own dual-boot machine, copy the below script into a file and run it locally under your Ubuntu 18.04 install. Open gedit (via the gedit __ & line below), copy the lines over, save the file, then run the chmod and ./ (script run) lines and follow the instructions as-given.
+
+<pre>
+gedit install550Baldwinpackages.sh &
+chmod +x install550Baldwinpackages.sh
+./install550Baldwinpackages.sh
+</pre>
+
+</pre>
+
+Here is the script to Ctrl-C Ctrl-V (copy and paste) over, save (Ctrl-S), and then run at the commandline:
+
 <pre>
 #!/bin/bash -e
 
