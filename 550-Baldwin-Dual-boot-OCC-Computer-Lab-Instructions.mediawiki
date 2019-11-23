@@ -231,7 +231,7 @@ https://kb.uc.edu/KBArticles/VPN-InstallandUse.aspx
 
 Run this client if you want to be able to access anything online as if you are sitting on-campus with an on-campus IP address! (This includes library searches and things like journal articles online from Google search).
 
-If yo want to log in to a dual-boot computer in the lab remotely, you will first need to shutdown and restart that computer into Linux (I recommend you do this in the back of the classroom at the end of the day). You'll also need to log in and run "ifconfig -a" to get the IP address for that particular computer, so that yo uknow what you're trying to connect to.
+If yo want to log in to a dual-boot computer in the lab remotely, you will first need to shutdown and restart that computer into Linux (I recommend you do this in the back of the classroom at the end of the day). You'll also need to log in and run "ifconfig -a" to get the IP address for that particular computer, so that you know what you're trying to connect to. *****Note that this only works for one day, since the lab machines in 550 Baldwin will reboot into Windows sometime in the wee hours of the morning, between 3am-5am. The computers need to be logged into Linux to allow for this remote access.*****
 
 Then you need a campus IP address for your computer (that you're using remotely) to log in remotely to the campus machine. Run the VPN client if you aren't in one of the campus dorms to give yourself a campus IP address. (The VPN will route all your internet traffic through the university, so things will load a bit slower, but now you can actually access things.)
 
@@ -241,6 +241,8 @@ Then you need to run a termimal (ssh client) and potentially also a X-Window int
 ** https://sourceforge.net/projects/xming/
 
 Run XMing, set up PuTTY to allow X-Forwarding, log into the system using PuTTY and your 6+2, and then you're all set!
+
+Alternately, you can install the Ubuntu app under Windows 10, and get it working to the point of showing GUI window and allowing ssh, but there is some additional setup you need to do, to do that. See: https://github.com/AS4SR/general_info/wiki/Instructions-for-installing-ROS-and-Gazebo and scroll down to **Note for Windows 10 machines (only if you don't care about ROS working!)...**! (This will get ssh working, but you currently can't get ROS working properly under the Windows subsystem for Linux yet, due to odd issues/interactions between the networking and ROS messaging code.)
 
 If you're using Mac OSX or Linux, you will need to install ssh locally. (You can probably use the same package names as Ubuntu Linux).
 
