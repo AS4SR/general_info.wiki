@@ -115,7 +115,7 @@ Stay tuned for more instructions! :)
 
 
 == Installation stuff beyond basic Ubuntu package install ==
- 
+<pre>
 #!/bin/bash -e
 
 #
@@ -211,14 +211,15 @@ sudo apt install default-jre
 sudo apt install python-cvxopt python3-cvxopt
 
 ### end of script ###
+</pre>
 
-*** Also, Matlab for Linux was installed as well! ***
+Also, Matlab for Linux was installed as well!
 
-(note that some of the above came from:
-https://solarianprogrammer.com/2018/04/25/install-numpy-scipy-matplotlib-opencv-python-ubuntu/
-and
-https://www.pyimagesearch.com/2018/05/28/ubuntu-18-04-how-to-install-opencv/
-and
-https://linuxize.com/post/how-to-install-opencv-on-ubuntu-18-04/
-and my own (stripped down) vagrant-rss stuff from before, as usual :)
+(note that some of the above came from:  
+https://solarianprogrammer.com/2018/04/25/install-numpy-scipy-matplotlib-opencv-python-ubuntu/  
+and  
+https://www.pyimagesearch.com/2018/05/28/ubuntu-18-04-how-to-install-opencv/  
+and  
+https://linuxize.com/post/how-to-install-opencv-on-ubuntu-18-04/  
+and my own (stripped down) vagrant-rss stuff from before, as usual :)  
 )
