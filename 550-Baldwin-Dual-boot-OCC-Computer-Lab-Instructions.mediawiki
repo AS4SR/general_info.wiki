@@ -78,7 +78,7 @@ __TOC__
 * Type <code>Ctrl-Alt-T</code> to open a terminal window.
 ** (You can type <code>ls</code> to see the files and folders of your home directory at this point.)
 <!-- This currently doesn't work! For some reason, I get errors when trying to run <code>catkin_make</code> inside the <code>CEAS_FILESPACE</code> folder...
-* Type this command at the console:
+* Type this command at the console:rosrun map_server map_saver -f ~/map
  cd CEAS_FILESPACE
 * This command will get you into your CEAS filespace (not local storage). Anything done within this folder will be automatically saved to the server, not the local lab computer you are logged into -- which is what you want! :)
 --->
@@ -116,9 +116,9 @@ Here, I am using / recommending the following tutorial pages:
 There is also Autorace with Gazebo:
 * http://emanual.robotis.com/docs/en/platform/turtlebot3/autonomous_driving/#autorace-with-gazebo
 
-***Note that most of the 550 Baldwin computers currently do not have ros-melodic-slam-gmapping installed (oops!). If you want to still get this working, you'll have to git clone the repositories to your local catkin_ws folder and compile them locally to get this to work.***
+'''Note that most of the 550 Baldwin computers currently do not have ros-melodic-slam-gmapping installed (oops!). If you want to still get this working, you'll have to git clone the repositories to your local catkin_ws folder and compile them locally to get this to work.'''
 
-***If you are working on your own machine, you can install this via sudo apt install ros-melodic-slam-gmapping***
+'''If you are working on your own machine, you can install this via sudo apt install ros-melodic-slam-gmapping'''
 
 For Navigation (with SLAM used by the robot), in one terminal window, you first need a map of the space, so run the SLAM tutorial first to help generate the map that the navigation run can use:
 
@@ -155,7 +155,7 @@ rosrun map_server map_saver -f ~/map
 
 This saves the map generated during your run as two files (map.yaml and map.pgm) that you can use later with the navigation tutorial/nodes below.
 
-Then, to try out the turtlebot navigation nodes, run the following:
+Then, to try out the turtlebot navigation nodes, '''''shut down everything above first''''', then run the following:
 
 In terminal 1:
 <pre>
@@ -316,7 +316,7 @@ https://kb.uc.edu/KBArticles/VPN-InstallandUse.aspx
 
 Run this client if you want to be able to access anything online as if you are sitting on-campus with an on-campus IP address! (This includes library searches and things like journal articles online from Google search).
 
-If yo want to log in to a dual-boot computer in the lab remotely, you will first need to shutdown and restart that computer into Linux (I recommend you do this in the back of the classroom at the end of the day). You'll also need to log in and run "ifconfig -a" to get the IP address for that particular computer, so that you know what you're trying to connect to. *****Note that this only works for one day, since the lab machines in 550 Baldwin will reboot into Windows sometime in the wee hours of the morning, between 3am-5am. The computers need to be logged into Linux to allow for this remote access.*****
+If yo want to log in to a dual-boot computer in the lab remotely, you will first need to shutdown and restart that computer into Linux (I recommend you do this in the back of the classroom at the end of the day). You'll also need to log in and run "ifconfig -a" to get the IP address for that particular computer, so that you know what you're trying to connect to. '''''Note that this only works for one day, since the lab machines in 550 Baldwin will reboot into Windows sometime in the wee hours of the morning, between 3am-5am. The computers need to be logged into Linux to allow for this remote access.'''''
 
 Then you need a campus IP address for your computer (that you're using remotely) to log in remotely to the campus machine. Run the VPN client if you aren't in one of the campus dorms to give yourself a campus IP address. (The VPN will route all your internet traffic through the university, so things will load a bit slower, but now you can actually access things.)
 
