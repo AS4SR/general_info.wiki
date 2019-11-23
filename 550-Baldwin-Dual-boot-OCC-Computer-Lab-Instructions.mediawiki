@@ -116,6 +116,10 @@ Here, I am using / recommending the following tutorial pages:
 There is also Autorace with Gazebo:
 * http://emanual.robotis.com/docs/en/platform/turtlebot3/autonomous_driving/#autorace-with-gazebo
 
+***Note that most of the 550 Baldwin computers currently do not have ros-melodic-slam-gmapping installed (oops!). If you want to still get this working, you'll have to git clone the repositories to your local catkin_ws folder and compile them locally to get this to work.***
+
+***If you are working on your own machine, you can install this via sudo apt install ros-melodic-slam-gmapping***
+
 For Navigation (with SLAM used by the robot), in one terminal window, you first need a map of the space, so run the SLAM tutorial first to help generate the map that the navigation run can use:
 
 In terminal 1:
@@ -285,6 +289,9 @@ sudo apt install libglpk-dev
 sudo apt install bison flex
 sudo apt install default-jre
 sudo apt install python-cvxopt python3-cvxopt
+
+### ***NOTE: NOT ON EVERY MACHINE IN 550 BALDWIN YET, BUT NEEDS TO BE ADDED TO SUPPORT TURTLEBOT3 SLAM MAPPING!
+sudo apt install ros-melodic-slam-gmapping
 
 ### end of script ###
 </pre>
