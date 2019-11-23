@@ -139,6 +139,7 @@ roslaunch turtlebot3_slam turtlebot3_slam.launch slam_methods:=gmapping
 In terminal 3:
 <pre>
 source /opt/ros/melodic/setup.bash
+export TURTLEBOT3_MODEL=waffle_pi
 roslaunch turtlebot3_teleop turtlebot3_teleop_key.launch
 </pre>
 
