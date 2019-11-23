@@ -116,9 +116,22 @@ Here, I am using / recommending the following tutorial pages:
 There is also Autorace with Gazebo:
 * http://emanual.robotis.com/docs/en/platform/turtlebot3/autonomous_driving/#autorace-with-gazebo
 
-'''Note that most of the 550 Baldwin computers currently do not have ros-melodic-slam-gmapping installed (oops!). If you want to still get this working, you'll have to git clone the repositories to your local catkin_ws folder and compile them locally to get this to work.'''
+'''Note that most of the 550 Baldwin computers currently do not have <code>ros-melodic-slam-gmapping</code> installed (oops!). If you want to still get this working, you'll have to git clone the repositories to your local catkin_ws folder and compile them locally to get this to work.'''
 
-'''If you are working on your own machine, you can install this via sudo apt install ros-melodic-slam-gmapping'''
+'''If you are working on your own machine, you can install this via <code>sudo apt install ros-melodic-slam-gmapping</code>'''
+
+=== Some keystrokes that you may find helpful: ===
+
+* Ctrl-C for copying highlighted text in browser window(s) and gedit
+* Ctrl-V for pasting text in browser window(s) and gedit
+* Ctrl-S for saving a file in gedit
+
+* Ctrl-Shift-C for copying highlighted text from a terminal window
+* Ctrl-Shift-V for pasting text into a terminal window
+
+* Ctrl-C in a terminal window to stop a ROS node or Gazebo or some other program in the middle of when it is running
+
+=== Now, on to the main event! Making a SLAM map and Navigation! ===
 
 For Navigation (with SLAM used by the robot), in one terminal window, you first need a map of the space, so run the SLAM tutorial first to help generate the map that the navigation run can use:
 
@@ -170,6 +183,10 @@ source /opt/ros/melodic/setup.bash
 export TURTLEBOT3_MODEL=waffle_pi
 roslaunch turtlebot3_navigation turtlebot3_navigation.launch map_file:=$HOME/map.yaml
 </pre>
+
+Note that you'll need to set the initial position of the rover and then the destination point in the Rviz window. Step-by-step instructions on how to do this are here:
+* http://emanual.robotis.com/docs/en/platform/turtlebot3/navigation/#navigation
+(But basically, you are clicking on the "2D Pose Estimate" button at the top of the RViz window, handle that, then click on the "2D Nav Goal" button at the top of the RViz window and do the same.)
 
 If you want to see your current environment variables for any terminal, type:
 <pre>env</pre>
