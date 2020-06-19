@@ -2,7 +2,7 @@ Gazebo is a dynamic (3D) simulator that was developed to work with ROS. There ar
 
 See [the hector_quadrotor instructions](https://github.com/AS4SR/general_info/wiki/(Some)-Robots-in-ROS-plus-Gazebo!#hector_quadrotor) elsewhere on the wiki after installing Ubuntu bash + ROS + Gazebo, for an easy-to-get-started UAV model that works well in Gazebo.
 
-*****As of late Spring 2020, Ubuntu 20.04 is out, but ROS does not really support this well yet. Please stick with Ubuntu 18.04 and ROS melodic for now!******
+*****As of late Spring 2020, Ubuntu 20.04 is out, but ROS does not really support this well yet. Please stick with Ubuntu 18.04 and ROS melodic for now!*****
 
 Install an Ubuntu bash shell to your computer:
 ==============================================
