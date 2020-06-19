@@ -21,8 +21,14 @@ If you've got a flavor of Linux on your computer already, or you're an adventuro
 
 Once you have an Ubuntu bash interface (of whatever type)...
 ============================================================
+If you are installing Ubuntu 16.04 LTS:
 1. Install ROS kinetic and gazebo. Instructions are [here](http://wiki.ros.org/kinetic/Installation/Ubuntu)
     1. (Note: if you install `ros-kinetic-desktop-full`, you get Gazebo along with it.)
+1. Set up your catkin workspace. Instructions are [here](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment)
+
+If you are installing Ubuntu 18.04 LTS:
+1. Install ROS melodic and gazebo. Instructions are [here](http://wiki.ros.org/melodic/Installation/Ubuntu)
+    1. (Note: if you install `ros-melodic-desktop-full`, you get Gazebo along with it.)
 1. Set up your catkin workspace. Instructions are [here](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment)
 
 From here, you can start playing with ROS and Gazebo and get different models flying around in the sim.
