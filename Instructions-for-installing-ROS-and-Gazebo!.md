@@ -8,15 +8,15 @@ Install an Ubuntu bash shell to your computer:
 If you've got Mac OSX, some pre-Win10 version of Windows, or otherwise want to make ROS work on Windows 10...
 -------------------------------------------------------------------------------------------------------------
 1. [Install VirtualBox](https://www.virtualbox.org/wiki/Downloads)
-1. [Download the Ubuntu 16.04 desktop ISO](https://www.ubuntu.com/download/desktop)
-1. Install Ubuntu 16.04 as a Virtual Machine under VirtualBox. (Instructions: [link](http://www.wikihow.com/Install-Ubuntu-on-VirtualBox). Recommended CPU cores = 2-4, recommended memory = 4GB-8GB, recommended disk size = 20GB-40GB.)
-1. Start up the Ubuntu 16.04 VM under VirtualBox
+1. [Download the Ubuntu 18.04 desktop ISO](https://www.ubuntu.com/download/desktop)
+1. Install Ubuntu 18.04 as a Virtual Machine under VirtualBox. (Instructions: [link](http://www.wikihow.com/Install-Ubuntu-on-VirtualBox). Recommended CPU cores = 2-4, recommended memory = 4GB-8GB, recommended disk size = 20GB-40GB.)
+1. Start up the Ubuntu 18.04 VM under VirtualBox
 
 (Note that, under Windows, the best/easiest/fastest way to get ROS+Gazebo working _well_ is to go dual-boot. See [this external website link](https://itsfoss.com/install-ubuntu-1404-dual-boot-mode-windows-8-81-uefi/) as an example of how to do that, but just be aware that you should absolutely back up all of your personal data first if you want to go this route, and that you need to be a good bit more careful as you go. You'll also need to look up a few things, such as what keystroke you need to use to get into your computer's BIOS menu upon reboot / boot up.)
 
 If you've got a flavor of Linux on your computer already, or you're an adventurous Win/Mac user...
 --------------------------------------------------------------------------------------------------
-1. [Download the Ubuntu 16.04 desktop ISO](https://www.ubuntu.com/download/desktop)
+1. [Download the Ubuntu 18.04 desktop ISO](https://www.ubuntu.com/download/desktop)
 1. Set up Ubuntu to run dual-boot on your computer. (See: [link](https://www.tecmint.com/install-ubuntu-16-04-alongside-with-windows-10-or-8-in-dual-boot/) or [link](https://help.ubuntu.com/community/WindowsDualBoot) from Windows, [link](https://help.ubuntu.com/community/MactelSupportTeam/AppleIntelInstallation#Dual-Boot:_Mac_OSX_and_Ubuntu) from Mac OSX, [link](https://askubuntu.com/questions/474345/how-can-i-install-ubuntu-alongside-fedora) from another flavor of Linux.)
 
 Once you have an Ubuntu bash interface (of whatever type)...
