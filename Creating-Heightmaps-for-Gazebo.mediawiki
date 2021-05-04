@@ -25,7 +25,7 @@ Now you can open up the greyscale image you want to use in Gimp.
 
 In order for Gazebo to use a greyscale as a heightmap, it must meet three conditions:
 # The height and width must be equal (luckily, terrain party already did this for us)
-# The size of a side must satisfy pixels = 2^n+1, n = 1,2,3,... ; Based on these, the gray-scale can be of sizes 3 x 3, 5 x 5, 7 x 7, and so on. (129 x 129, 257 x 257, 513 x 513 are good sizes)
+# The size of a side must satisfy pixels = 2^n+1, n = 1,2,3,... ; Based on these, the gray-scale can be of sizes 3 x 3, 5 x 5, 9 x 9, and so on. (129 x 129, 257 x 257, 513 x 513 are good sizes)
 # The image must be an 8-bit image (pixels of are 8-bit unsigned integers a.k.a. 'uint8')
 
 It is therefore necessary to resize our image. This can be done through: right click menu --> <code>image</code> --> <code>scale image...</code>
