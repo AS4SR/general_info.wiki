@@ -108,9 +108,12 @@ in order for gazebo to run properly.
 
 Generally discussed under [https://docs.microsoft.com/en-us/windows/wsl/install-win10#step-3---enable-virtual-machine-feature "Step 3 Enable Virtual Machine Feature" here] and [https://docs.microsoft.com/en-us/windows/wsl/install-win10#set-your-distribution-version-to-wsl-1-or-wsl-2 "Set your distribution version to WSL 1 or WSL 2" here] as well as [https://ubuntu.com/tutorials/ubuntu-on-windows#3-enable-wsl here]
 
-==== [https://docs.microsoft.com/en-us/windows/wsl/install-win10#set-your-distribution-version-to-wsl-1-or-wsl-2 Change version of WSL used] and [https://docs.microsoft.com/en-us/windows-hardware/manufacture/desktop/enable-or-disable-windows-features-using-dism#to-enable-windows-features Enable feature] and [https://docs.microsoft.com/en-us/windows-hardware/manufacture/desktop/enable-or-disable-windows-features-using-dism#to-disable-windows-features Disable feature] examples: ====
+Other refs:
+* [https://docs.microsoft.com/en-us/windows/wsl/install-win10#set-your-distribution-version-to-wsl-1-or-wsl-2 Change version of WSL used by Ubuntu apps(s) in Win10]
+* [https://docs.microsoft.com/en-us/windows-hardware/manufacture/desktop/enable-or-disable-windows-features-using-dism#to-enable-windows-features Enable feature in Win10]
+* [https://docs.microsoft.com/en-us/windows-hardware/manufacture/desktop/enable-or-disable-windows-features-using-dism#to-disable-windows-features Disable feature in Win10]
 
-===== Change the version of WSL used by an Ubuntu app (note that <code>--set-distribution</code> command may take a few minutes): =====
+==== Change the version of WSL used by an Ubuntu app (note that <code>--set-distribution</code> command may take a few minutes): ====
 # Get the list first
  wsl --list --verbose
 # Set the WSL version for the distribution
@@ -119,14 +122,14 @@ Replace <code><distribution name></code> with the actual name of your distributi
 
 '''''Note that if any distribution is using WSL2, that you may not be able to disable the WSL2 feature.'''''
 
-===== Enable WSL2: =====
+==== Enable WSL2: ====
  dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart 
 
-===== Disable WSL2 and enable WSL1: =====
+==== Disable WSL2 and enable WSL1: ====
  dism.exe /online /disable-feature /featurename:VirtualMachinePlatform /all /norestart
  dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart
 
-===== Disable WSL1: =====
+==== Disable WSL1: ====
 Not sure why you'd want to disable WSL1, but for completeness:
  dism.exe /online /disable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart
 
