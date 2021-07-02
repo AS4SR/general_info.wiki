@@ -60,17 +60,17 @@ Make sure you restart your computer before proceeding if you had to enable the "
 
 Then:
 * Run VcXsrv XLaunch program
-** Select Multiple Windows, Display number 0
-** Select Start no client
-** Select/checkboxes for "Clipboard" and "Pro=imary Selection" and "Native opengl" and "Disable access control"
-** ''It's recommended that you 'Save configuration' to the desktop at the end so you can just double-click the file the next time''
+** Select <code>Multiple Windows</code>, Display number <code>0</code>
+** Select <code>Start no client</code>
+** Select/checkboxes for <code>Clipboard</code> and <code>Primary Selection</code> and <code>Native opengl</code> and <code>Disable access control</code>
+** ''It's recommended that you <code>Save configuration</code> to the desktop at the end so you can just double-click the file the next time''
 * Run the Ubuntu 20.04 app
 * Run at the Ubuntu 20.04 app commandline:
  sudo apt update
  sudo apt upgrade
  sudo apt install net-tools gedit gnome-terminal
  vi ~/.bashrc
-* Inside .bashrc, use the arrow keys to scroll down to the very bottom of the file, and the end of the last line.  
+* Inside <code>.bashrc</code>, use the arrow keys to scroll down to the very bottom of the file, and the end of the last line.  
 Hit the 'a' key, then the 'Enter' key, then type:
  export DISPLAY="`grep nameserver /etc/resolv.conf | sed 's/nameserver //'`:0"
 Hit the 'Esc' key, type ':w' (colon w) and hit enter, type ":q" (colon q) and hit enter.  
@@ -98,7 +98,7 @@ roscore should run.
 
 * You may need to:
  export LIBGL_ALWAYS_INDIRECT=0
-in order for gazebo to run properly.
+in order for <code>gazebo</code> to run properly.
 
 '''''Note that ROS still does NOT currently work under the "Bash on Ubuntu on Windows" Windows Subsystem for Linux on the newer Windows 10 major updates if you are using WSL1 instead of WSL2! To install a working version of ROS for the older Linux subsystem, you will need to install VirtualBox (see above) or use WSL2.'''''
 
@@ -113,7 +113,8 @@ Other refs:
 * [https://docs.microsoft.com/en-us/windows-hardware/manufacture/desktop/enable-or-disable-windows-features-using-dism#to-enable-windows-features Enable feature in Win10]
 * [https://docs.microsoft.com/en-us/windows-hardware/manufacture/desktop/enable-or-disable-windows-features-using-dism#to-disable-windows-features Disable feature in Win10]
 
-==== Change the version of WSL used by an Ubuntu app (note that <code>--set-distribution</code> command may take a few minutes): ====
+==== Change the version of WSL used by an Ubuntu app ====
+* Note that the <code>wsl --set-distribution</code> command may take a few minutes...
 # Get the list first
  wsl --list --verbose
 # Set the WSL version for the distribution
