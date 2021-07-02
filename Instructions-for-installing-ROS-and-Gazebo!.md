@@ -36,7 +36,139 @@ If you are installing Ubuntu 18.04 LTS:
 From here, you can start playing with ROS and Gazebo and get different models flying around in the sim.
 
 Note for Windows 10 machines (*only if you don't care about ROS working!*)...
+=====================================
+
+Probably the easiest way to get Ubuntu on your system is to install the Ubuntu app. However, there are some issues with this...
+
+1. You need to have at least the Fall Creators Update (later than 2017) to get Bash on Ubuntu on Windows functionality / the Windows Subsystem for Linux (or WSL for short) and then be able to run the Ubuntu app properly.
+1. There are two versions of the Windows Subsystem for Linux as of 2020-2021 or so. WSL1 should still be selected by default, but ROS1 messaging won't work under it properly at all. WSL2 seems to sort-of (potentially) support ROS1 messaging. *****HOWEVER!***** If you use WSL2 instead of WSL1, then you won't be able to run VirtualBox VMs or other VMs under Win10! *****Use WSL2 at your own risk!*****
+
+Ubuntu 20.04 installation and setup instructions for trying ROS1 (still broken for WSL1, works for WSL2!)
 ---------------------------------------------------------------------
+
+1. Update Windows to the newest major update (for the most-recent Ubuntu app), at least 1903 or 1909 for WSL2
+    1. To check your version and build number, select Windows logo key + R, type winver, select OK. (If the "OS Build" is 18362.1049+ or 18363.1049+, with the minor build # over .1049, then you're good for WSL2!)
+1. [Install the Ubuntu app](https://ubuntu.com/tutorials/ubuntu-on-windows#1-overview) -- follow these instructions (and/or see also: [link](https://msdn.microsoft.com/en-us/commandline/wsl/install_guide) )
+    1. If Win10 is 1903 or 1909 or newer, install WSL2 instead of WSL1 at [this step](https://ubuntu.com/tutorials/ubuntu-on-windows#3-enable-wsl)
+    1. I recommend that you install the specific Ubuntu 20.04 app at [this step](https://ubuntu.com/tutorials/ubuntu-on-windows#4-install-ubuntu-for-windows-10) -- see [link](https://www.microsoft.com/en-us/p/ubuntu-2004-lts/9n6svws3rx71?activetab=pivot:overviewtab)
+1. [Install VcXsrv](https://sourceforge.net/projects/vcxsrv/)
+
+Make sure you restart your computer before proceeding if you had to enable the "Windows Subsystem for Linux" as part of the above process!
+
+Then:
+1. Run VcXsrv XLaunch program
+    1. Select Multiple Windows, Display number 0
+    1. Select Start no client
+    1. Select/checkboxes for "Clipboard" and "Pro=imary Selection" and "Native opengl" and "Disable access control"
+    1. **It's recommended that you 'Save configuration' to the desktop at the end so you can just double-click the file the next time**
+1. Run the Ubuntu 20.04 app
+1. Run at the Ubuntu 20.04 app commandline:
+
+        sudo apt update
+        sudo apt upgrade
+        sudo apt install net-tools gedit gnome-terminal
+        vi ~/.bashrc
+
+Inside .bashrc, use the arrow keys to scroll down to the very bottom of the file, and the end of the last line.  
+Hit the 'a' key, then the 'Enter' key, then type:
+
+        export DISPLAY="`grep nameserver /etc/resolv.conf | sed 's/nameserver //'`:0"
+
+Hit the 'Esc' key, type ':w' (colon w) and hit enter, type ":q" (colon q) and hit enter.  
+Then run at the Ubuntu 20.04 app commandline:
+
+        source ~/.bashrc
+
+And then try opening gnome-terminal (which should pop up as a new terminal in a new GUI window):
+
+        gnome-terminal &
+
+Then try installing ROS1:
+
+        sudo apt install git
+        sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
+        sudo apt-key adv --keyserver 'hkp://keyserver.ubuntu.com:80' --recv-key C1CF6E31E6BADE8868B172B4F42ED6FBAB17C654
+        sudo apt update
+        sudo apt install ros-noetic-desktop-full
+        echo "source /opt/ros/noetic/setup.bash" >> ~/.bashrc
+        source ~/.bashrc
+        sudo apt install python3-rosdep python3-rosinstall python3-rosinstall-generator python3-wstool build-essential
+        sudo rosdep init
+        rosdep update
+        mkdir -p ~/catkin_ws/src
+        cd ~/catkin_ws/
+        catkin_make
+        source devel/setup.bash
+        roscore
+
+roscore should run.
+
+You may need to:
+
+        export LIBGL_ALWAYS_INDIRECT=0
+
+in order for gazebo to run properly.
+
+***Note that ROS still does NOT currently work under the "Bash on Ubuntu on Windows" Windows Subsystem for Linux on the newer Windows 10 major updates if you are using WSL1 instead of WSL2! To install a working version of ROS for the older Linux subsystem, you will need to install VirtualBox (see above) or use WSL2.***
+
+Instructions for swapping between WSL1 and WSL2 for your Ubuntu app
+============================
+
+*****Coming soon!*****
+
+
+Ubuntu 18.04 installation and setup instructions for trying ROS1 (still broken)
+---------------------------------------------------------------------
+1. Update Windows to the newest major update (for the most-recent Ubuntu app)
+1. [Install the Ubuntu app](https://msdn.microsoft.com/en-us/commandline/wsl/install_guide)
+1. [Install XMing](https://sourceforge.net/projects/xming/)
+
+Make sure you restart your computer before proceeding if you had to enable the "Windows Subsystem for Linux" as part of the above process!
+
+Then:
+1. Run XMing
+1. Run the Ubuntu app (/ Bash on Ubuntu on Windows)
+1. Run at the Ubuntu app (/ Bash on Ubuntu on Windows) commandline:
+
+       echo "export DISPLAY=:0" >> ~/.bashrc
+       source ~/.bashrc
+       sudo apt update & sudo apt install gedit gnome-terminal
+
+Note that if you're using the vagrant-rss scripts to install ROS, then aptdcon and dbus need to be installed for the ROS stuff to install / work at all due to the methods being used in the scripts for installation. Install these via the following:
+
+       sudo apt install dbus dbus-x11
+       sudo service dbus start
+       sudo systemd-machine-id-setup
+
+(Ref.s: [link](https://www.reddit.com/r/bashonubuntuonwindows/comments/9lpc0o/ubuntu_1804_dbus_fix_instructions_with/), which discusses installing dbus and creating a machine-id)
+
+And then try installing ROS using the vagrant-rss scripts:
+
+       sudo apt install git
+       mkdir git_pulls
+       cd git_pulls
+       git clone https://github.com/AS4SR/vagrant-rss.git
+       cd vagrant-rss/single_installers
+       sudo su
+       ./quick_install_ros_gazebo_and_catkin_ws.sh kinetic cmcghan
+
+This will have roscore working -- but -very- laggy -- under Windows 10 Fall Creators Update (or newer). Try this out in a new `gnome-terminal` window:
+
+       # tab 1:
+       source ~/catkin_ws/devel/setup.bash
+       roscore
+       # tab 2:
+       source ~/catkin_ws/devel/setup.bash
+       rostopic echo /testint
+       # tab 3:
+       source ~/catkin_ws/devel/setup.bash
+       rostopic pub /testint std_msgs/Int32 "data: 5"
+
+***Note that ROS still does NOT currently work under the "Bash on Ubuntu on Windows" Windows Subsystem for Linux on the newer Windows 10 major updates if you are using WSL1 instead of WSL2! To install a working version of ROS for the older Linux subsystem, you will need to install VirtualBox (see above) or use WSL2 (see above).***
+
+Ubuntu 16.04 installation and setup instructions for trying ROS1 (hugely broken)
+---------------------------------------------------------------------
+
 Probably the easiest way to get Ubuntu 16.04 on your system is to:
 1. Update Windows to the Fall Creators Update (for the most-recent Ubuntu app)
     1. Otherwise, update Windows to the Creators Update (for Bash on Ubuntu on Windows)
@@ -57,20 +189,10 @@ Then:
 
 Note that if you're using the vagrant-rss scripts to install ROS, then aptdcon and dbus need to be installed for the ROS stuff to install / work at all due to the methods being used in the scripts for installation. Install these via the following:
 
-For Ubuntu 16.04 app:
-
        sudo apt install aptdcon dbus
        sudo service dbus start
 
 (Ref.s: [link](https://www.google.com/search?ei=7zn6WbLoJ8LBjwSkzYu4BQ&q=aptdcon+%22dbus.exceptions.DBusException%3A+org.freedesktop.DBus.Error.FileNotFound%3A+Failed+to+connect+to+socket+%2Fvar%2Frun%2Fdbus%2Fsystem_bus_socket%3A+No+such+file+or+directory%22&oq=aptdcon+%22dbus.exceptions.DBusException%3A+org.freedesktop.DBus.Error.FileNotFound%3A+Failed+to+connect+to+socket+%2Fvar%2Frun%2Fdbus%2Fsystem_bus_socket%3A+No+such+file+or+directory%22&gs_l=psy-ab.3...8153.10439.0.10596.8.6.0.0.0.0.0.0..0.0....0...1.1.64.psy-ab..8.0.0....0.YpDUKN8iVyk), [link](https://www.reddit.com/r/bashonubuntuonwindows/comments/63ptid/anyway_to_make_softwarecenter_gtk_works/), and you may need to create the machine-id manually via [link](https://github.com/activatedgeek/docker-videostack/issues/1), but -don't- do [link](https://www.reddit.com/r/Windows10/comments/4rsmzp/bash_on_windows_getting_dbus_and_x_server_working/) because we want it using Unix sockets not Windows protocols)
-
-For Ubuntu 18.04 app:
-
-       sudo apt install dbus dbus-x11
-       sudo service dbus start
-       sudo systemd-machine-id-setup
-
-(Ref.s: [link](https://www.reddit.com/r/bashonubuntuonwindows/comments/9lpc0o/ubuntu_1804_dbus_fix_instructions_with/), which discusses installing dbus and creating a machine-id)
 
 And then try installing ROS using the vagrant-rss scripts:
 
@@ -82,7 +204,7 @@ And then try installing ROS using the vagrant-rss scripts:
        sudo su
        ./quick_install_ros_gazebo_and_catkin_ws.sh kinetic cmcghan
 
-This will have roscore working -- but -very- laggy -- under Windows 10 Fall Creators Update. Try this out in a new `gnome-terminal` window:
+This will have roscore working -- but -very- laggy -- under Windows 10 Fall Creators Update (or newer). Try this out in a new `gnome-terminal` window:
 
        # tab 1:
        source ~/catkin_ws/devel/setup.bash
