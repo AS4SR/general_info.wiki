@@ -102,7 +102,7 @@ in order for <code>gazebo</code> to run properly.
 
 '''''Note that ROS still does NOT currently work under the "Bash on Ubuntu on Windows" Windows Subsystem for Linux on the newer Windows 10 major updates if you are using WSL1 instead of WSL2! To install a working version of ROS for the older Linux subsystem, you will need to install VirtualBox (see above) or use WSL2.'''''
 
-=== Instructions for swapping between WSL1 and WSL2 for your Ubuntu app ===
+=== '''''**UNTESTED!!!**''''' Instructions for swapping between WSL1 and WSL2 for your Ubuntu app ===
 
 '''''The following has not been tested as of yet -- use at your own caution!'''''
 
