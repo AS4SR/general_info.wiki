@@ -15,6 +15,8 @@ The GNU Image Manipulation Program (GIMP) was used for editing the grayscale ima
 
 Several sites exist to download terrain data, but any kind of data can theoretically be used, even those which don't represent topography. Before a terrain model can be created, you will need to retrieve or create your heightmap file as a grayscale raster image (preferably a PNG).
 
+[[https://github.com/AS4SR/general_info/blob/master/pictures/cincinnati.png|"heightmap"]]
+
 Once you have retrieved a suitable grayscale image, open it up in GIMP. 
 
 In order for Gazebo to use a grayscale as a heightmap, it must meet three conditions:
